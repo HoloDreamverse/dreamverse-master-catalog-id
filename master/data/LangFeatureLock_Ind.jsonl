@@ -15,6 +15,8 @@
 {"id":"la-feature_lock-gacha-title","data":{"id":"la-feature_lock-gacha-title","text":"Gacha"}}
 {"id":"la-feature_lock-jump_rope-title","data":{"id":"la-feature_lock-jump_rope-title","text":"Hoppin' Rope"}}
 {"id":"la-feature_lock-live-title","data":{"id":"la-feature_lock-live-title","text":"Live"}}
+{"id":"la-feature_lock-live_tower-description","data":{"id":"la-feature_lock-live_tower-description","text":"Syarat Pembukaan: Selesai Misi Area \"Misi Menuju Panggung Impian dimulai!\""}}
+{"id":"la-feature_lock-live_tower-title","data":{"id":"la-feature_lock-live_tower-title","text":"Challenge Live"}}
 {"id":"la-feature_lock-menu-title","data":{"id":"la-feature_lock-menu-title","text":"Menu"}}
 {"id":"la-feature_lock-mini_game_convert_reward_up_stamina_to_bet_coin-title","data":{"id":"la-feature_lock-mini_game_convert_reward_up_stamina_to_bet_coin-title","text":"Tempat Penukaran Mega Sphere Koin"}}
 {"id":"la-feature_lock-mission_pass-description","data":{"id":"la-feature_lock-mission_pass-description","text":"Syarat Pembukaan: Selesaikan misi utama ep. 5."}}
@@ -51,6 +53,7 @@
 {"id":"la-feature_lock-park_print_booth-title","data":{"id":"la-feature_lock-park_print_booth-title","text":"Mega Puri"}}
 {"id":"la-feature_lock-park_time_period-title","data":{"id":"la-feature_lock-park_time_period-title","text":"Ubah Waktu"}}
 {"id":"la-feature_lock-poster-title","data":{"id":"la-feature_lock-poster-title","text":"Memori"}}
+{"id":"la-feature_lock-shogi","data":{"id":"la-feature_lock-shogi","text":"Puka Puka Fight"}}
 {"id":"la-feature_lock-skill_tree-description","data":{"id":"la-feature_lock-skill_tree-description","text":"Syarat Pembukaan: Selesaikan misi utama ep. 6."}}
 {"id":"la-feature_lock-skill_tree-title","data":{"id":"la-feature_lock-skill_tree-title","text":"Holomem Board"}}
 {"id":"la-feature_lock-splash_ball","data":{"id":"la-feature_lock-splash_ball","text":"Splash Ball"}}

@@ -18,6 +18,8 @@
 {"id":"la-mini_game-jump_rope-name","data":{"id":"la-mini_game-jump_rope-name","text":"Hoppin' Rope"}}
 {"id":"la-mini_game-jump_rope-ranking_score_type_lang_id","data":{"id":"la-mini_game-jump_rope-ranking_score_type_lang_id","text":"Skor"}}
 {"id":"la-mini_game-jump_rope-ranking_view_description_lang_id","data":{"id":"la-mini_game-jump_rope-ranking_view_description_lang_id","text":"Tampilkan Top 100 Skor Terbaik."}}
+{"id":"la-mini_game-shogi-description","data":{"id":"la-mini_game-shogi-description","text":"Game strategis di mana pemain saling menjatuhkan Lawannya ke dalam air di atas platform"}}
+{"id":"la-mini_game-shogi-name","data":{"id":"la-mini_game-shogi-name","text":"Puka Puka Fight"}}
 {"id":"la-mini_game-splash_ball-description","data":{"id":"la-mini_game-splash_ball-description","text":"Game tim mencetak gol dengan bola."}}
 {"id":"la-mini_game-splash_ball-name","data":{"id":"la-mini_game-splash_ball-name","text":"Splash Ball"}}
 {"id":"la-mini_game-splash_ball-ranking_score_type_lang_id","data":{"id":"la-mini_game-splash_ball-ranking_score_type_lang_id","text":"SKOR"}}

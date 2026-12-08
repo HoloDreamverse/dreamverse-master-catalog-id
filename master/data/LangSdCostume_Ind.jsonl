@@ -67,6 +67,7 @@
 {"id":"la-sdcos-00015-nrml-0003-00","data":{"id":"la-sdcos-00015-nrml-0003-00","text":"Default"}}
 {"id":"la-sdcos-00015-uniq-0003-00","data":{"id":"la-sdcos-00015-uniq-0003-00","text":"Bunga Sakura Bersemi"}}
 {"id":"la-sdcos-00015-uniq-0067-00","data":{"id":"la-sdcos-00015-uniq-0067-00","text":"Pesona Senyuman Tropis"}}
+{"id":"la-sdcos-00015-uniq-0120-00","data":{"id":"la-sdcos-00015-uniq-0120-00","text":"Tartan Cahaya Bintang"}}
 {"id":"la-sdcos-00016-cmmn-0000-00","data":{"id":"la-sdcos-00016-cmmn-0000-00","text":"Dreamy Drop"}}
 {"id":"la-sdcos-00016-cmmn-0001-00","data":{"id":"la-sdcos-00016-cmmn-0001-00","text":"Seragam Resmi Taman"}}
 {"id":"la-sdcos-00016-cmmn-0002-00","data":{"id":"la-sdcos-00016-cmmn-0002-00","text":"Kaus Dream Crew"}}
@@ -128,12 +129,14 @@
 {"id":"la-sdcos-00028-nrml-0023-00","data":{"id":"la-sdcos-00028-nrml-0023-00","text":"Default"}}
 {"id":"la-sdcos-00028-uniq-0023-00","data":{"id":"la-sdcos-00028-uniq-0023-00","text":"Mahkota Agung Luna"}}
 {"id":"la-sdcos-00028-uniq-0070-00","data":{"id":"la-sdcos-00028-uniq-0070-00","text":"Putri Berpendar Surya"}}
+{"id":"la-sdcos-00028-uniq-0121-00","data":{"id":"la-sdcos-00028-uniq-0121-00","text":"Pompom Royal Pastel"}}
 {"id":"la-sdcos-00030-cmmn-0000-00","data":{"id":"la-sdcos-00030-cmmn-0000-00","text":"Dreamy Drop"}}
 {"id":"la-sdcos-00030-cmmn-0001-00","data":{"id":"la-sdcos-00030-cmmn-0001-00","text":"Seragam Resmi Taman"}}
 {"id":"la-sdcos-00030-cmmn-0002-00","data":{"id":"la-sdcos-00030-cmmn-0002-00","text":"Kaus Dream Crew"}}
 {"id":"la-sdcos-00030-nrml-0024-00","data":{"id":"la-sdcos-00030-nrml-0024-00","text":"Default"}}
 {"id":"la-sdcos-00030-uniq-0024-00","data":{"id":"la-sdcos-00030-uniq-0024-00","text":"Bunga Beku Abadi"}}
 {"id":"la-sdcos-00030-uniq-0089-00","data":{"id":"la-sdcos-00030-uniq-0089-00","text":"Pesona Biru"}}
+{"id":"la-sdcos-00030-uniq-0125-00","data":{"id":"la-sdcos-00030-uniq-0125-00","text":"Lelehan Kristal Es"}}
 {"id":"la-sdcos-00031-cmmn-0000-00","data":{"id":"la-sdcos-00031-cmmn-0000-00","text":"Dreamy Drop"}}
 {"id":"la-sdcos-00031-cmmn-0001-00","data":{"id":"la-sdcos-00031-cmmn-0001-00","text":"Seragam Resmi Taman"}}
 {"id":"la-sdcos-00031-cmmn-0002-00","data":{"id":"la-sdcos-00031-cmmn-0002-00","text":"Kaus Dream Crew"}}
@@ -170,6 +173,7 @@
 {"id":"la-sdcos-00037-nrml-0030-00","data":{"id":"la-sdcos-00037-nrml-0030-00","text":"Default"}}
 {"id":"la-sdcos-00037-uniq-0030-00","data":{"id":"la-sdcos-00037-uniq-0030-00","text":"Lab Pesona Terlarang"}}
 {"id":"la-sdcos-00037-uniq-0086-00","data":{"id":"la-sdcos-00037-uniq-0086-00","text":"Dimensi Bahari"}}
+{"id":"la-sdcos-00037-uniq-0124-00","data":{"id":"la-sdcos-00037-uniq-0124-00","text":"Liburan Manis Ceria"}}
 {"id":"la-sdcos-00038-nrml-0031-00","data":{"id":"la-sdcos-00038-nrml-0031-00","text":"Default"}}
 {"id":"la-sdcos-00039-cmmn-0000-00","data":{"id":"la-sdcos-00039-cmmn-0000-00","text":"Dreamy Drop"}}
 {"id":"la-sdcos-00039-cmmn-0001-00","data":{"id":"la-sdcos-00039-cmmn-0001-00","text":"Seragam Resmi Taman"}}
@@ -247,6 +251,7 @@
 {"id":"la-sdcos-04003-nrml-0044-00","data":{"id":"la-sdcos-04003-nrml-0044-00","text":"Default"}}
 {"id":"la-sdcos-04003-uniq-0044-00","data":{"id":"la-sdcos-04003-uniq-0044-00","text":"Kimono Palung Jiwa"}}
 {"id":"la-sdcos-04003-uniq-0072-00","data":{"id":"la-sdcos-04003-uniq-0072-00","text":"Hitam Putih Tepi Pantai"}}
+{"id":"la-sdcos-04003-uniq-0122-00","data":{"id":"la-sdcos-04003-uniq-0122-00","text":"Winter White Fairy"}}
 {"id":"la-sdcos-04004-nrml-0045-00","data":{"id":"la-sdcos-04004-nrml-0045-00","text":"Default"}}
 {"id":"la-sdcos-04005-nrml-0046-00","data":{"id":"la-sdcos-04005-nrml-0046-00","text":"Default"}}
 {"id":"la-sdcos-04007-cmmn-0000-00","data":{"id":"la-sdcos-04007-cmmn-0000-00","text":"Dreamy Drop"}}
@@ -274,6 +279,7 @@
 {"id":"la-sdcos-04013-nrml-0052-00","data":{"id":"la-sdcos-04013-nrml-0052-00","text":"Default"}}
 {"id":"la-sdcos-04013-uniq-0052-00","data":{"id":"la-sdcos-04013-uniq-0052-00","text":"Pilar Akal Budaya"}}
 {"id":"la-sdcos-04013-uniq-0083-00","data":{"id":"la-sdcos-04013-uniq-0083-00","text":"Romansa Malam"}}
+{"id":"la-sdcos-04013-uniq-0123-00","data":{"id":"la-sdcos-04013-uniq-0123-00","text":"Holly Jolly Gothmas"}}
 {"id":"la-sdcos-04014-cmmn-0000-00","data":{"id":"la-sdcos-04014-cmmn-0000-00","text":"Dreamy Drop"}}
 {"id":"la-sdcos-04014-cmmn-0001-00","data":{"id":"la-sdcos-04014-cmmn-0001-00","text":"Seragam Resmi Taman"}}
 {"id":"la-sdcos-04014-cmmn-0002-00","data":{"id":"la-sdcos-04014-cmmn-0002-00","text":"Kaus Dream Crew"}}

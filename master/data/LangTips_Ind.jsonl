@@ -1,3 +1,4 @@
+{"id":"la-instant_tips-live_tower-quest-unlock-title","data":{"id":"la-instant_tips-live_tower-quest-unlock-title","text":"Misi Area Terbuka"}}
 {"id":"la-tips-achievement-title","data":{"id":"la-tips-achievement-title","text":"Achievs"}}
 {"id":"la-tips-card-upgrade-potential-title","data":{"id":"la-tips-card-upgrade-potential-title","text":"Latihan Member"}}
 {"id":"la-tips-character-quest-title","data":{"id":"la-tips-character-quest-title","text":"Misi Holomem"}}
@@ -25,6 +26,7 @@
 {"id":"la-tips-game_screen-jump-rope-multi-title","data":{"id":"la-tips-game_screen-jump-rope-multi-title","text":"Hoppin' Rope"}}
 {"id":"la-tips-game_screen-jump-rope-top-title","data":{"id":"la-tips-game_screen-jump-rope-top-title","text":"Hoppin' Rope"}}
 {"id":"la-tips-game_screen-live_deck_edit-title","data":{"id":"la-tips-game_screen-live_deck_edit-title","text":"Susun Unit"}}
+{"id":"la-tips-game_screen-live_tower-title","data":{"id":"la-tips-game_screen-live_tower-title","text":"Challenge Live"}}
 {"id":"la-tips-game_screen-membership_top-title","data":{"id":"la-tips-game_screen-membership_top-title","text":"Membership"}}
 {"id":"la-tips-game_screen-mission_pass_top-title","data":{"id":"la-tips-game_screen-mission_pass_top-title","text":"Mission Pass"}}
 {"id":"la-tips-game_screen-multi_mini_game_top-title","data":{"id":"la-tips-game_screen-multi_mini_game_top-title","text":"Mini-game Multiplayer"}}
@@ -40,6 +42,7 @@
 {"id":"la-tips-game_screen-park_poster_booth-title","data":{"id":"la-tips-game_screen-park_poster_booth-title","text":"Memori"}}
 {"id":"la-tips-game_screen-park_quest_info-title","data":{"id":"la-tips-game_screen-park_quest_info-title","text":"Misi"}}
 {"id":"la-tips-game_screen-score_ranking-title","data":{"id":"la-tips-game_screen-score_ranking-title","text":"Peringkat Skor"}}
+{"id":"la-tips-game_screen-shogi","data":{"id":"la-tips-game_screen-shogi","text":"Puka Puka Fight"}}
 {"id":"la-tips-game_screen-shop_top-title","data":{"id":"la-tips-game_screen-shop_top-title","text":"Toko"}}
 {"id":"la-tips-game_screen-skill_tree-title","data":{"id":"la-tips-game_screen-skill_tree-title","text":"Board Holomem"}}
 {"id":"la-tips-game_screen-splash_ball","data":{"id":"la-tips-game_screen-splash_ball","text":"Splash Ball"}}
@@ -123,8 +126,10 @@
 {"id":"la-tips-instant_tips-present-facerock-2-title","data":{"id":"la-tips-instant_tips-present-facerock-2-title","text":"Hadiah dari Gen 0"}}
 {"id":"la-tips-instant_tips-present-prison-2-title","data":{"id":"la-tips-instant_tips-present-prison-2-title","text":"Hadiah dari Advent"}}
 {"id":"la-tips-instant_tips-random_reward-livehouse-2-title","data":{"id":"la-tips-instant_tips-random_reward-livehouse-2-title","text":"Harta Karun Tersembunyi holomem Naik Tingkat"}}
+{"id":"la-tips-instant_tips-skill_tree-upgrade-1","data":{"id":"la-tips-instant_tips-skill_tree-upgrade-1","text":"Tambah node tipe Leader"}}
 {"id":"la-tips-jump-rope-title","data":{"id":"la-tips-jump-rope-title","text":"Hoppin' Rope"}}
 {"id":"la-tips-live-title","data":{"id":"la-tips-live-title","text":"Unit"}}
+{"id":"la-tips-live_tower-title","data":{"id":"la-tips-live_tower-title","text":"Challenge Live"}}
 {"id":"la-tips-lottery-area02-scratch-title","data":{"id":"la-tips-lottery-area02-scratch-title","text":"Lottery Chamachamax"}}
 {"id":"la-tips-mission-pass-title","data":{"id":"la-tips-mission-pass-title","text":"Mission Pass"}}
 {"id":"la-tips-multi-game-title","data":{"id":"la-tips-multi-game-title","text":"Multiplayer"}}
@@ -155,6 +160,21 @@
 {"id":"la-tips-random_symbol-title","data":{"id":"la-tips-random_symbol-title","text":"Harta Karun Tersembunyi holomem"}}
 {"id":"la-tips-retracable-gacha-title","data":{"id":"la-tips-retracable-gacha-title","text":"Gacha Tarik Ulang"}}
 {"id":"la-tips-rhythm-game-title","data":{"id":"la-tips-rhythm-game-title","text":"Live"}}
+{"id":"la-tips-shogi","data":{"id":"la-tips-shogi","text":"Puka Puka Fight"}}
+{"id":"la-tips-shogi-quest","data":{"id":"la-tips-shogi-quest","text":"Puka Puka Fight"}}
+{"id":"la-tips-shogi-stage-catch-end","data":{"id":"la-tips-shogi-stage-catch-end","text":"Puka Puka Fight"}}
+{"id":"la-tips-shogi-stage-catch-start","data":{"id":"la-tips-shogi-stage-catch-start","text":"Puka Puka Fight"}}
+{"id":"la-tips-shogi-stage-nakama-end","data":{"id":"la-tips-shogi-stage-nakama-end","text":"Puka Puka Fight"}}
+{"id":"la-tips-shogi-stage-nakama-start","data":{"id":"la-tips-shogi-stage-nakama-start","text":"Puka Puka Fight"}}
+{"id":"la-tips-shogi-stage-naru-end","data":{"id":"la-tips-shogi-stage-naru-end","text":"Puka Puka Fight"}}
+{"id":"la-tips-shogi-stage-naru-start","data":{"id":"la-tips-shogi-stage-naru-start","text":"Puka Puka Fight"}}
+{"id":"la-tips-shogi-stage-try-end","data":{"id":"la-tips-shogi-stage-try-end","text":"Puka Puka Fight"}}
+{"id":"la-tips-shogi-stage-try-start","data":{"id":"la-tips-shogi-stage-try-start","text":"Puka Puka Fight"}}
+{"id":"la-tips-shogi-stage1-hint","data":{"id":"la-tips-shogi-stage1-hint","text":"Petunjuk"}}
+{"id":"la-tips-shogi-stage2-hint","data":{"id":"la-tips-shogi-stage2-hint","text":"Petunjuk"}}
+{"id":"la-tips-shogi-stage3-hint","data":{"id":"la-tips-shogi-stage3-hint","text":"Petunjuk"}}
+{"id":"la-tips-shogi-stage4-hint","data":{"id":"la-tips-shogi-stage4-hint","text":"Petunjuk"}}
+{"id":"la-tips-shogi-stage5-hint","data":{"id":"la-tips-shogi-stage5-hint","text":"Petunjuk"}}
 {"id":"la-tips-skill-tree-title","data":{"id":"la-tips-skill-tree-title","text":"Holomem Board"}}
 {"id":"la-tips-splash_ball","data":{"id":"la-tips-splash_ball","text":"Splash Ball"}}
 {"id":"la-tips-splash_ball-quest","data":{"id":"la-tips-splash_ball-quest","text":"Splash Ball"}}

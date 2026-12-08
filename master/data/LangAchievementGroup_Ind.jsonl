@@ -5,6 +5,7 @@
 {"id":"la-achievement_grp-hidden-mission","data":{"id":"la-achievement_grp-hidden-mission","text":"-"}}
 {"id":"la-achievement_grp-item","data":{"id":"la-achievement_grp-item","text":"Item"}}
 {"id":"la-achievement_grp-live_clear","data":{"id":"la-achievement_grp-live_clear","text":"Live"}}
+{"id":"la-achievement_grp-live_tower","data":{"id":"la-achievement_grp-live_tower","text":"Challenge Live"}}
 {"id":"la-achievement_grp-login","data":{"id":"la-achievement_grp-login","text":"Login"}}
 {"id":"la-achievement_grp-lost_item","data":{"id":"la-achievement_grp-lost_item","text":"Peti Harta"}}
 {"id":"la-achievement_grp-memory","data":{"id":"la-achievement_grp-memory","text":"Memori"}}
@@ -13,6 +14,7 @@
 {"id":"la-achievement_grp-minigame_cooking","data":{"id":"la-achievement_grp-minigame_cooking","text":"Collect Cooking"}}
 {"id":"la-achievement_grp-minigame_holocard","data":{"id":"la-achievement_grp-minigame_holocard","text":"Pokajan!"}}
 {"id":"la-achievement_grp-minigame_rope","data":{"id":"la-achievement_grp-minigame_rope","text":"Hoppin' Rope"}}
+{"id":"la-achievement_grp-minigame_shogi","data":{"id":"la-achievement_grp-minigame_shogi","text":"Puka Puka Fight"}}
 {"id":"la-achievement_grp-minigame_splashball","data":{"id":"la-achievement_grp-minigame_splashball","text":"Splash Ball"}}
 {"id":"la-achievement_grp-music","data":{"id":"la-achievement_grp-music","text":"Lagu"}}
 {"id":"la-achievement_grp-photograph","data":{"id":"la-achievement_grp-photograph","text":"Fotografi"}}

@@ -83,6 +83,8 @@
 {"id":"la-quest-area-a01-28-1-3","data":{"id":"la-quest-area-a01-28-1-3","text":"Produk baru berjalan lancar? Tanya Ina'nis dan Kiara di NePoLaBo Mart."}}
 {"id":"la-quest-area-a01-29-1-1","data":{"id":"la-quest-area-a01-29-1-1","text":"Gerak-gerik holoX mencurigakan nih. Ayo kita periksa!"}}
 {"id":"la-quest-area-a01-29-1-2","data":{"id":"la-quest-area-a01-29-1-2","text":"Shadowbound Chase dimulai! Pertempuran gelap gulita dimulai!"}}
+{"id":"la-quest-area-a01-30-1-1","data":{"id":"la-quest-area-a01-30-1-1","text":"Pergi ke stage di Harmony Garden dan bicaralah dengan {character}!"}}
+{"id":"la-quest-area-a01-30-1-2","data":{"id":"la-quest-area-a01-30-1-2","text":"Latihan spesial untuk Live Grand Opening! Bicara dengan {character}!"}}
 {"id":"la-quest-area-a02-01-1-1","data":{"id":"la-quest-area-a02-01-1-1","text":"Merenung? Mari dengarkan cerita {character}."}}
 {"id":"la-quest-area-a02-01-1-2","data":{"id":"la-quest-area-a02-01-1-2","text":"Satu Lagu, Sepenuh Jiwa! Mainkan 25 jenis lagu di Live."}}
 {"id":"la-quest-area-a02-01-1-3","data":{"id":"la-quest-area-a02-01-1-3","text":"Dapat banyak ide! Bicaralah dengan {character} di lobi."}}
@@ -185,6 +187,8 @@
 {"id":"la-quest-area-a03-18-1-2","data":{"id":"la-quest-area-a03-18-1-2","text":"Menuju kursi terbaik! Tingkatkan Princess Marine Ship dengan {character}."}}
 {"id":"la-quest-area-a03-19-1-1","data":{"id":"la-quest-area-a03-19-1-1","text":"Hadirkan minuman yang istimewa! Temui {character} di Princess Marine Ship."}}
 {"id":"la-quest-area-a03-19-1-2","data":{"id":"la-quest-area-a03-19-1-2","text":"Jadikan kursi special! Tingkatkan Princess Marine Ship dengan {character}."}}
+{"id":"la-quest-area-a03-20-1-1","data":{"id":"la-quest-area-a03-20-1-1","text":"holomem berkumpul di Splash Stadium. Ayo lihat situasinya!"}}
+{"id":"la-quest-area-a03-20-1-2","data":{"id":"la-quest-area-a03-20-1-2","text":"Puka Puka Fight dimulai! Siapa yang akan memperoleh gelar Ratu Basah Kuyup?!"}}
 {"id":"la-quest-chr-00001-1-1","data":{"id":"la-quest-chr-00001-1-1","text":"Pergilah ke Panggung Live."}}
 {"id":"la-quest-chr-00001-1-2","data":{"id":"la-quest-chr-00001-1-2","text":"Segera ke tempat {character} yang sudah menunggu di dalam Taman."}}
 {"id":"la-quest-chr-00001-1-3","data":{"id":"la-quest-chr-00001-1-3","text":"Bicara dengan {character} yang berada di Panggung Live."}}

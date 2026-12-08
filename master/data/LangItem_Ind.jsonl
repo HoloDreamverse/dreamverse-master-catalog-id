@@ -140,6 +140,10 @@
 {"id":"la-item-event_badge-marathon_event-normal-008-chapter-01-name","data":{"id":"la-item-event_badge-marathon_event-normal-008-chapter-01-name","text":"Lencana Event"}}
 {"id":"la-item-event_badge-marathon_event-normal-009-chapter-01-description","data":{"id":"la-item-event_badge-marathon_event-normal-009-chapter-01-description","text":"Lencana dapat ditukar dengan item di tempat Penukaran Event.\nAkan dikonversi menjadi Hologold setelah periode selesai."}}
 {"id":"la-item-event_badge-marathon_event-normal-009-chapter-01-name","data":{"id":"la-item-event_badge-marathon_event-normal-009-chapter-01-name","text":"Lencana Event"}}
+{"id":"la-item-event_badge-marathon_event-normal-010-chapter-01-description","data":{"id":"la-item-event_badge-marathon_event-normal-010-chapter-01-description","text":"Lencana dapat ditukar dengan item di tempat Penukaran Event.\nAkan dikonversi menjadi Hologold setelah periode selesai."}}
+{"id":"la-item-event_badge-marathon_event-normal-010-chapter-01-name","data":{"id":"la-item-event_badge-marathon_event-normal-010-chapter-01-name","text":"Lencana Event"}}
+{"id":"la-item-event_badge-marathon_event-normal-011-chapter-01-description","data":{"id":"la-item-event_badge-marathon_event-normal-011-chapter-01-description","text":"Lencana dapat ditukar dengan item di tempat Penukaran Event.\nAkan dikonversi menjadi Hologold setelah periode selesai."}}
+{"id":"la-item-event_badge-marathon_event-normal-011-chapter-01-name","data":{"id":"la-item-event_badge-marathon_event-normal-011-chapter-01-name","text":"Lencana Event"}}
 {"id":"la-item-event_badge-marathon_event-relay-001-all-description","data":{"id":"la-item-event_badge-marathon_event-relay-001-all-description","text":"Lencana event dapat ditukar di tempat Penukaran Event (Semua).\nAkan dikonversi ke hologold setelah periode selesai."}}
 {"id":"la-item-event_badge-marathon_event-relay-001-all-name","data":{"id":"la-item-event_badge-marathon_event-relay-001-all-name","text":"Lencana Event (Semua)"}}
 {"id":"la-item-event_badge-marathon_event-relay-001-chapter-01-description","data":{"id":"la-item-event_badge-marathon_event-relay-001-chapter-01-description","text":"Lencana event dapat ditukar di tempat Penukaran Event (Calliope).\nAkan dikonversi ke hologold setelah periode selesai."}}
@@ -294,3 +298,5 @@
 {"id":"la-item-skill_tree_leader-1-name","data":{"id":"la-item-skill_tree_leader-1-name","text":"Kubus Merah"}}
 {"id":"la-item-skill_tree_leader-2-description","data":{"id":"la-item-skill_tree_leader-2-description","text":"Item yang digunakan untuk membuka Node pada Holomem Board."}}
 {"id":"la-item-skill_tree_leader-2-name","data":{"id":"la-item-skill_tree_leader-2-name","text":"Hexa Merah"}}
+{"id":"la-item-skill_tree_leader-3-description","data":{"id":"la-item-skill_tree_leader-3-description","text":"Item yang digunakan untuk membuka Node pada Holomem Board."}}
+{"id":"la-item-skill_tree_leader-3-name","data":{"id":"la-item-skill_tree_leader-3-name","text":"Kubus Bintang Merah"}}

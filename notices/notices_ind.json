@@ -2,7 +2,7 @@
  "format": "hololive-dreams-notices",
  "region": "jp",
  "lang": "ind",
- "app_version": "1.2.101",
+ "app_version": "1.3.1",
  "categories": [
   {
    "id": "notice_category-news",
@@ -11,47 +11,135 @@
    "display_type_name": "normal",
    "notices": [
     {
-     "id": "notice-news-minigame-shogi-261124-pre",
-     "title": "[PENGUMUMAN] Mini-game Baru \"Puka Puka Fight\" Telah Dimulai!",
-     "type": 3,
-     "type_name": "update",
-     "detail_url": "https://static.game-hololive-dreams.com/html/notice/4e1ed38dbc5dee23d347a598108af0c6562f6140550fb73ab8ec75b14e05ec4a/index.html",
-     "banner_asset_id": "img_banner_full_minigame-shogi-261125",
-     "start_time": 1795528800000,
-     "start_time_utc": "2026-11-24T14:00:00Z",
-     "external_url": ""
-    },
-    {
-     "id": "notice-news-content-live_tower-261124-pre",
-     "title": "[PENGUMUMAN] Konten Baru \"Challenge Live\" Telah Hadir!",
-     "type": 3,
-     "type_name": "update",
-     "detail_url": "https://static.game-hololive-dreams.com/html/notice/26537aa64f85e2336c8435cf7ffacc4a0f25d76a5e9ed1613e752bdd62e9841b/index.html",
-     "banner_asset_id": "img_banner_full_content-live-tower-261125",
-     "start_time": 1795528800000,
-     "start_time_utc": "2026-11-24T14:00:00Z",
-     "external_url": ""
-    },
-    {
-     "id": "notice-news-gacha-pickup-261126-pre",
-     "title": "[PENGUMUMAN] 10 Tarikan Pertama Gratis! Gacha Momen Natal Memikat Dimulai!",
+     "id": "notice-news-gacha-pickup-261206",
+     "title": "Gacha Hadiah Spesial: Aku!♡ Dimulai!",
      "type": 1,
      "type_name": "gacha",
-     "detail_url": "https://static.game-hololive-dreams.com/html/notice/4da2a86e7b1fe3e131f039bdac9ecb0b2e8d209518f7f6c544013876841a0ac4/index.html",
-     "banner_asset_id": "img_banner_full_gacha-pickup-261126-free",
-     "start_time": 1795528800000,
-     "start_time_utc": "2026-11-24T14:00:00Z",
+     "detail_url": "https://static.game-hololive-dreams.com/html/notice/a1675fe22a5247695ab2b0abebe4a56c27d3b7f2e37a56285a939bc29c95cc2a/index.html",
+     "banner_asset_id": "img_banner_full_gacha-pickup-261206",
+     "start_time": 1796522400000,
+     "start_time_utc": "2026-12-06T02:00:00Z",
      "external_url": ""
     },
     {
-     "id": "notice-marathon_event-normal-010-pre",
-     "title": "[PENGUMUMAN] Event Point Rally \"Malam Penuh Bintang dan Keceriaan\" sedang berlangsung!",
+     "id": "notice-marathon_event-normal-011",
+     "title": "Event Tantangan Skor \"Mengurai Rahasia di Malam Salju\" Dimulai!",
      "type": 2,
      "type_name": "event",
-     "detail_url": "https://static.game-hololive-dreams.com/html/notice/f75064724ce179eae669de31a07b9daecc89cca947c68bb59c98d5cddcb7e04e/index.html",
+     "detail_url": "https://static.game-hololive-dreams.com/html/notice/f383b46cd4aa04e99da3d1bf63642a06d07f1e22b477b66829865ac11106f06f/index.html",
+     "banner_asset_id": "img_banner_full_marathon_event-normal-011",
+     "start_time": 1796526000000,
+     "start_time_utc": "2026-12-06T03:00:00Z",
+     "external_url": ""
+    },
+    {
+     "id": "notice-news-mission-training_support-261205",
+     "title": "Misi Level Up Telah Dimulai!",
+     "type": 4,
+     "type_name": "information",
+     "detail_url": "https://static.game-hololive-dreams.com/html/notice/397a8e4f0153a442677e040ccb92c63f9901ab887911b152b20743ac78493f69/index.html",
+     "banner_asset_id": "img_banner_full_event-mission-training-support-261205",
+     "start_time": 1796436000000,
+     "start_time_utc": "2026-12-05T02:00:00Z",
+     "external_url": ""
+    },
+    {
+     "id": "notice-news-music-release-261201",
+     "title": "Lagu \"HEADSHOT\" Telah Ditambahkan!",
+     "type": 5,
+     "type_name": "music_update",
+     "detail_url": "https://static.game-hololive-dreams.com/html/notice/0c1f5bbd94a1e7251c9b3af344357ed2f023e7c2d9ac7535fdac21b283c84309/index.html",
+     "banner_asset_id": "img_banner_full_music-release-m0726",
+     "start_time": 1796126400000,
+     "start_time_utc": "2026-12-01T12:00:00Z",
+     "external_url": ""
+    },
+    {
+     "id": "notice-news-minigame-shogi-261125",
+     "title": "Mini-game Baru \"Puka Puka Fight\" Hadir!",
+     "type": 3,
+     "type_name": "update",
+     "detail_url": "https://static.game-hololive-dreams.com/html/notice/c70c0f3e454a237c6befc2a04aafb1109d36e4c06e4d8956a83ef7be0a81af18/index.html",
+     "banner_asset_id": "img_banner_full_minigame-shogi-261125",
+     "start_time": 1795572000000,
+     "start_time_utc": "2026-11-25T02:00:00Z",
+     "external_url": ""
+    },
+    {
+     "id": "notice-news-content-live_tower-261125",
+     "title": "Konten Baru \"Challenge Live\" Hadir!",
+     "type": 3,
+     "type_name": "update",
+     "detail_url": "https://static.game-hololive-dreams.com/html/notice/7a4ac778c5d64a1ba38880d393921e515910fff5f15b6b14c4151dd6d5ff8c85/index.html",
+     "banner_asset_id": "img_banner_full_content-live-tower-261125",
+     "start_time": 1795572000000,
+     "start_time_utc": "2026-11-25T02:00:00Z",
+     "external_url": ""
+    },
+    {
+     "id": "notice-news-shop-missionpass-261201",
+     "title": "Mission Pass Desember 2026 Telah Dibuka!",
+     "type": 4,
+     "type_name": "information",
+     "detail_url": "https://static.game-hololive-dreams.com/html/notice/101bd02ff5a409f9e283a0365d0492d3a2b4285fafeedb985aee144d74b63bd5/index.html",
+     "banner_asset_id": "img_banner_full_shop-missionpass-261201",
+     "start_time": 1796068800000,
+     "start_time_utc": "2026-11-30T20:00:00Z",
+     "external_url": ""
+    },
+    {
+     "id": "notice-news-shop-membership-261201",
+     "title": "Stiker Membership Telah Ditambah!",
+     "type": 4,
+     "type_name": "information",
+     "detail_url": "https://static.game-hololive-dreams.com/html/notice/16f7131074763e6651337e1498652e4fd57ad104533c6f49ca656b6029801222/index.html",
+     "banner_asset_id": "img_banner_full_shop-membership-261201",
+     "start_time": 1796068800000,
+     "start_time_utc": "2026-11-30T20:00:00Z",
+     "external_url": ""
+    },
+    {
+     "id": "notice-marathon_event-normal-010",
+     "title": "Event Point Rally \"Malam Penuh Bintang dan Keceriaan\" sedang berlangsung!",
+     "type": 2,
+     "type_name": "event",
+     "detail_url": "https://static.game-hololive-dreams.com/html/notice/4e23c04068e58a7a6b7e751b6b597007243dac2bb85b18217977f6487a58d899/index.html",
      "banner_asset_id": "img_banner_full_marathon_event-normal-010",
-     "start_time": 1795528800000,
-     "start_time_utc": "2026-11-24T14:00:00Z",
+     "start_time": 1795662000000,
+     "start_time_utc": "2026-11-26T03:00:00Z",
+     "external_url": ""
+    },
+    {
+     "id": "notice-news-mission-shogi_celebration-261125",
+     "title": "Misi Peringatan Rilis Puka Puka Fight Telah Dimulai!",
+     "type": 4,
+     "type_name": "information",
+     "detail_url": "https://static.game-hololive-dreams.com/html/notice/0ac67db33dd4c8fb0dafe1a524be311ba25aabc495b9c4daadbe2f3b1c36670a/index.html",
+     "banner_asset_id": "img_banner_full_event-mission-shogi-celebration-261125",
+     "start_time": 1795572000000,
+     "start_time_utc": "2026-11-25T02:00:00Z",
+     "external_url": ""
+    },
+    {
+     "id": "notice-news-login_bonus-event-261125",
+     "title": "Bonus Login Peringatan Rilis Puka Puka Fight",
+     "type": 6,
+     "type_name": "campaign",
+     "detail_url": "https://static.game-hololive-dreams.com/html/notice/da5994b76105eaf9ca5750e198aad517f19a3105060b84e5e11cb16d86ce857e/index.html",
+     "banner_asset_id": "img_banner_full_login-bonus-event-261125",
+     "start_time": 1795572000000,
+     "start_time_utc": "2026-11-25T02:00:00Z",
+     "external_url": ""
+    },
+    {
+     "id": "notice-news-info-update-261125",
+     "title": "Pemberitahuan Pembaruan Versi 1.3.0",
+     "type": 3,
+     "type_name": "update",
+     "detail_url": "https://static.game-hololive-dreams.com/html/notice/cf6a12d5baac34453bc0f8302270caedd53bbb23039a3d243214b9f72745a1ea/index.html",
+     "banner_asset_id": "img_banner_full_update-info",
+     "start_time": 1795572000000,
+     "start_time_utc": "2026-11-25T02:00:00Z",
      "external_url": ""
     },
     {
@@ -66,61 +154,6 @@
      "external_url": ""
     },
     {
-     "id": "notice-news-birthday-chr-00022-261124",
-     "title": "Happy Birthday! Shirogane Noel",
-     "type": 6,
-     "type_name": "campaign",
-     "detail_url": "https://static.game-hololive-dreams.com/html/notice/862dd3c3b075d5f78aefef1dcadfa540e6e15487624cb6012f818b9e77764b5f/index.html",
-     "banner_asset_id": "img_banner_full_birthday-chr-00022-261124",
-     "start_time": 1795446000000,
-     "start_time_utc": "2026-11-23T15:00:00Z",
-     "external_url": ""
-    },
-    {
-     "id": "notice-news-gift-gp_bestgame-261120",
-     "title": "Pemenang \"Best Game\" Google Play 2026!",
-     "type": 4,
-     "type_name": "information",
-     "detail_url": "https://static.game-hololive-dreams.com/html/notice/3a304dc8902f63ae742a86a7e198c86bf411ccafa9ecac9ad06ee45a953797fd/index.html",
-     "banner_asset_id": "img_banner_full_gift-gp-bestgame-261120",
-     "start_time": 1795147200000,
-     "start_time_utc": "2026-11-20T04:00:00Z",
-     "external_url": ""
-    },
-    {
-     "id": "notice-news-gacha-pickup-261114",
-     "title": "Gacha Tamasya Indah Musim Gugur Telah Dimulai!",
-     "type": 1,
-     "type_name": "gacha",
-     "detail_url": "https://static.game-hololive-dreams.com/html/notice/ef2c9245aa42b2524310e670e87ed309542f234847f3c0e67413862b16688a7f/index.html",
-     "banner_asset_id": "img_banner_full_gacha-pickup-261114",
-     "start_time": 1794621600000,
-     "start_time_utc": "2026-11-14T02:00:00Z",
-     "external_url": ""
-    },
-    {
-     "id": "notice-news-shop-membership-261122-pre",
-     "title": "[PENGUMUMAN] Stiker Membership Telah Ditambah!",
-     "type": 4,
-     "type_name": "information",
-     "detail_url": "https://static.game-hololive-dreams.com/html/notice/4a1ef9798c9ae8031aec5bb2e53702ab2b90b0f52bb0aaa7338f8a79b1234aad/index.html",
-     "banner_asset_id": "img_banner_full_shop-membership-261201",
-     "start_time": 1795312800000,
-     "start_time_utc": "2026-11-22T02:00:00Z",
-     "external_url": ""
-    },
-    {
-     "id": "notice-marathon_event-relay-004",
-     "title": "Event Spotlight \"Jelajah Angin Musim Gugur\" dimulai!",
-     "type": 2,
-     "type_name": "event",
-     "detail_url": "https://static.game-hololive-dreams.com/html/notice/f867e31f5f7bdf35ff915cda95f716f7d0f8cb74335b2f664e445f72f3971af1/index.html",
-     "banner_asset_id": "img_banner_full_marathon_event-relay-004",
-     "start_time": 1794654000000,
-     "start_time_utc": "2026-11-14T11:00:00Z",
-     "external_url": ""
-    },
-    {
      "id": "notice-news-info-mv-release",
      "title": "Pengumuman mengenai tambahan video musik untuk beberapa lagu.",
      "type": 4,
@@ -132,28 +165,6 @@
      "external_url": ""
     },
     {
-     "id": "notice-news-shop-missionpass-261101",
-     "title": "Mission Pass November 2026 telah dibuka!",
-     "type": 4,
-     "type_name": "information",
-     "detail_url": "https://static.game-hololive-dreams.com/html/notice/15dc16ca136c50b7367e572ee19d5bac98fa701a6146b2bfe39538f63fba4e61/index.html",
-     "banner_asset_id": "img_banner_full_shop-missionpass-261101",
-     "start_time": 1793476800000,
-     "start_time_utc": "2026-10-31T20:00:00Z",
-     "external_url": ""
-    },
-    {
-     "id": "notice-news-shop-membership-261101",
-     "title": "Lencana telah ditambahkan di Membership!",
-     "type": 4,
-     "type_name": "information",
-     "detail_url": "https://static.game-hololive-dreams.com/html/notice/0a682c1a20b1205124104c3177e32b3d829da409698d5bcc4811f961d365af61/index.html",
-     "banner_asset_id": "img_banner_full_shop-membership-261101",
-     "start_time": 1793476800000,
-     "start_time_utc": "2026-10-31T20:00:00Z",
-     "external_url": ""
-    },
-    {
      "id": "notice-news-info-update-261028",
      "title": "Pemberitahuan Pembaruan untuk versi 1.2.100",
      "type": 3,
@@ -162,17 +173,6 @@
      "banner_asset_id": "img_banner_full_update-info",
      "start_time": 1793163600000,
      "start_time_utc": "2026-10-28T05:00:00Z",
-     "external_url": ""
-    },
-    {
-     "id": "notice-news-info-survey-261027",
-     "title": "Mengenai Pembagian Hadiah Survey",
-     "type": 4,
-     "type_name": "information",
-     "detail_url": "https://static.game-hololive-dreams.com/html/notice/1f11105e4bf6a73a5eb2ea9a8b4d8770d27e7081dcd11254575f0e0387cd0e62/index.html",
-     "banner_asset_id": "img_banner_full_info-survey-260828",
-     "start_time": 1793156400000,
-     "start_time_utc": "2026-10-28T03:00:00Z",
      "external_url": ""
     },
     {
@@ -349,22 +349,33 @@
    "display_type_name": "normal",
    "notices": [
     {
-     "id": "notice-mal-list-confirmed",
-     "title": "Kesalahan yang dikonfirmasi saat ini",
+     "id": "notice-mal-list-fixed",
+     "title": "Kendala yang Telah Diperbaiki",
      "type": 100,
      "type_name": "bug",
-     "detail_url": "https://static.game-hololive-dreams.com/html/notice/5ea6f4ed391ee535ca109f4af1a9a8b74f2e5fc592402746d93ca65642991a8d/index.html",
+     "detail_url": "https://static.game-hololive-dreams.com/html/notice/11204b8558b22f7a1faa82d8411aababc3ffd4c9a0e90ff2308af9bd912a3fd0/index.html",
      "banner_asset_id": "",
      "start_time": 1787875200000,
      "start_time_utc": "2026-08-28T00:00:00Z",
      "external_url": ""
     },
     {
-     "id": "notice-mal-list-fixed",
-     "title": "Kendala yang Telah Diperbaiki",
+     "id": "notice-mal-v1-3-0-post-update-issues",
+     "title": "Apology and Planned Response Regarding Issues Following the Ver.1.3.0 Update",
      "type": 100,
      "type_name": "bug",
-     "detail_url": "https://static.game-hololive-dreams.com/html/notice/6527406fc66529c89b55da90446406856365f13613acceffce1f96ad320ce20e/index.html",
+     "detail_url": "https://static.game-hololive-dreams.com/html/notice/0a5fdaa74239a35571536f5a86a5ada6d5b904b42b4c4c4d243f1f006bdef247/index.html",
+     "banner_asset_id": "",
+     "start_time": 1795779000000,
+     "start_time_utc": "2026-11-27T11:30:00Z",
+     "external_url": ""
+    },
+    {
+     "id": "notice-mal-list-confirmed",
+     "title": "Kesalahan yang dikonfirmasi saat ini",
+     "type": 100,
+     "type_name": "bug",
+     "detail_url": "https://static.game-hololive-dreams.com/html/notice/1cdc405335aa776f5b6263e97a7927fb62a3393c35ad7df33523d384e03ea98a/index.html",
      "banner_asset_id": "",
      "start_time": 1787875200000,
      "start_time_utc": "2026-08-28T00:00:00Z",
