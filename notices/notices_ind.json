@@ -11,6 +11,28 @@
    "display_type_name": "normal",
    "notices": [
     {
+     "id": "notice-news-gacha-pickup-261216-pre",
+     "title": "[PENGUMUMAN] Gacha Malam Liburan Gemerlap Dimulai!",
+     "type": 1,
+     "type_name": "gacha",
+     "detail_url": "https://static.game-hololive-dreams.com/html/notice/06590cd889680d6bb2c0a7ba62bcba433129791773582257a45a59c365b161a1/index.html",
+     "banner_asset_id": "img_banner_full_gacha-pickup-261216",
+     "start_time": 1797328800000,
+     "start_time_utc": "2026-12-15T10:00:00Z",
+     "external_url": ""
+    },
+    {
+     "id": "notice-marathon_event-relay-005-pre",
+     "title": "[PENGUMUMAN] Event Spotlight \"Embun Nafas di Langit Musim Dingin\" Dimulai!",
+     "type": 2,
+     "type_name": "event",
+     "detail_url": "https://static.game-hololive-dreams.com/html/notice/4ffb1f4f96a4fedbf474ffb1789aca0dafc18d1329204740c48577cea7e45104/index.html",
+     "banner_asset_id": "img_banner_full_marathon_event-relay-005",
+     "start_time": 1797328800000,
+     "start_time_utc": "2026-12-15T10:00:00Z",
+     "external_url": ""
+    },
+    {
      "id": "notice-news-gacha-pickup-261206",
      "title": "Gacha Hadiah Spesial: Aku!♡ Dimulai!",
      "type": 1,

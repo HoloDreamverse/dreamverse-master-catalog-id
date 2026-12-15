@@ -1,0 +1,3151 @@
+{
+  "currentVersion": "c5d099e9ef3e",
+  "files": {
+    "added": [],
+    "changed": [
+      {
+        "added": [
+          {
+            "data": {
+              "id": "la-card_flavor-00012-5-uniq-0126-00",
+              "text": "Berputarlah Ducky Merry-Go-Round\u2606"
+            },
+            "id": "la-card_flavor-00012-5-uniq-0126-00"
+          },
+          {
+            "data": {
+              "id": "la-card_flavor-00034-5-uniq-0127-00",
+              "text": "Berhias Cahaya Bintang Gemerlap"
+            },
+            "id": "la-card_flavor-00034-5-uniq-0127-00"
+          },
+          {
+            "data": {
+              "id": "la-card_flavor-04012-5-uniq-0129-00",
+              "text": "Pesta Kemilau Tropis"
+            },
+            "id": "la-card_flavor-04012-5-uniq-0129-00"
+          },
+          {
+            "data": {
+              "id": "la-card_flavor-06003-5-uniq-0128-00",
+              "text": "Dazzling Private Meeting"
+            },
+            "id": "la-card_flavor-06003-5-uniq-0128-00"
+          }
+        ],
+        "path": "master/data/LangCard_Ind.jsonl",
+        "removed": []
+      },
+      {
+        "added": [
+          {
+            "data": {
+              "id": "la-character_story-chr-00012-002",
+              "text": "Pesta Natal Shuba Gemerlap\u2606"
+            },
+            "id": "la-character_story-chr-00012-002"
+          },
+          {
+            "data": {
+              "id": "la-character_story-chr-00034-002",
+              "text": "Langkah Ragu Rubah Fennec di Kota"
+            },
+            "id": "la-character_story-chr-00034-002"
+          },
+          {
+            "data": {
+              "id": "la-character_story-chr-04012-002",
+              "text": "Malam Dansa Tikus Lincah"
+            },
+            "id": "la-character_story-chr-04012-002"
+          },
+          {
+            "data": {
+              "id": "la-character_story-chr-06003-002",
+              "text": "Si Gadis Positif & Jalan Gemerlap"
+            },
+            "id": "la-character_story-chr-06003-002"
+          }
+        ],
+        "path": "master/data/LangCharacterStory_Ind.jsonl",
+        "removed": []
+      },
+      {
+        "added": [
+          {
+            "data": {
+              "id": "la-name_cv-cmn_chr-00012_00012-5-uniq-0126-00_card-detail",
+              "text": "\u3010Berputarlah Ducky Merry-Go-Round\u2606 Subaru\u3011Obrolan"
+            },
+            "id": "la-name_cv-cmn_chr-00012_00012-5-uniq-0126-00_card-detail"
+          },
+          {
+            "data": {
+              "id": "la-name_cv-cmn_chr-00012_00012-5-uniq-0126-00_card-get"
+            },
+            "id": "la-name_cv-cmn_chr-00012_00012-5-uniq-0126-00_card-get"
+          },
+          {
+            "data": {
+              "id": "la-name_cv-cmn_chr-00012_00012-5-uniq-0126-00_card-potential-01",
+              "text": "\u3010Berputarlah Ducky Merry-Go-Round\u2606 Subaru\u3011Mekar 1"
+            },
+            "id": "la-name_cv-cmn_chr-00012_00012-5-uniq-0126-00_card-potential-01"
+          },
+          {
+            "data": {
+              "id": "la-name_cv-cmn_chr-00012_00012-5-uniq-0126-00_card-potential-02",
+              "text": "\u3010Berputarlah Ducky Merry-Go-Round\u2606 Subaru\u3011Mekar 2"
+            },
+            "id": "la-name_cv-cmn_chr-00012_00012-5-uniq-0126-00_card-potential-02"
+          },
+          {
+            "data": {
+              "id": "la-name_cv-cmn_chr-00012_00012-5-uniq-0126-00_card-potential-03",
+              "text": "\u3010Berputarlah Ducky Merry-Go-Round\u2606 Subaru\u3011Mekar 3"
+            },
+            "id": "la-name_cv-cmn_chr-00012_00012-5-uniq-0126-00_card-potential-03"
+          },
+          {
+            "data": {
+              "id": "la-name_cv-cmn_chr-00012_00012-5-uniq-0126-00_card-potential-04",
+              "text": "\u3010Berputarlah Ducky Merry-Go-Round\u2606 Subaru\u3011Mekar 4"
+            },
+            "id": "la-name_cv-cmn_chr-00012_00012-5-uniq-0126-00_card-potential-04"
+          },
+          {
+            "data": {
+              "id": "la-name_cv-cmn_chr-00012_00012-5-uniq-0126-00_card-potential-05",
+              "text": "\u3010Berputarlah Ducky Merry-Go-Round\u2606 Subaru\u3011Mekar 5"
+            },
+            "id": "la-name_cv-cmn_chr-00012_00012-5-uniq-0126-00_card-potential-05"
+          },
+          {
+            "data": {
+              "id": "la-name_cv-cmn_chr-00034_00034-5-uniq-0127-00_card-detail",
+              "text": "\u3010Berhias Cahaya Bintang Gemerlap Polka\u3011Obrolan"
+            },
+            "id": "la-name_cv-cmn_chr-00034_00034-5-uniq-0127-00_card-detail"
+          },
+          {
+            "data": {
+              "id": "la-name_cv-cmn_chr-00034_00034-5-uniq-0127-00_card-get"
+            },
+            "id": "la-name_cv-cmn_chr-00034_00034-5-uniq-0127-00_card-get"
+          },
+          {
+            "data": {
+              "id": "la-name_cv-cmn_chr-00034_00034-5-uniq-0127-00_card-potential-01",
+              "text": "\u3010Berhias Cahaya Bintang Gemerlap Polka\u3011Mekar 1"
+            },
+            "id": "la-name_cv-cmn_chr-00034_00034-5-uniq-0127-00_card-potential-01"
+          },
+          {
+            "data": {
+              "id": "la-name_cv-cmn_chr-00034_00034-5-uniq-0127-00_card-potential-02",
+              "text": "\u3010Berhias Cahaya Bintang Gemerlap Polka\u3011Mekar 2"
+            },
+            "id": "la-name_cv-cmn_chr-00034_00034-5-uniq-0127-00_card-potential-02"
+          },
+          {
+            "data": {
+              "id": "la-name_cv-cmn_chr-00034_00034-5-uniq-0127-00_card-potential-03",
+              "text": "\u3010Berhias Cahaya Bintang Gemerlap Polka\u3011Mekar 3"
+            },
+            "id": "la-name_cv-cmn_chr-00034_00034-5-uniq-0127-00_card-potential-03"
+          },
+          {
+            "data": {
+              "id": "la-name_cv-cmn_chr-00034_00034-5-uniq-0127-00_card-potential-04",
+              "text": "\u3010Berhias Cahaya Bintang Gemerlap Polka\u3011Mekar 4"
+            },
+            "id": "la-name_cv-cmn_chr-00034_00034-5-uniq-0127-00_card-potential-04"
+          },
+          {
+            "data": {
+              "id": "la-name_cv-cmn_chr-00034_00034-5-uniq-0127-00_card-potential-05",
+              "text": "\u3010Berhias Cahaya Bintang Gemerlap Polka\u3011Mekar 5"
+            },
+            "id": "la-name_cv-cmn_chr-00034_00034-5-uniq-0127-00_card-potential-05"
+          },
+          {
+            "data": {
+              "id": "la-name_cv-cmn_chr-04012_04012-5-uniq-0129-00_card-detail",
+              "text": "\u3010Pesta Kemilau Tropis Baelz\u3011Obrolan"
+            },
+            "id": "la-name_cv-cmn_chr-04012_04012-5-uniq-0129-00_card-detail"
+          },
+          {
+            "data": {
+              "id": "la-name_cv-cmn_chr-04012_04012-5-uniq-0129-00_card-get"
+            },
+            "id": "la-name_cv-cmn_chr-04012_04012-5-uniq-0129-00_card-get"
+          },
+          {
+            "data": {
+              "id": "la-name_cv-cmn_chr-04012_04012-5-uniq-0129-00_card-potential-01",
+              "text": "\u3010Pesta Kemilau Tropis Baelz\u3011Mekar 1"
+            },
+            "id": "la-name_cv-cmn_chr-04012_04012-5-uniq-0129-00_card-potential-01"
+          },
+          {
+            "data": {
+              "id": "la-name_cv-cmn_chr-04012_04012-5-uniq-0129-00_card-potential-02",
+              "text": "\u3010Pesta Kemilau Tropis Baelz\u3011Mekar 2"
+            },
+            "id": "la-name_cv-cmn_chr-04012_04012-5-uniq-0129-00_card-potential-02"
+          },
+          {
+            "data": {
+              "id": "la-name_cv-cmn_chr-04012_04012-5-uniq-0129-00_card-potential-03",
+              "text": "\u3010Pesta Kemilau Tropis Baelz\u3011Mekar 3"
+            },
+            "id": "la-name_cv-cmn_chr-04012_04012-5-uniq-0129-00_card-potential-03"
+          },
+          {
+            "data": {
+              "id": "la-name_cv-cmn_chr-04012_04012-5-uniq-0129-00_card-potential-04",
+              "text": "\u3010Pesta Kemilau Tropis Baelz\u3011Mekar 4"
+            },
+            "id": "la-name_cv-cmn_chr-04012_04012-5-uniq-0129-00_card-potential-04"
+          },
+          {
+            "data": {
+              "id": "la-name_cv-cmn_chr-04012_04012-5-uniq-0129-00_card-potential-05",
+              "text": "\u3010Pesta Kemilau Tropis Baelz\u3011Mekar 5"
+            },
+            "id": "la-name_cv-cmn_chr-04012_04012-5-uniq-0129-00_card-potential-05"
+          },
+          {
+            "data": {
+              "id": "la-name_cv-cmn_chr-06003_06003-5-uniq-0128-00_card-detail",
+              "text": "\u3010Dazzling Private Meeting Ririka\u3011Obrolan"
+            },
+            "id": "la-name_cv-cmn_chr-06003_06003-5-uniq-0128-00_card-detail"
+          },
+          {
+            "data": {
+              "id": "la-name_cv-cmn_chr-06003_06003-5-uniq-0128-00_card-get"
+            },
+            "id": "la-name_cv-cmn_chr-06003_06003-5-uniq-0128-00_card-get"
+          },
+          {
+            "data": {
+              "id": "la-name_cv-cmn_chr-06003_06003-5-uniq-0128-00_card-potential-01",
+              "text": "\u3010Dazzling Private Meeting Ririka\u3011Mekar 1"
+            },
+            "id": "la-name_cv-cmn_chr-06003_06003-5-uniq-0128-00_card-potential-01"
+          },
+          {
+            "data": {
+              "id": "la-name_cv-cmn_chr-06003_06003-5-uniq-0128-00_card-potential-02",
+              "text": "\u3010Dazzling Private Meeting Ririka\u3011Mekar 2"
+            },
+            "id": "la-name_cv-cmn_chr-06003_06003-5-uniq-0128-00_card-potential-02"
+          },
+          {
+            "data": {
+              "id": "la-name_cv-cmn_chr-06003_06003-5-uniq-0128-00_card-potential-03",
+              "text": "\u3010Dazzling Private Meeting Ririka\u3011Mekar 3"
+            },
+            "id": "la-name_cv-cmn_chr-06003_06003-5-uniq-0128-00_card-potential-03"
+          },
+          {
+            "data": {
+              "id": "la-name_cv-cmn_chr-06003_06003-5-uniq-0128-00_card-potential-04",
+              "text": "\u3010Dazzling Private Meeting Ririka\u3011Mekar 4"
+            },
+            "id": "la-name_cv-cmn_chr-06003_06003-5-uniq-0128-00_card-potential-04"
+          },
+          {
+            "data": {
+              "id": "la-name_cv-cmn_chr-06003_06003-5-uniq-0128-00_card-potential-05",
+              "text": "\u3010Dazzling Private Meeting Ririka\u3011Mekar 5"
+            },
+            "id": "la-name_cv-cmn_chr-06003_06003-5-uniq-0128-00_card-potential-05"
+          },
+          {
+            "data": {
+              "id": "la-name_cv-live_cmn_chr-00012_00012-5-uniq-0126-00_skill-card",
+              "text": "\u3010Berputarlah Ducky Merry-Go-Round\u2606 Subaru\u3011Skill"
+            },
+            "id": "la-name_cv-live_cmn_chr-00012_00012-5-uniq-0126-00_skill-card"
+          },
+          {
+            "data": {
+              "id": "la-name_cv-live_cmn_chr-00012_00012-5-uniq-0126-00_start-card",
+              "text": "\u3010Berputarlah Ducky Merry-Go-Round\u2606 Subaru\u3011Live Dimulai "
+            },
+            "id": "la-name_cv-live_cmn_chr-00012_00012-5-uniq-0126-00_start-card"
+          },
+          {
+            "data": {
+              "id": "la-name_cv-live_cmn_chr-00034_00034-5-uniq-0127-00_skill-card",
+              "text": "\u3010Berhias Cahaya Bintang Gemerlap Polka\u3011Skill"
+            },
+            "id": "la-name_cv-live_cmn_chr-00034_00034-5-uniq-0127-00_skill-card"
+          },
+          {
+            "data": {
+              "id": "la-name_cv-live_cmn_chr-00034_00034-5-uniq-0127-00_start-card",
+              "text": "\u3010Berhias Cahaya Bintang Gemerlap Polka\u3011Live Dimulai "
+            },
+            "id": "la-name_cv-live_cmn_chr-00034_00034-5-uniq-0127-00_start-card"
+          },
+          {
+            "data": {
+              "id": "la-name_cv-live_cmn_chr-04012_04012-5-uniq-0129-00_skill-card",
+              "text": "\u3010Pesta Kemilau Tropis Baelz\u3011Skill"
+            },
+            "id": "la-name_cv-live_cmn_chr-04012_04012-5-uniq-0129-00_skill-card"
+          },
+          {
+            "data": {
+              "id": "la-name_cv-live_cmn_chr-04012_04012-5-uniq-0129-00_start-card",
+              "text": "\u3010Pesta Kemilau Tropis Baelz\u3011Live Dimulai "
+            },
+            "id": "la-name_cv-live_cmn_chr-04012_04012-5-uniq-0129-00_start-card"
+          },
+          {
+            "data": {
+              "id": "la-name_cv-live_cmn_chr-06003_06003-5-uniq-0128-00_skill-card",
+              "text": "\u3010Dazzling Private Meeting Ririka\u3011Skill"
+            },
+            "id": "la-name_cv-live_cmn_chr-06003_06003-5-uniq-0128-00_skill-card"
+          },
+          {
+            "data": {
+              "id": "la-name_cv-live_cmn_chr-06003_06003-5-uniq-0128-00_start-card",
+              "text": "\u3010Dazzling Private Meeting Ririka\u3011Live Dimulai "
+            },
+            "id": "la-name_cv-live_cmn_chr-06003_06003-5-uniq-0128-00_start-card"
+          },
+          {
+            "data": {
+              "id": "la-name_cv-live_dial_chr-00001_00034-5-uniq-0127-00_00001-to-00034",
+              "text": "\u3010Berhias Cahaya Bintang Gemerlap Polka\u3011Sora&Polka"
+            },
+            "id": "la-name_cv-live_dial_chr-00001_00034-5-uniq-0127-00_00001-to-00034"
+          },
+          {
+            "data": {
+              "id": "la-name_cv-live_dial_chr-00001_00034-5-uniq-0127-00_00034-to-00001",
+              "text": "\u3010Berhias Cahaya Bintang Gemerlap Polka\u3011Polka&Sora"
+            },
+            "id": "la-name_cv-live_dial_chr-00001_00034-5-uniq-0127-00_00034-to-00001"
+          },
+          {
+            "data": {
+              "id": "la-name_cv-live_dial_chr-00004_00012-5-uniq-0126-00_00004-to-00012",
+              "text": "\u3010Berputarlah Ducky Merry-Go-Round\u2606 Subaru\u3011Aki&Subaru"
+            },
+            "id": "la-name_cv-live_dial_chr-00004_00012-5-uniq-0126-00_00004-to-00012"
+          },
+          {
+            "data": {
+              "id": "la-name_cv-live_dial_chr-00004_00012-5-uniq-0126-00_00012-to-00004",
+              "text": "\u3010Berputarlah Ducky Merry-Go-Round\u2606 Subaru\u3011Subaru&Aki"
+            },
+            "id": "la-name_cv-live_dial_chr-00004_00012-5-uniq-0126-00_00012-to-00004"
+          },
+          {
+            "data": {
+              "id": "la-name_cv-live_dial_chr-00005_06003-5-uniq-0128-00_00005-to-06003",
+              "text": "\u3010Dazzling Private Meeting Ririka\u3011Haato&Ririka"
+            },
+            "id": "la-name_cv-live_dial_chr-00005_06003-5-uniq-0128-00_00005-to-06003"
+          },
+          {
+            "data": {
+              "id": "la-name_cv-live_dial_chr-00005_06003-5-uniq-0128-00_06003-to-00005",
+              "text": "\u3010Dazzling Private Meeting Ririka\u3011Ririka&Haato"
+            },
+            "id": "la-name_cv-live_dial_chr-00005_06003-5-uniq-0128-00_06003-to-00005"
+          },
+          {
+            "data": {
+              "id": "la-name_cv-live_dial_chr-00006_00034-5-uniq-0127-00_00006-to-00034",
+              "text": "\u3010Berhias Cahaya Bintang Gemerlap Polka\u3011Fubuki&Polka"
+            },
+            "id": "la-name_cv-live_dial_chr-00006_00034-5-uniq-0127-00_00006-to-00034"
+          },
+          {
+            "data": {
+              "id": "la-name_cv-live_dial_chr-00006_00034-5-uniq-0127-00_00034-to-00006",
+              "text": "\u3010Berhias Cahaya Bintang Gemerlap Polka\u3011Polka&Fubuki"
+            },
+            "id": "la-name_cv-live_dial_chr-00006_00034-5-uniq-0127-00_00034-to-00006"
+          },
+          {
+            "data": {
+              "id": "la-name_cv-live_dial_chr-00012_00012-5-uniq-0126-00_00004-to-00012",
+              "text": "\u3010Berputarlah Ducky Merry-Go-Round\u2606 Subaru\u3011Aki&Subaru"
+            },
+            "id": "la-name_cv-live_dial_chr-00012_00012-5-uniq-0126-00_00004-to-00012"
+          },
+          {
+            "data": {
+              "id": "la-name_cv-live_dial_chr-00012_00012-5-uniq-0126-00_00012-to-00004",
+              "text": "\u3010Berputarlah Ducky Merry-Go-Round\u2606 Subaru\u3011Subaru&Aki"
+            },
+            "id": "la-name_cv-live_dial_chr-00012_00012-5-uniq-0126-00_00012-to-00004"
+          },
+          {
+            "data": {
+              "id": "la-name_cv-live_dial_chr-00012_00012-5-uniq-0126-00_00012-to-00016",
+              "text": "\u3010Berputarlah Ducky Merry-Go-Round\u2606 Subaru\u3011Subaru&Okayu"
+            },
+            "id": "la-name_cv-live_dial_chr-00012_00012-5-uniq-0126-00_00012-to-00016"
+          },
+          {
+            "data": {
+              "id": "la-name_cv-live_dial_chr-00012_00012-5-uniq-0126-00_00012-to-00031",
+              "text": "\u3010Berputarlah Ducky Merry-Go-Round\u2606 Subaru\u3011Subaru&Nene"
+            },
+            "id": "la-name_cv-live_dial_chr-00012_00012-5-uniq-0126-00_00012-to-00031"
+          },
+          {
+            "data": {
+              "id": "la-name_cv-live_dial_chr-00012_00012-5-uniq-0126-00_00012-to-00035",
+              "text": "\u3010Berputarlah Ducky Merry-Go-Round\u2606 Subaru\u3011Subaru&La+"
+            },
+            "id": "la-name_cv-live_dial_chr-00012_00012-5-uniq-0126-00_00012-to-00035"
+          },
+          {
+            "data": {
+              "id": "la-name_cv-live_dial_chr-00012_00012-5-uniq-0126-00_00016-to-00012",
+              "text": "\u3010Berputarlah Ducky Merry-Go-Round\u2606 Subaru\u3011Okayu&Subaru"
+            },
+            "id": "la-name_cv-live_dial_chr-00012_00012-5-uniq-0126-00_00016-to-00012"
+          },
+          {
+            "data": {
+              "id": "la-name_cv-live_dial_chr-00012_00012-5-uniq-0126-00_00031-to-00012",
+              "text": "\u3010Berputarlah Ducky Merry-Go-Round\u2606 Subaru\u3011Nene&Subaru"
+            },
+            "id": "la-name_cv-live_dial_chr-00012_00012-5-uniq-0126-00_00031-to-00012"
+          },
+          {
+            "data": {
+              "id": "la-name_cv-live_dial_chr-00012_00012-5-uniq-0126-00_00035-to-00012",
+              "text": "\u3010Berputarlah Ducky Merry-Go-Round\u2606 Subaru\u3011La+&Subaru"
+            },
+            "id": "la-name_cv-live_dial_chr-00012_00012-5-uniq-0126-00_00035-to-00012"
+          },
+          {
+            "data": {
+              "id": "la-name_cv-live_dial_chr-00012_00012-5-uniq-0126-00_myself",
+              "text": "\u3010Berputarlah Ducky Merry-Go-Round\u2606 Subaru\u3011Skill SP"
+            },
+            "id": "la-name_cv-live_dial_chr-00012_00012-5-uniq-0126-00_myself"
+          },
+          {
+            "data": {
+              "id": "la-name_cv-live_dial_chr-00016_00012-5-uniq-0126-00_00012-to-00016",
+              "text": "\u3010Berputarlah Ducky Merry-Go-Round\u2606 Subaru\u3011Subaru&Okayu"
+            },
+            "id": "la-name_cv-live_dial_chr-00016_00012-5-uniq-0126-00_00012-to-00016"
+          },
+          {
+            "data": {
+              "id": "la-name_cv-live_dial_chr-00016_00012-5-uniq-0126-00_00016-to-00012",
+              "text": "\u3010Berputarlah Ducky Merry-Go-Round\u2606 Subaru\u3011Okayu&Subaru"
+            },
+            "id": "la-name_cv-live_dial_chr-00016_00012-5-uniq-0126-00_00016-to-00012"
+          },
+          {
+            "data": {
+              "id": "la-name_cv-live_dial_chr-00018_00034-5-uniq-0127-00_00018-to-00034",
+              "text": "\u3010Berhias Cahaya Bintang Gemerlap Polka\u3011Suisei&Polka"
+            },
+            "id": "la-name_cv-live_dial_chr-00018_00034-5-uniq-0127-00_00018-to-00034"
+          },
+          {
+            "data": {
+              "id": "la-name_cv-live_dial_chr-00018_00034-5-uniq-0127-00_00034-to-00018",
+              "text": "\u3010Berhias Cahaya Bintang Gemerlap Polka\u3011Polka&Suisei"
+            },
+            "id": "la-name_cv-live_dial_chr-00018_00034-5-uniq-0127-00_00034-to-00018"
+          },
+          {
+            "data": {
+              "id": "la-name_cv-live_dial_chr-00027_04012-5-uniq-0129-00_00027-to-04012",
+              "text": "\u3010Pesta Kemilau Tropis Baelz\u3011Towa&Baelz"
+            },
+            "id": "la-name_cv-live_dial_chr-00027_04012-5-uniq-0129-00_00027-to-04012"
+          },
+          {
+            "data": {
+              "id": "la-name_cv-live_dial_chr-00027_04012-5-uniq-0129-00_04012-to-00027",
+              "text": "\u3010Pesta Kemilau Tropis Baelz\u3011Baelz&Towa"
+            },
+            "id": "la-name_cv-live_dial_chr-00027_04012-5-uniq-0129-00_04012-to-00027"
+          },
+          {
+            "data": {
+              "id": "la-name_cv-live_dial_chr-00031_00012-5-uniq-0126-00_00012-to-00031",
+              "text": "\u3010Berputarlah Ducky Merry-Go-Round\u2606 Subaru\u3011Subaru&Nene"
+            },
+            "id": "la-name_cv-live_dial_chr-00031_00012-5-uniq-0126-00_00012-to-00031"
+          },
+          {
+            "data": {
+              "id": "la-name_cv-live_dial_chr-00031_00012-5-uniq-0126-00_00031-to-00012",
+              "text": "\u3010Berputarlah Ducky Merry-Go-Round\u2606 Subaru\u3011Nene&Subaru"
+            },
+            "id": "la-name_cv-live_dial_chr-00031_00012-5-uniq-0126-00_00031-to-00012"
+          },
+          {
+            "data": {
+              "id": "la-name_cv-live_dial_chr-00032_00034-5-uniq-0127-00_00032-to-00034",
+              "text": "\u3010Berhias Cahaya Bintang Gemerlap Polka\u3011Botan&Polka"
+            },
+            "id": "la-name_cv-live_dial_chr-00032_00034-5-uniq-0127-00_00032-to-00034"
+          },
+          {
+            "data": {
+              "id": "la-name_cv-live_dial_chr-00032_00034-5-uniq-0127-00_00034-to-00032",
+              "text": "\u3010Berhias Cahaya Bintang Gemerlap Polka\u3011Polka&Botan"
+            },
+            "id": "la-name_cv-live_dial_chr-00032_00034-5-uniq-0127-00_00034-to-00032"
+          },
+          {
+            "data": {
+              "id": "la-name_cv-live_dial_chr-00034_00034-5-uniq-0127-00_00001-to-00034",
+              "text": "\u3010Berhias Cahaya Bintang Gemerlap Polka\u3011Sora&Polka"
+            },
+            "id": "la-name_cv-live_dial_chr-00034_00034-5-uniq-0127-00_00001-to-00034"
+          },
+          {
+            "data": {
+              "id": "la-name_cv-live_dial_chr-00034_00034-5-uniq-0127-00_00006-to-00034",
+              "text": "\u3010Berhias Cahaya Bintang Gemerlap Polka\u3011Fubuki&Polka"
+            },
+            "id": "la-name_cv-live_dial_chr-00034_00034-5-uniq-0127-00_00006-to-00034"
+          },
+          {
+            "data": {
+              "id": "la-name_cv-live_dial_chr-00034_00034-5-uniq-0127-00_00018-to-00034",
+              "text": "\u3010Berhias Cahaya Bintang Gemerlap Polka\u3011Suisei&Polka"
+            },
+            "id": "la-name_cv-live_dial_chr-00034_00034-5-uniq-0127-00_00018-to-00034"
+          },
+          {
+            "data": {
+              "id": "la-name_cv-live_dial_chr-00034_00034-5-uniq-0127-00_00032-to-00034",
+              "text": "\u3010Berhias Cahaya Bintang Gemerlap Polka\u3011Botan&Polka"
+            },
+            "id": "la-name_cv-live_dial_chr-00034_00034-5-uniq-0127-00_00032-to-00034"
+          },
+          {
+            "data": {
+              "id": "la-name_cv-live_dial_chr-00034_00034-5-uniq-0127-00_00034-to-00001",
+              "text": "\u3010Berhias Cahaya Bintang Gemerlap Polka\u3011Polka&Sora"
+            },
+            "id": "la-name_cv-live_dial_chr-00034_00034-5-uniq-0127-00_00034-to-00001"
+          },
+          {
+            "data": {
+              "id": "la-name_cv-live_dial_chr-00034_00034-5-uniq-0127-00_00034-to-00006",
+              "text": "\u3010Berhias Cahaya Bintang Gemerlap Polka\u3011Polka&Fubuki"
+            },
+            "id": "la-name_cv-live_dial_chr-00034_00034-5-uniq-0127-00_00034-to-00006"
+          },
+          {
+            "data": {
+              "id": "la-name_cv-live_dial_chr-00034_00034-5-uniq-0127-00_00034-to-00018",
+              "text": "\u3010Berhias Cahaya Bintang Gemerlap Polka\u3011Polka&Suisei"
+            },
+            "id": "la-name_cv-live_dial_chr-00034_00034-5-uniq-0127-00_00034-to-00018"
+          },
+          {
+            "data": {
+              "id": "la-name_cv-live_dial_chr-00034_00034-5-uniq-0127-00_00034-to-00032",
+              "text": "\u3010Berhias Cahaya Bintang Gemerlap Polka\u3011Polka&Botan"
+            },
+            "id": "la-name_cv-live_dial_chr-00034_00034-5-uniq-0127-00_00034-to-00032"
+          },
+          {
+            "data": {
+              "id": "la-name_cv-live_dial_chr-00034_00034-5-uniq-0127-00_myself",
+              "text": "\u3010Berhias Cahaya Bintang Gemerlap Polka\u3011Skill SP"
+            },
+            "id": "la-name_cv-live_dial_chr-00034_00034-5-uniq-0127-00_myself"
+          },
+          {
+            "data": {
+              "id": "la-name_cv-live_dial_chr-00035_00012-5-uniq-0126-00_00012-to-00035",
+              "text": "\u3010Berputarlah Ducky Merry-Go-Round\u2606 Subaru\u3011Subaru&La+"
+            },
+            "id": "la-name_cv-live_dial_chr-00035_00012-5-uniq-0126-00_00012-to-00035"
+          },
+          {
+            "data": {
+              "id": "la-name_cv-live_dial_chr-00035_00012-5-uniq-0126-00_00035-to-00012",
+              "text": "\u3010Berputarlah Ducky Merry-Go-Round\u2606 Subaru\u3011La+&Subaru"
+            },
+            "id": "la-name_cv-live_dial_chr-00035_00012-5-uniq-0126-00_00035-to-00012"
+          },
+          {
+            "data": {
+              "id": "la-name_cv-live_dial_chr-00037_06003-5-uniq-0128-00_00037-to-06003",
+              "text": "\u3010Dazzling Private Meeting Ririka\u3011Koyori&Ririka"
+            },
+            "id": "la-name_cv-live_dial_chr-00037_06003-5-uniq-0128-00_00037-to-06003"
+          },
+          {
+            "data": {
+              "id": "la-name_cv-live_dial_chr-00037_06003-5-uniq-0128-00_06003-to-00037",
+              "text": "\u3010Dazzling Private Meeting Ririka\u3011Ririka&Koyori"
+            },
+            "id": "la-name_cv-live_dial_chr-00037_06003-5-uniq-0128-00_06003-to-00037"
+          },
+          {
+            "data": {
+              "id": "la-name_cv-live_dial_chr-03004_04012-5-uniq-0129-00_03004-to-04012",
+              "text": "\u3010Pesta Kemilau Tropis Baelz\u3011Ollie&Baelz"
+            },
+            "id": "la-name_cv-live_dial_chr-03004_04012-5-uniq-0129-00_03004-to-04012"
+          },
+          {
+            "data": {
+              "id": "la-name_cv-live_dial_chr-03004_04012-5-uniq-0129-00_04012-to-03004",
+              "text": "\u3010Pesta Kemilau Tropis Baelz\u3011Baelz&Ollie"
+            },
+            "id": "la-name_cv-live_dial_chr-03004_04012-5-uniq-0129-00_04012-to-03004"
+          },
+          {
+            "data": {
+              "id": "la-name_cv-live_dial_chr-03007_06003-5-uniq-0128-00_03007-to-06003",
+              "text": "\u3010Dazzling Private Meeting Ririka\u3011Zeta&Ririka"
+            },
+            "id": "la-name_cv-live_dial_chr-03007_06003-5-uniq-0128-00_03007-to-06003"
+          },
+          {
+            "data": {
+              "id": "la-name_cv-live_dial_chr-03007_06003-5-uniq-0128-00_06003-to-03007",
+              "text": "\u3010Dazzling Private Meeting Ririka\u3011Ririka&Zeta"
+            },
+            "id": "la-name_cv-live_dial_chr-03007_06003-5-uniq-0128-00_06003-to-03007"
+          },
+          {
+            "data": {
+              "id": "la-name_cv-live_dial_chr-04007_04012-5-uniq-0129-00_04007-to-04012",
+              "text": "\u3010Pesta Kemilau Tropis Baelz\u3011IRyS&Baelz"
+            },
+            "id": "la-name_cv-live_dial_chr-04007_04012-5-uniq-0129-00_04007-to-04012"
+          },
+          {
+            "data": {
+              "id": "la-name_cv-live_dial_chr-04007_04012-5-uniq-0129-00_04012-to-04007",
+              "text": "\u3010Pesta Kemilau Tropis Baelz\u3011Baelz&IRyS"
+            },
+            "id": "la-name_cv-live_dial_chr-04007_04012-5-uniq-0129-00_04012-to-04007"
+          },
+          {
+            "data": {
+              "id": "la-name_cv-live_dial_chr-04010_04012-5-uniq-0129-00_04010-to-04012",
+              "text": "\u3010Pesta Kemilau Tropis Baelz\u3011Kronii&Baelz"
+            },
+            "id": "la-name_cv-live_dial_chr-04010_04012-5-uniq-0129-00_04010-to-04012"
+          },
+          {
+            "data": {
+              "id": "la-name_cv-live_dial_chr-04010_04012-5-uniq-0129-00_04012-to-04010",
+              "text": "\u3010Pesta Kemilau Tropis Baelz\u3011Baelz&Kronii"
+            },
+            "id": "la-name_cv-live_dial_chr-04010_04012-5-uniq-0129-00_04012-to-04010"
+          },
+          {
+            "data": {
+              "id": "la-name_cv-live_dial_chr-04012_04012-5-uniq-0129-00_00027-to-04012",
+              "text": "\u3010Pesta Kemilau Tropis Baelz\u3011Towa&Baelz"
+            },
+            "id": "la-name_cv-live_dial_chr-04012_04012-5-uniq-0129-00_00027-to-04012"
+          },
+          {
+            "data": {
+              "id": "la-name_cv-live_dial_chr-04012_04012-5-uniq-0129-00_03004-to-04012",
+              "text": "\u3010Pesta Kemilau Tropis Baelz\u3011Ollie&Baelz"
+            },
+            "id": "la-name_cv-live_dial_chr-04012_04012-5-uniq-0129-00_03004-to-04012"
+          },
+          {
+            "data": {
+              "id": "la-name_cv-live_dial_chr-04012_04012-5-uniq-0129-00_04007-to-04012",
+              "text": "\u3010Pesta Kemilau Tropis Baelz\u3011IRyS&Baelz"
+            },
+            "id": "la-name_cv-live_dial_chr-04012_04012-5-uniq-0129-00_04007-to-04012"
+          },
+          {
+            "data": {
+              "id": "la-name_cv-live_dial_chr-04012_04012-5-uniq-0129-00_04010-to-04012",
+              "text": "\u3010Pesta Kemilau Tropis Baelz\u3011Kronii&Baelz"
+            },
+            "id": "la-name_cv-live_dial_chr-04012_04012-5-uniq-0129-00_04010-to-04012"
+          },
+          {
+            "data": {
+              "id": "la-name_cv-live_dial_chr-04012_04012-5-uniq-0129-00_04012-to-00027",
+              "text": "\u3010Pesta Kemilau Tropis Baelz\u3011Baelz&Towa"
+            },
+            "id": "la-name_cv-live_dial_chr-04012_04012-5-uniq-0129-00_04012-to-00027"
+          },
+          {
+            "data": {
+              "id": "la-name_cv-live_dial_chr-04012_04012-5-uniq-0129-00_04012-to-03004",
+              "text": "\u3010Pesta Kemilau Tropis Baelz\u3011Baelz&Ollie"
+            },
+            "id": "la-name_cv-live_dial_chr-04012_04012-5-uniq-0129-00_04012-to-03004"
+          },
+          {
+            "data": {
+              "id": "la-name_cv-live_dial_chr-04012_04012-5-uniq-0129-00_04012-to-04007",
+              "text": "\u3010Pesta Kemilau Tropis Baelz\u3011Baelz&IRyS"
+            },
+            "id": "la-name_cv-live_dial_chr-04012_04012-5-uniq-0129-00_04012-to-04007"
+          },
+          {
+            "data": {
+              "id": "la-name_cv-live_dial_chr-04012_04012-5-uniq-0129-00_04012-to-04010",
+              "text": "\u3010Pesta Kemilau Tropis Baelz\u3011Baelz&Kronii"
+            },
+            "id": "la-name_cv-live_dial_chr-04012_04012-5-uniq-0129-00_04012-to-04010"
+          },
+          {
+            "data": {
+              "id": "la-name_cv-live_dial_chr-04012_04012-5-uniq-0129-00_myself",
+              "text": "\u3010Pesta Kemilau Tropis Baelz\u3011Skill SP"
+            },
+            "id": "la-name_cv-live_dial_chr-04012_04012-5-uniq-0129-00_myself"
+          },
+          {
+            "data": {
+              "id": "la-name_cv-live_dial_chr-06003_06003-5-uniq-0128-00_00005-to-06003",
+              "text": "\u3010Dazzling Private Meeting Ririka\u3011Haato&Ririka"
+            },
+            "id": "la-name_cv-live_dial_chr-06003_06003-5-uniq-0128-00_00005-to-06003"
+          },
+          {
+            "data": {
+              "id": "la-name_cv-live_dial_chr-06003_06003-5-uniq-0128-00_00037-to-06003",
+              "text": "\u3010Dazzling Private Meeting Ririka\u3011Koyori&Ririka"
+            },
+            "id": "la-name_cv-live_dial_chr-06003_06003-5-uniq-0128-00_00037-to-06003"
+          },
+          {
+            "data": {
+              "id": "la-name_cv-live_dial_chr-06003_06003-5-uniq-0128-00_03007-to-06003",
+              "text": "\u3010Dazzling Private Meeting Ririka\u3011Zeta&Ririka"
+            },
+            "id": "la-name_cv-live_dial_chr-06003_06003-5-uniq-0128-00_03007-to-06003"
+          },
+          {
+            "data": {
+              "id": "la-name_cv-live_dial_chr-06003_06003-5-uniq-0128-00_06003-to-00005",
+              "text": "\u3010Dazzling Private Meeting Ririka\u3011Ririka&Haato"
+            },
+            "id": "la-name_cv-live_dial_chr-06003_06003-5-uniq-0128-00_06003-to-00005"
+          },
+          {
+            "data": {
+              "id": "la-name_cv-live_dial_chr-06003_06003-5-uniq-0128-00_06003-to-00037",
+              "text": "\u3010Dazzling Private Meeting Ririka\u3011Ririka&Koyori"
+            },
+            "id": "la-name_cv-live_dial_chr-06003_06003-5-uniq-0128-00_06003-to-00037"
+          },
+          {
+            "data": {
+              "id": "la-name_cv-live_dial_chr-06003_06003-5-uniq-0128-00_06003-to-03007",
+              "text": "\u3010Dazzling Private Meeting Ririka\u3011Ririka&Zeta"
+            },
+            "id": "la-name_cv-live_dial_chr-06003_06003-5-uniq-0128-00_06003-to-03007"
+          },
+          {
+            "data": {
+              "id": "la-name_cv-live_dial_chr-06003_06003-5-uniq-0128-00_06003-to-06004",
+              "text": "\u3010Dazzling Private Meeting Ririka\u3011Ririka&Raden"
+            },
+            "id": "la-name_cv-live_dial_chr-06003_06003-5-uniq-0128-00_06003-to-06004"
+          },
+          {
+            "data": {
+              "id": "la-name_cv-live_dial_chr-06003_06003-5-uniq-0128-00_06004-to-06003",
+              "text": "\u3010Dazzling Private Meeting Ririka\u3011Raden&Ririka"
+            },
+            "id": "la-name_cv-live_dial_chr-06003_06003-5-uniq-0128-00_06004-to-06003"
+          },
+          {
+            "data": {
+              "id": "la-name_cv-live_dial_chr-06003_06003-5-uniq-0128-00_myself",
+              "text": "\u3010Dazzling Private Meeting Ririka\u3011Skill SP"
+            },
+            "id": "la-name_cv-live_dial_chr-06003_06003-5-uniq-0128-00_myself"
+          },
+          {
+            "data": {
+              "id": "la-name_cv-live_dial_chr-06004_06003-5-uniq-0128-00_06003-to-06004",
+              "text": "\u3010Dazzling Private Meeting Ririka\u3011Ririka&Raden"
+            },
+            "id": "la-name_cv-live_dial_chr-06004_06003-5-uniq-0128-00_06003-to-06004"
+          },
+          {
+            "data": {
+              "id": "la-name_cv-live_dial_chr-06004_06003-5-uniq-0128-00_06004-to-06003",
+              "text": "\u3010Dazzling Private Meeting Ririka\u3011Raden&Ririka"
+            },
+            "id": "la-name_cv-live_dial_chr-06004_06003-5-uniq-0128-00_06004-to-06003"
+          },
+          {
+            "data": {
+              "id": "la-text_cv-cmn_chr-00012_00012-5-uniq-0126-00_card-detail",
+              "text": "Woooow, bergeraaak! Anginnya seger banget\u266a\nEh, tapi serius deh, bebek muter-muter gini kocak nggak sih? Terus, mereka pakai baju macem-macem juga, lucu deh!\nEh, eh, ngomong-ngomong, kamu suka bebek yang mana? Hmm, hmm, yang pakai baju hangat, terus rambutnya pendek... Eh, itu Subaru, kan?! Subaru bukan bebek, kaliii!\nYah, emang sih, Subaru hari ini kelihatan empuk dan menggemaskan... Eh, kamu ngangguknya kebanyakan banget! Aku jadi malu, nih! Lagian, aku bukan bebek!\nAduuh, hihi\u266a Tapi, aku senang, kok. Makasih, yaaa! Ayo habis ini kita bersenang-senang lagi!"
+            },
+            "id": "la-text_cv-cmn_chr-00012_00012-5-uniq-0126-00_card-detail"
+          },
+          {
+            "data": {
+              "id": "la-text_cv-cmn_chr-00012_00012-5-uniq-0126-00_card-get",
+              "text": "Dukungan kalian adalah solusi buat segalanya! Selama ada itu, dingin pun nggak masalah!"
+            },
+            "id": "la-text_cv-cmn_chr-00012_00012-5-uniq-0126-00_card-get"
+          },
+          {
+            "data": {
+              "id": "la-text_cv-cmn_chr-00012_00012-5-uniq-0126-00_card-potential-01",
+              "text": "Baju ini lucu banget, sumpah?! Terus, nyaman dipakai juga. Duh, pokoknya terbaik, suka banget!!!"
+            },
+            "id": "la-text_cv-cmn_chr-00012_00012-5-uniq-0126-00_card-potential-01"
+          },
+          {
+            "data": {
+              "id": "la-text_cv-cmn_chr-00012_00012-5-uniq-0126-00_card-potential-02",
+              "text": "Eh, Subaru tadi lagi ngomongin apa, ya? Maaf, soalnya pandanganku berkilauan sampai lupa ngomong apa."
+            },
+            "id": "la-text_cv-cmn_chr-00012_00012-5-uniq-0126-00_card-potential-02"
+          },
+          {
+            "data": {
+              "id": "la-text_cv-cmn_chr-00012_00012-5-uniq-0126-00_card-potential-03",
+              "text": "Eh, mau difotoin pas lagi naik?! Tapi gapapa nih? Pegangan yang erat biar gak jatuh lho, ya?"
+            },
+            "id": "la-text_cv-cmn_chr-00012_00012-5-uniq-0126-00_card-potential-03"
+          },
+          {
+            "data": {
+              "id": "la-text_cv-cmn_chr-00012_00012-5-uniq-0126-00_card-potential-04",
+              "text": "Wah, komidi putar ini seru banget, kan?! Ayo naik lagi, sekali lagi, sekali lagi!!!"
+            },
+            "id": "la-text_cv-cmn_chr-00012_00012-5-uniq-0126-00_card-potential-04"
+          },
+          {
+            "data": {
+              "id": "la-text_cv-cmn_chr-00012_00012-5-uniq-0126-00_card-potential-05",
+              "text": "Abis turun, kita pulang yuk... Eits, bercanda! Masih main terus, dong! ...Jadi, mau ke mana nih?"
+            },
+            "id": "la-text_cv-cmn_chr-00012_00012-5-uniq-0126-00_card-potential-05"
+          },
+          {
+            "data": {
+              "id": "la-text_cv-cmn_chr-00034_00034-5-uniq-0127-00_card-detail",
+              "text": "Waaah, pohon natalnya besar banget!!! Lampu-lampu hiasannya juga berkilauan, bener-bener paket lengkap Natal, deh\u266a\nKalau foto di sini, dijamin pasti bakal viral deh! Ayo, cepetan foto, fotooo.\n...Eh? Polka juga masuk ke dalam frame...? Tapi, pemandangan pohon natalnya aja udah bagus, lho? Nanti Polka malah ganggu, gak?\nHmm... Jadi, kamu malah pengin fotoin Polka, gitu...? Eeeh, masa sih...?\nYah, kalau kamu sampai bilang gitu... Oke, deh! Foto aku yang imut, ya! Harus imut, lhooo!\nOke, mulai yaa. Siku itu apa? Elbow! Kalau lutut? Knee~!!!"
+            },
+            "id": "la-text_cv-cmn_chr-00034_00034-5-uniq-0127-00_card-detail"
+          },
+          {
+            "data": {
+              "id": "la-text_cv-cmn_chr-00034_00034-5-uniq-0127-00_card-get",
+              "text": "Waaah, saljuuu! Alam pun berpihak padaku! Ini baru namanya ketua rombongan!"
+            },
+            "id": "la-text_cv-cmn_chr-00034_00034-5-uniq-0127-00_card-get"
+          },
+          {
+            "data": {
+              "id": "la-text_cv-cmn_chr-00034_00034-5-uniq-0127-00_card-potential-01",
+              "text": "Akulah fennec berbulu lembut\u266a Gimanaaa, jadi pengen sentuh telingaku, kan?"
+            },
+            "id": "la-text_cv-cmn_chr-00034_00034-5-uniq-0127-00_card-potential-01"
+          },
+          {
+            "data": {
+              "id": "la-text_cv-cmn_chr-00034_00034-5-uniq-0127-00_card-potential-02",
+              "text": "Iluminasi ditambah BGM... Suasana yang sempurna banget! Duhhh, keren dan bikin merinding!"
+            },
+            "id": "la-text_cv-cmn_chr-00034_00034-5-uniq-0127-00_card-potential-02"
+          },
+          {
+            "data": {
+              "id": "la-text_cv-cmn_chr-00034_00034-5-uniq-0127-00_card-potential-03",
+              "text": "Wah, rasanya bisa mandangin ini seumur hidup... Eh, gawat, laper banget nih! Gimana kalau kita makan sesuatu...?"
+            },
+            "id": "la-text_cv-cmn_chr-00034_00034-5-uniq-0127-00_card-potential-03"
+          },
+          {
+            "data": {
+              "id": "la-text_cv-cmn_chr-00034_00034-5-uniq-0127-00_card-potential-04",
+              "text": "Aku bawa kentang goreng lho! Yuk, makan bareng-bareng! Ayo sini\u266a"
+            },
+            "id": "la-text_cv-cmn_chr-00034_00034-5-uniq-0127-00_card-potential-04"
+          },
+          {
+            "data": {
+              "id": "la-text_cv-cmn_chr-00034_00034-5-uniq-0127-00_card-potential-05",
+              "text": "Eh, eh, Polka masih pengen main deh? ...Eh, boleh nih?! Horeeeee!!!"
+            },
+            "id": "la-text_cv-cmn_chr-00034_00034-5-uniq-0127-00_card-potential-05"
+          },
+          {
+            "data": {
+              "id": "la-text_cv-cmn_chr-04012_04012-5-uniq-0129-00_card-detail",
+              "text": "Matahari bersinar, laut biru membentang...dan olahraga air yang meriah!\nHihihi...HAHAHA! Bagaimana? Kalian menikmati Natal ala Australia, nggak?!\nPesta Natal di tengah cuaca panas terik juga terasa seru dan asik, kan? Kalau ada yang kalian nggak paham atau ada masalah, jangan ragu untuk mengandalkan aku, ya!\nSoalnya, aku ini bukan cuma kapten penyemarak pesta Natal ini, tapi juga Pohon Suci yang akan menyampaikan harapan kalian semua!\nNah, cukup bicaranya, ayo kita bersulang!\nSaatnya bersenang-senang! Cheeeers!!"
+            },
+            "id": "la-text_cv-cmn_chr-04012_04012-5-uniq-0129-00_card-detail"
+          },
+          {
+            "data": {
+              "id": "la-text_cv-cmn_chr-04012_04012-5-uniq-0129-00_card-get",
+              "text": "Akan kuciptakan chaos dengan sekuat tenaga! Itulah hadiah Natal dariku!"
+            },
+            "id": "la-text_cv-cmn_chr-04012_04012-5-uniq-0129-00_card-get"
+          },
+          {
+            "data": {
+              "id": "la-text_cv-cmn_chr-04012_04012-5-uniq-0129-00_card-potential-01",
+              "text": "Mirip peri pohon Natal, kan? Pemeran utama pesta Natal sudah pasti aku orangnya\u2606"
+            },
+            "id": "la-text_cv-cmn_chr-04012_04012-5-uniq-0129-00_card-potential-01"
+          },
+          {
+            "data": {
+              "id": "la-text_cv-cmn_chr-04012_04012-5-uniq-0129-00_card-potential-02",
+              "text": "Nggak dingin dan nggak ada salju! Natal kayak gini juga chaotic dan seru banget, kan?!"
+            },
+            "id": "la-text_cv-cmn_chr-04012_04012-5-uniq-0129-00_card-potential-02"
+          },
+          {
+            "data": {
+              "id": "la-text_cv-cmn_chr-04012_04012-5-uniq-0129-00_card-potential-03",
+              "text": "Makanya, sini deh ke arah jendela! Ayo nikmati pemandangan lautnya sama-sama!"
+            },
+            "id": "la-text_cv-cmn_chr-04012_04012-5-uniq-0129-00_card-potential-03"
+          },
+          {
+            "data": {
+              "id": "la-text_cv-cmn_chr-04012_04012-5-uniq-0129-00_card-potential-04",
+              "text": "Coba deh pakai kacamata ini? Pasti cocok banget kok! Sini-sini!!!"
+            },
+            "id": "la-text_cv-cmn_chr-04012_04012-5-uniq-0129-00_card-potential-04"
+          },
+          {
+            "data": {
+              "id": "la-text_cv-cmn_chr-04012_04012-5-uniq-0129-00_card-potential-05",
+              "text": "Bagaimana kalau kita kabur berdua terus jalan-jalan di pantai? Tentu saja, rahasiakan dari semuanya ya... Hihi."
+            },
+            "id": "la-text_cv-cmn_chr-04012_04012-5-uniq-0129-00_card-potential-05"
+          },
+          {
+            "data": {
+              "id": "la-text_cv-cmn_chr-06003_06003-5-uniq-0128-00_card-detail",
+              "text": "Haaah, serasa hidup kembaliii\u266a Di musim seperti ini, minuman hangat itu wajib kan!\n...Ngomong-ngomong, hari ini kita beruntung banget, nggak sih? Nggak nyangka bakal sesepi ini!\nSudah lama pingin ke kafe ini. Jarang-jarang kan ada tempat dengan pemandangan sebagus ini\u266a Pemandangan malamnya indah banget! Bikin suasana terasa romantis, nih\u266a\n...Ah, tapi tunggu! Kamu lihat wajah Ririka terus, deh... Bukannya lihat pemandangan, malah terpana sama Ririka, ya. Ehehe...\u266a\n...Eh, ada sesuatu di mulutku? Ih, kenapa nggak bilang dari tadi sih!!!"
+            },
+            "id": "la-text_cv-cmn_chr-06003_06003-5-uniq-0128-00_card-detail"
+          },
+          {
+            "data": {
+              "id": "la-text_cv-cmn_chr-06003_06003-5-uniq-0128-00_card-get",
+              "text": "Berkat kalian semua, hati Ririka jadi hangat rasanya\u266a Musim dingin, siapa takut!"
+            },
+            "id": "la-text_cv-cmn_chr-06003_06003-5-uniq-0128-00_card-get"
+          },
+          {
+            "data": {
+              "id": "la-text_cv-cmn_chr-06003_06003-5-uniq-0128-00_card-potential-01",
+              "text": "Kelihatan seperti gaya wanita sukses\u266a Cocok banget kan buat Ririka?!"
+            },
+            "id": "la-text_cv-cmn_chr-06003_06003-5-uniq-0128-00_card-potential-01"
+          },
+          {
+            "data": {
+              "id": "la-text_cv-cmn_chr-06003_06003-5-uniq-0128-00_card-potential-02",
+              "text": "Semua gedung yang kelihatan dari sini itu punya Ichijou Corporation lho\u266a ...Tapi, ya nggak mungkin lah!"
+            },
+            "id": "la-text_cv-cmn_chr-06003_06003-5-uniq-0128-00_card-potential-02"
+          },
+          {
+            "data": {
+              "id": "la-text_cv-cmn_chr-06003_06003-5-uniq-0128-00_card-potential-03",
+              "text": "Tanganmu dingin, nggak? Mau Ririka genggam erat biar hangat?"
+            },
+            "id": "la-text_cv-cmn_chr-06003_06003-5-uniq-0128-00_card-potential-03"
+          },
+          {
+            "data": {
+              "id": "la-text_cv-cmn_chr-06003_06003-5-uniq-0128-00_card-potential-04",
+              "text": "Kamu ada mau ngomong sesuatu ke Ririka, kan? Mumpung tempatnya lagi pas banget nih?"
+            },
+            "id": "la-text_cv-cmn_chr-06003_06003-5-uniq-0128-00_card-potential-04"
+          },
+          {
+            "data": {
+              "id": "la-text_cv-cmn_chr-06003_06003-5-uniq-0128-00_card-potential-05",
+              "text": "Aku sayang kamu... Eh? Perasaan aku nggak ngomong apa-apa deh? Duh, dingin banget ya\u266a"
+            },
+            "id": "la-text_cv-cmn_chr-06003_06003-5-uniq-0128-00_card-potential-05"
+          },
+          {
+            "data": {
+              "id": "la-text_cv-live_cmn_chr-00012_00012-5-uniq-0126-00_skill-card",
+              "text": "Makin dingin, makin semangat!!!"
+            },
+            "id": "la-text_cv-live_cmn_chr-00012_00012-5-uniq-0126-00_skill-card"
+          },
+          {
+            "data": {
+              "id": "la-text_cv-live_cmn_chr-00012_00012-5-uniq-0126-00_start-card",
+              "text": "Chiwassu! Tetap semangat di musim dingin, akulah Oozora Subaru!"
+            },
+            "id": "la-text_cv-live_cmn_chr-00012_00012-5-uniq-0126-00_start-card"
+          },
+          {
+            "data": {
+              "id": "la-text_cv-live_cmn_chr-00034_00034-5-uniq-0127-00_skill-card",
+              "text": "Merry Climaaax!!!"
+            },
+            "id": "la-text_cv-live_cmn_chr-00034_00034-5-uniq-0127-00_skill-card"
+          },
+          {
+            "data": {
+              "id": "la-text_cv-live_cmn_chr-00034_00034-5-uniq-0127-00_start-card",
+              "text": "It's White Fennec Show! Legenda musim dingin telah dimulai!!"
+            },
+            "id": "la-text_cv-live_cmn_chr-00034_00034-5-uniq-0127-00_start-card"
+          },
+          {
+            "data": {
+              "id": "la-text_cv-live_cmn_chr-04012_04012-5-uniq-0129-00_skill-card",
+              "text": "Holy Night Dance Fever!!!"
+            },
+            "id": "la-text_cv-live_cmn_chr-04012_04012-5-uniq-0129-00_skill-card"
+          },
+          {
+            "data": {
+              "id": "la-text_cv-live_cmn_chr-04012_04012-5-uniq-0129-00_start-card",
+              "text": "It's showtime! Semuanya, ayo lihat pohon ini!!!"
+            },
+            "id": "la-text_cv-live_cmn_chr-04012_04012-5-uniq-0129-00_start-card"
+          },
+          {
+            "data": {
+              "id": "la-text_cv-live_cmn_chr-06003_06003-5-uniq-0128-00_skill-card",
+              "text": "Meskipun dingin, tetap kawaii, positive dan genius!"
+            },
+            "id": "la-text_cv-live_cmn_chr-06003_06003-5-uniq-0128-00_skill-card"
+          },
+          {
+            "data": {
+              "id": "la-text_cv-live_cmn_chr-06003_06003-5-uniq-0128-00_start-card",
+              "text": "Akan aku usir musim dingin, dan kuganti jadi musim panas! YEAAYYY!"
+            },
+            "id": "la-text_cv-live_cmn_chr-06003_06003-5-uniq-0128-00_start-card"
+          },
+          {
+            "data": {
+              "id": "la-text_cv-live_dial_chr-00001_00034-5-uniq-0127-00_00001-to-00034",
+              "text": "Di dalam tas selempangmu ada apa saja, nih?"
+            },
+            "id": "la-text_cv-live_dial_chr-00001_00034-5-uniq-0127-00_00001-to-00034"
+          },
+          {
+            "data": {
+              "id": "la-text_cv-live_dial_chr-00001_00034-5-uniq-0127-00_00034-to-00001",
+              "text": "Ter-baret-baret...? Maaf, itu maksudnya gimana?"
+            },
+            "id": "la-text_cv-live_dial_chr-00001_00034-5-uniq-0127-00_00034-to-00001"
+          },
+          {
+            "data": {
+              "id": "la-text_cv-live_dial_chr-00004_00012-5-uniq-0126-00_00004-to-00012",
+              "text": "Bebek kecil imut\u2661 Mau menari bareng AkiRose, nggak?"
+            },
+            "id": "la-text_cv-live_dial_chr-00004_00012-5-uniq-0126-00_00004-to-00012"
+          },
+          {
+            "data": {
+              "id": "la-text_cv-live_dial_chr-00004_00012-5-uniq-0126-00_00012-to-00004",
+              "text": "Hihi\u266a Nikmati panggung yang penuh semangat dan ketenangan ini ya, semuanya\u2661"
+            },
+            "id": "la-text_cv-live_dial_chr-00004_00012-5-uniq-0126-00_00012-to-00004"
+          },
+          {
+            "data": {
+              "id": "la-text_cv-live_dial_chr-00005_06003-5-uniq-0128-00_00005-to-06003",
+              "text": "Ririka!!! Kita harus lebih kompak lagi!"
+            },
+            "id": "la-text_cv-live_dial_chr-00005_06003-5-uniq-0128-00_00005-to-06003"
+          },
+          {
+            "data": {
+              "id": "la-text_cv-live_dial_chr-00005_06003-5-uniq-0128-00_06003-to-00005",
+              "text": "Imajinasimu memang luar biasa... Hebat sih kamu, Ririka!"
+            },
+            "id": "la-text_cv-live_dial_chr-00005_06003-5-uniq-0128-00_06003-to-00005"
+          },
+          {
+            "data": {
+              "id": "la-text_cv-live_dial_chr-00006_00034-5-uniq-0127-00_00006-to-00034",
+              "text": "Telinga putih yang lembut itu...bikin pengen elus-elus, deh\u266a"
+            },
+            "id": "la-text_cv-live_dial_chr-00006_00034-5-uniq-0127-00_00006-to-00034"
+          },
+          {
+            "data": {
+              "id": "la-text_cv-live_dial_chr-00006_00034-5-uniq-0127-00_00034-to-00006",
+              "text": "Ahahaha! Gyaru Pol, bener-bener keren bangettt!"
+            },
+            "id": "la-text_cv-live_dial_chr-00006_00034-5-uniq-0127-00_00034-to-00006"
+          },
+          {
+            "data": {
+              "id": "la-text_cv-live_dial_chr-00012_00012-5-uniq-0126-00_00004-to-00012",
+              "text": "Yeaaah! Akan kutunjukkan tarian terbaikku, Shuba!!!"
+            },
+            "id": "la-text_cv-live_dial_chr-00012_00012-5-uniq-0126-00_00004-to-00012"
+          },
+          {
+            "data": {
+              "id": "la-text_cv-live_dial_chr-00012_00012-5-uniq-0126-00_00012-to-00004",
+              "text": "Penampilan kami akan mengusir rasa dingin jauh-jauh!"
+            },
+            "id": "la-text_cv-live_dial_chr-00012_00012-5-uniq-0126-00_00012-to-00004"
+          },
+          {
+            "data": {
+              "id": "la-text_cv-live_dial_chr-00012_00012-5-uniq-0126-00_00012-to-00016",
+              "text": "Nekomata-saaan!? Bisa tolong berhenti elus-elus pom-pom di topiku?!"
+            },
+            "id": "la-text_cv-live_dial_chr-00012_00012-5-uniq-0126-00_00012-to-00016"
+          },
+          {
+            "data": {
+              "id": "la-text_cv-live_dial_chr-00012_00012-5-uniq-0126-00_00012-to-00031",
+              "text": "Baju ini beneran hangat deh!!!"
+            },
+            "id": "la-text_cv-live_dial_chr-00012_00012-5-uniq-0126-00_00012-to-00031"
+          },
+          {
+            "data": {
+              "id": "la-text_cv-live_dial_chr-00012_00012-5-uniq-0126-00_00012-to-00035",
+              "text": "Apaan sih, La+? Kok senyum-senyum gitu?"
+            },
+            "id": "la-text_cv-live_dial_chr-00012_00012-5-uniq-0126-00_00012-to-00035"
+          },
+          {
+            "data": {
+              "id": "la-text_cv-live_dial_chr-00012_00012-5-uniq-0126-00_00016-to-00012",
+              "text": "Duh, kalau dibilang gitu bikin aku malu, nih...!"
+            },
+            "id": "la-text_cv-live_dial_chr-00012_00012-5-uniq-0126-00_00016-to-00012"
+          },
+          {
+            "data": {
+              "id": "la-text_cv-live_dial_chr-00012_00012-5-uniq-0126-00_00031-to-00012",
+              "text": "Eh, kamu kira Subaru ini hewan peliharaan ya?"
+            },
+            "id": "la-text_cv-live_dial_chr-00012_00012-5-uniq-0126-00_00031-to-00012"
+          },
+          {
+            "data": {
+              "id": "la-text_cv-live_dial_chr-00012_00012-5-uniq-0126-00_00035-to-00012",
+              "text": "Enggak-enggak, yang ada malah bolong nanti!!!"
+            },
+            "id": "la-text_cv-live_dial_chr-00012_00012-5-uniq-0126-00_00035-to-00012"
+          },
+          {
+            "data": {
+              "id": "la-text_cv-live_dial_chr-00012_00012-5-uniq-0126-00_myself",
+              "text": "Dukungan kalian adalah solusi buat segalanya! Selama ada itu, dingin pun nggak masalah!"
+            },
+            "id": "la-text_cv-live_dial_chr-00012_00012-5-uniq-0126-00_myself"
+          },
+          {
+            "data": {
+              "id": "la-text_cv-live_dial_chr-00016_00012-5-uniq-0126-00_00012-to-00016",
+              "text": "Oh, jadi mau dielus-elus lebih banyak, ya? Oke deh."
+            },
+            "id": "la-text_cv-live_dial_chr-00016_00012-5-uniq-0126-00_00012-to-00016"
+          },
+          {
+            "data": {
+              "id": "la-text_cv-live_dial_chr-00016_00012-5-uniq-0126-00_00016-to-00012",
+              "text": "Topi itu kelihatan kayak lagi dijagain sama para Subatomo, ya?"
+            },
+            "id": "la-text_cv-live_dial_chr-00016_00012-5-uniq-0126-00_00016-to-00012"
+          },
+          {
+            "data": {
+              "id": "la-text_cv-live_dial_chr-00018_00034-5-uniq-0127-00_00018-to-00034",
+              "text": "Wah\u266a Syal itu bikin tanganku gatel buat narik kenceng-kenceng\u266a"
+            },
+            "id": "la-text_cv-live_dial_chr-00018_00034-5-uniq-0127-00_00018-to-00034"
+          },
+          {
+            "data": {
+              "id": "la-text_cv-live_dial_chr-00018_00034-5-uniq-0127-00_00034-to-00018",
+              "text": "Iya, imut banget kok. Apalagi pas kamu lagi khawatir begitu\u266a"
+            },
+            "id": "la-text_cv-live_dial_chr-00018_00034-5-uniq-0127-00_00034-to-00018"
+          },
+          {
+            "data": {
+              "id": "la-text_cv-live_dial_chr-00027_04012-5-uniq-0129-00_00027-to-04012",
+              "text": "Habis lihat tarian Bae, rasanya jadi ikut semangat juga nih!"
+            },
+            "id": "la-text_cv-live_dial_chr-00027_04012-5-uniq-0129-00_00027-to-04012"
+          },
+          {
+            "data": {
+              "id": "la-text_cv-live_dial_chr-00027_04012-5-uniq-0129-00_04012-to-00027",
+              "text": "Ahaha! Kalau ngomong pakai dandanan begitu, malah bikin ketawa."
+            },
+            "id": "la-text_cv-live_dial_chr-00027_04012-5-uniq-0129-00_04012-to-00027"
+          },
+          {
+            "data": {
+              "id": "la-text_cv-live_dial_chr-00031_00012-5-uniq-0126-00_00012-to-00031",
+              "text": "Biar makin hangat, mau Nene peluk nggak?"
+            },
+            "id": "la-text_cv-live_dial_chr-00031_00012-5-uniq-0126-00_00012-to-00031"
+          },
+          {
+            "data": {
+              "id": "la-text_cv-live_dial_chr-00031_00012-5-uniq-0126-00_00031-to-00012",
+              "text": "Baju Subaru-senpai lucu banget! Rasanya pengen aku elus-elus deh!"
+            },
+            "id": "la-text_cv-live_dial_chr-00031_00012-5-uniq-0126-00_00031-to-00012"
+          },
+          {
+            "data": {
+              "id": "la-text_cv-live_dial_chr-00032_00034-5-uniq-0127-00_00032-to-00034",
+              "text": "Semuanyaaa, katanya Omarun bakal nunjukin 100 pose gyaru buat kita, nih\u266a"
+            },
+            "id": "la-text_cv-live_dial_chr-00032_00034-5-uniq-0127-00_00032-to-00034"
+          },
+          {
+            "data": {
+              "id": "la-text_cv-live_dial_chr-00032_00034-5-uniq-0127-00_00034-to-00032",
+              "text": "Ahahaha, aku baru dengar ada dunia kayak begitu!"
+            },
+            "id": "la-text_cv-live_dial_chr-00032_00034-5-uniq-0127-00_00034-to-00032"
+          },
+          {
+            "data": {
+              "id": "la-text_cv-live_dial_chr-00034_00034-5-uniq-0127-00_00001-to-00034",
+              "text": "Hmm, mungkin isinya cinta buat Tuan Putri Sora, kali yaa... Cling\u266a"
+            },
+            "id": "la-text_cv-live_dial_chr-00034_00034-5-uniq-0127-00_00001-to-00034"
+          },
+          {
+            "data": {
+              "id": "la-text_cv-live_dial_chr-00034_00034-5-uniq-0127-00_00006-to-00034",
+              "text": "Ahaha! Kata-kata yang sama buat kamu jugaaa!"
+            },
+            "id": "la-text_cv-live_dial_chr-00034_00034-5-uniq-0127-00_00006-to-00034"
+          },
+          {
+            "data": {
+              "id": "la-text_cv-live_dial_chr-00034_00034-5-uniq-0127-00_00018-to-00034",
+              "text": "Jangan ngomong hal serem pakai nada imut gitu dong, Sui..."
+            },
+            "id": "la-text_cv-live_dial_chr-00034_00034-5-uniq-0127-00_00018-to-00034"
+          },
+          {
+            "data": {
+              "id": "la-text_cv-live_dial_chr-00034_00034-5-uniq-0127-00_00032-to-00034",
+              "text": "Jangan kasih tantangan mustahil dong?! Paling gak setengahnya gitu...!"
+            },
+            "id": "la-text_cv-live_dial_chr-00034_00034-5-uniq-0127-00_00032-to-00034"
+          },
+          {
+            "data": {
+              "id": "la-text_cv-live_dial_chr-00034_00034-5-uniq-0127-00_00034-to-00001",
+              "text": "Pada ter-baret-baret lihat aku pakai topi baret, yaaa? Bercanda deh."
+            },
+            "id": "la-text_cv-live_dial_chr-00034_00034-5-uniq-0127-00_00034-to-00001"
+          },
+          {
+            "data": {
+              "id": "la-text_cv-live_dial_chr-00034_00034-5-uniq-0127-00_00034-to-00006",
+              "text": "Gimana, Polka versi gyaru? Asyik abiiis~\u266a"
+            },
+            "id": "la-text_cv-live_dial_chr-00034_00034-5-uniq-0127-00_00034-to-00006"
+          },
+          {
+            "data": {
+              "id": "la-text_cv-live_dial_chr-00034_00034-5-uniq-0127-00_00034-to-00018",
+              "text": "Eh, baju ini cocok, kan? Nggak aneh, kan...?"
+            },
+            "id": "la-text_cv-live_dial_chr-00034_00034-5-uniq-0127-00_00034-to-00018"
+          },
+          {
+            "data": {
+              "id": "la-text_cv-live_dial_chr-00034_00034-5-uniq-0127-00_00034-to-00032",
+              "text": "Takhta di dunia putih kini jadi milik Yang Mulia White Fennec!"
+            },
+            "id": "la-text_cv-live_dial_chr-00034_00034-5-uniq-0127-00_00034-to-00032"
+          },
+          {
+            "data": {
+              "id": "la-text_cv-live_dial_chr-00034_00034-5-uniq-0127-00_myself",
+              "text": "Waaah, saljuuu! Alam pun berpihak padaku! Ini baru namanya ketua rombongan!"
+            },
+            "id": "la-text_cv-live_dial_chr-00034_00034-5-uniq-0127-00_myself"
+          },
+          {
+            "data": {
+              "id": "la-text_cv-live_dial_chr-00035_00012-5-uniq-0126-00_00012-to-00035",
+              "text": "Enggak kok. Aku cuma mikir bajunya imut banget."
+            },
+            "id": "la-text_cv-live_dial_chr-00035_00012-5-uniq-0126-00_00012-to-00035"
+          },
+          {
+            "data": {
+              "id": "la-text_cv-live_dial_chr-00035_00012-5-uniq-0126-00_00035-to-00012",
+              "text": "Subaru-san, aku boleh pinjam topi itu juga nggak?"
+            },
+            "id": "la-text_cv-live_dial_chr-00035_00012-5-uniq-0126-00_00035-to-00012"
+          },
+          {
+            "data": {
+              "id": "la-text_cv-live_dial_chr-00037_06003-5-uniq-0128-00_00037-to-06003",
+              "text": "Woow! Ririka hari ini kelihatan dewasa ya\u266a"
+            },
+            "id": "la-text_cv-live_dial_chr-00037_06003-5-uniq-0128-00_00037-to-06003"
+          },
+          {
+            "data": {
+              "id": "la-text_cv-live_dial_chr-00037_06003-5-uniq-0128-00_06003-to-00037",
+              "text": "Eh, jangan angkat kaki tinggi-tinggi kalau pakai rok mini begituuu!"
+            },
+            "id": "la-text_cv-live_dial_chr-00037_06003-5-uniq-0128-00_06003-to-00037"
+          },
+          {
+            "data": {
+              "id": "la-text_cv-live_dial_chr-03004_04012-5-uniq-0129-00_03004-to-04012",
+              "text": "Gawat! Bae ketimbun salju!"
+            },
+            "id": "la-text_cv-live_dial_chr-03004_04012-5-uniq-0129-00_03004-to-04012"
+          },
+          {
+            "data": {
+              "id": "la-text_cv-live_dial_chr-03004_04012-5-uniq-0129-00_04012-to-03004",
+              "text": "Ayo ketakutan gemetaran sampai selesai ya! Hihihihi!"
+            },
+            "id": "la-text_cv-live_dial_chr-03004_04012-5-uniq-0129-00_04012-to-03004"
+          },
+          {
+            "data": {
+              "id": "la-text_cv-live_dial_chr-03007_06003-5-uniq-0128-00_03007-to-06003",
+              "text": "Baju Riri-chan imut banget. Vibe-nya dewasa gitu!"
+            },
+            "id": "la-text_cv-live_dial_chr-03007_06003-5-uniq-0128-00_03007-to-06003"
+          },
+          {
+            "data": {
+              "id": "la-text_cv-live_dial_chr-03007_06003-5-uniq-0128-00_06003-to-03007",
+              "text": "Duh gawat! Zeta, mau ditiup biar hangat gak?"
+            },
+            "id": "la-text_cv-live_dial_chr-03007_06003-5-uniq-0128-00_06003-to-03007"
+          },
+          {
+            "data": {
+              "id": "la-text_cv-live_dial_chr-04007_04012-5-uniq-0129-00_04007-to-04012",
+              "text": "Wah, sepertinya ada seseorang yang cocok dijadikan penanda tempat janjian, nih\u266a"
+            },
+            "id": "la-text_cv-live_dial_chr-04007_04012-5-uniq-0129-00_04007-to-04012"
+          },
+          {
+            "data": {
+              "id": "la-text_cv-live_dial_chr-04007_04012-5-uniq-0129-00_04012-to-04007",
+              "text": "Akan kubuat semuanya heboh lewat nyanyian dan tarianku!"
+            },
+            "id": "la-text_cv-live_dial_chr-04007_04012-5-uniq-0129-00_04012-to-04007"
+          },
+          {
+            "data": {
+              "id": "la-text_cv-live_dial_chr-04010_04012-5-uniq-0129-00_04010-to-04012",
+              "text": "Aku bawa kaus kaki, nih... Boleh kugantung di Bae?"
+            },
+            "id": "la-text_cv-live_dial_chr-04010_04012-5-uniq-0129-00_04010-to-04012"
+          },
+          {
+            "data": {
+              "id": "la-text_cv-live_dial_chr-04010_04012-5-uniq-0129-00_04012-to-04010",
+              "text": "Waah... Bisa diandalkan dan keren banget ya. Kayak aku deh\u266a"
+            },
+            "id": "la-text_cv-live_dial_chr-04010_04012-5-uniq-0129-00_04012-to-04010"
+          },
+          {
+            "data": {
+              "id": "la-text_cv-live_dial_chr-04012_04012-5-uniq-0129-00_00027-to-04012",
+              "text": "Towa-sama...! Kata-kata itu hadiah Natal terbaik deh!"
+            },
+            "id": "la-text_cv-live_dial_chr-04012_04012-5-uniq-0129-00_00027-to-04012"
+          },
+          {
+            "data": {
+              "id": "la-text_cv-live_dial_chr-04012_04012-5-uniq-0129-00_03004-to-04012",
+              "text": "Ahaha! Udah dibilang ini topi!!"
+            },
+            "id": "la-text_cv-live_dial_chr-04012_04012-5-uniq-0129-00_03004-to-04012"
+          },
+          {
+            "data": {
+              "id": "la-text_cv-live_dial_chr-04012_04012-5-uniq-0129-00_04007-to-04012",
+              "text": "Hati-hati, lho? Soalnya aku suka kesana kemari~"
+            },
+            "id": "la-text_cv-live_dial_chr-04012_04012-5-uniq-0129-00_04007-to-04012"
+          },
+          {
+            "data": {
+              "id": "la-text_cv-live_dial_chr-04012_04012-5-uniq-0129-00_04010-to-04012",
+              "text": "Boleh, silakan! Tapi ikat yang kuat ya, supaya nggak jatuh."
+            },
+            "id": "la-text_cv-live_dial_chr-04012_04012-5-uniq-0129-00_04010-to-04012"
+          },
+          {
+            "data": {
+              "id": "la-text_cv-live_dial_chr-04012_04012-5-uniq-0129-00_04012-to-00027",
+              "text": "Akan kubuat kalian terpukau dengan tarianku... Cling\u2606"
+            },
+            "id": "la-text_cv-live_dial_chr-04012_04012-5-uniq-0129-00_04012-to-00027"
+          },
+          {
+            "data": {
+              "id": "la-text_cv-live_dial_chr-04012_04012-5-uniq-0129-00_04012-to-03004",
+              "text": "Aku undang kalian semua ke malam natal yang chaos dan horror ini!"
+            },
+            "id": "la-text_cv-live_dial_chr-04012_04012-5-uniq-0129-00_04012-to-03004"
+          },
+          {
+            "data": {
+              "id": "la-text_cv-live_dial_chr-04012_04012-5-uniq-0129-00_04012-to-04007",
+              "text": "Silent Night nggak cocok untuk kita!"
+            },
+            "id": "la-text_cv-live_dial_chr-04012_04012-5-uniq-0129-00_04012-to-04007"
+          },
+          {
+            "data": {
+              "id": "la-text_cv-live_dial_chr-04012_04012-5-uniq-0129-00_04012-to-04010",
+              "text": "Kapten penyemarak Natal sepertinya sudah pasti aku orangnya!"
+            },
+            "id": "la-text_cv-live_dial_chr-04012_04012-5-uniq-0129-00_04012-to-04010"
+          },
+          {
+            "data": {
+              "id": "la-text_cv-live_dial_chr-04012_04012-5-uniq-0129-00_myself",
+              "text": "Akan kuciptakan chaos dengan sekuat tenaga! Itulah hadiah Natal dariku!"
+            },
+            "id": "la-text_cv-live_dial_chr-04012_04012-5-uniq-0129-00_myself"
+          },
+          {
+            "data": {
+              "id": "la-text_cv-live_dial_chr-06003_06003-5-uniq-0128-00_00005-to-06003",
+              "text": "Okeee, ayo semuanya yang ada di sini, kita main dorong-dorongan!"
+            },
+            "id": "la-text_cv-live_dial_chr-06003_06003-5-uniq-0128-00_00005-to-06003"
+          },
+          {
+            "data": {
+              "id": "la-text_cv-live_dial_chr-06003_06003-5-uniq-0128-00_00037-to-06003",
+              "text": "Ih, kok begitu! Harusnya hari ini \"juga\", kan! Koyochan-senpai!"
+            },
+            "id": "la-text_cv-live_dial_chr-06003_06003-5-uniq-0128-00_00037-to-06003"
+          },
+          {
+            "data": {
+              "id": "la-text_cv-live_dial_chr-06003_06003-5-uniq-0128-00_03007-to-06003",
+              "text": "Jadi maksudnya... \"Aku sayang kamu\" ya?! Ririka juga\u266a"
+            },
+            "id": "la-text_cv-live_dial_chr-06003_06003-5-uniq-0128-00_03007-to-06003"
+          },
+          {
+            "data": {
+              "id": "la-text_cv-live_dial_chr-06003_06003-5-uniq-0128-00_06003-to-00005",
+              "text": "Perutku lapar...! Ah, pura-pura makan hot pot saja, deh\u266a"
+            },
+            "id": "la-text_cv-live_dial_chr-06003_06003-5-uniq-0128-00_06003-to-00005"
+          },
+          {
+            "data": {
+              "id": "la-text_cv-live_dial_chr-06003_06003-5-uniq-0128-00_06003-to-00037",
+              "text": "Ayo gerak yang banyak biar badan jadi hangat! Yuhuuuu!"
+            },
+            "id": "la-text_cv-live_dial_chr-06003_06003-5-uniq-0128-00_06003-to-00037"
+          },
+          {
+            "data": {
+              "id": "la-text_cv-live_dial_chr-06003_06003-5-uniq-0128-00_06003-to-03007",
+              "text": "Uuhh... Jari-jariku dingin!"
+            },
+            "id": "la-text_cv-live_dial_chr-06003_06003-5-uniq-0128-00_06003-to-03007"
+          },
+          {
+            "data": {
+              "id": "la-text_cv-live_dial_chr-06003_06003-5-uniq-0128-00_06003-to-06004",
+              "text": "Meskipun musim dingin, RiriRaden tetap panas membara, lho\u2661 Iya kan, Raden-chan\u266a"
+            },
+            "id": "la-text_cv-live_dial_chr-06003_06003-5-uniq-0128-00_06003-to-06004"
+          },
+          {
+            "data": {
+              "id": "la-text_cv-live_dial_chr-06003_06003-5-uniq-0128-00_06004-to-06003",
+              "text": "Doa memohon salju! Wahai salju, turunlah!!!"
+            },
+            "id": "la-text_cv-live_dial_chr-06003_06003-5-uniq-0128-00_06004-to-06003"
+          },
+          {
+            "data": {
+              "id": "la-text_cv-live_dial_chr-06003_06003-5-uniq-0128-00_myself",
+              "text": "Berkat kalian semua, hati Ririka jadi hangat rasanya\u266a Musim dingin, siapa takut!"
+            },
+            "id": "la-text_cv-live_dial_chr-06003_06003-5-uniq-0128-00_myself"
+          },
+          {
+            "data": {
+              "id": "la-text_cv-live_dial_chr-06004_06003-5-uniq-0128-00_06003-to-06004",
+              "text": "Ngomong itu lagi. Kamu lagi mabuk ya, Riri?"
+            },
+            "id": "la-text_cv-live_dial_chr-06004_06003-5-uniq-0128-00_06003-to-06004"
+          },
+          {
+            "data": {
+              "id": "la-text_cv-live_dial_chr-06004_06003-5-uniq-0128-00_06004-to-06003",
+              "text": "Eh, Riri? Ngapain kamu lihat ke atas sambil angkat kedua tangan begitu?"
+            },
+            "id": "la-text_cv-live_dial_chr-06004_06003-5-uniq-0128-00_06004-to-06003"
+          }
+        ],
+        "path": "master/data/LangCharacterVoice_Ind.jsonl",
+        "removed": []
+      },
+      {
+        "added": [
+          {
+            "data": {
+              "id": "la-cos-00012-uniq-0126-00",
+              "text": "Bebek Bulu Empuk"
+            },
+            "id": "la-cos-00012-uniq-0126-00"
+          },
+          {
+            "data": {
+              "id": "la-cos-00034-uniq-0127-00",
+              "text": "Santai dan Nyaman"
+            },
+            "id": "la-cos-00034-uniq-0127-00"
+          },
+          {
+            "data": {
+              "id": "la-cos-04012-uniq-0129-00",
+              "text": "Pohon Pinus Ceria"
+            },
+            "id": "la-cos-04012-uniq-0129-00"
+          },
+          {
+            "data": {
+              "id": "la-cos-06003-uniq-0128-00",
+              "text": "Cendekiawan Elegan"
+            },
+            "id": "la-cos-06003-uniq-0128-00"
+          }
+        ],
+        "path": "master/data/LangCostume_Ind.jsonl",
+        "removed": []
+      },
+      {
+        "added": [
+          {
+            "data": {
+              "id": "la-emblem-marathon_score_ranking_rank_reward-marathon_event-relay-005-chapter-01-bronze",
+              "text": "Bronze"
+            },
+            "id": "la-emblem-marathon_score_ranking_rank_reward-marathon_event-relay-005-chapter-01-bronze"
+          },
+          {
+            "data": {
+              "id": "la-emblem-marathon_score_ranking_rank_reward-marathon_event-relay-005-chapter-01-diamond",
+              "text": "Diamond"
+            },
+            "id": "la-emblem-marathon_score_ranking_rank_reward-marathon_event-relay-005-chapter-01-diamond"
+          },
+          {
+            "data": {
+              "id": "la-emblem-marathon_score_ranking_rank_reward-marathon_event-relay-005-chapter-01-dream",
+              "text": "Dream"
+            },
+            "id": "la-emblem-marathon_score_ranking_rank_reward-marathon_event-relay-005-chapter-01-dream"
+          },
+          {
+            "data": {
+              "id": "la-emblem-marathon_score_ranking_rank_reward-marathon_event-relay-005-chapter-01-gold",
+              "text": "Gold"
+            },
+            "id": "la-emblem-marathon_score_ranking_rank_reward-marathon_event-relay-005-chapter-01-gold"
+          },
+          {
+            "data": {
+              "id": "la-emblem-marathon_score_ranking_rank_reward-marathon_event-relay-005-chapter-01-platinum",
+              "text": "Platinum"
+            },
+            "id": "la-emblem-marathon_score_ranking_rank_reward-marathon_event-relay-005-chapter-01-platinum"
+          },
+          {
+            "data": {
+              "id": "la-emblem-marathon_score_ranking_rank_reward-marathon_event-relay-005-chapter-01-silver",
+              "text": "Silver"
+            },
+            "id": "la-emblem-marathon_score_ranking_rank_reward-marathon_event-relay-005-chapter-01-silver"
+          },
+          {
+            "data": {
+              "id": "la-emblem-marathon_score_ranking_rank_reward-marathon_event-relay-005-chapter-02-bronze",
+              "text": "Bronze"
+            },
+            "id": "la-emblem-marathon_score_ranking_rank_reward-marathon_event-relay-005-chapter-02-bronze"
+          },
+          {
+            "data": {
+              "id": "la-emblem-marathon_score_ranking_rank_reward-marathon_event-relay-005-chapter-02-diamond",
+              "text": "Diamond"
+            },
+            "id": "la-emblem-marathon_score_ranking_rank_reward-marathon_event-relay-005-chapter-02-diamond"
+          },
+          {
+            "data": {
+              "id": "la-emblem-marathon_score_ranking_rank_reward-marathon_event-relay-005-chapter-02-dream",
+              "text": "Dream"
+            },
+            "id": "la-emblem-marathon_score_ranking_rank_reward-marathon_event-relay-005-chapter-02-dream"
+          },
+          {
+            "data": {
+              "id": "la-emblem-marathon_score_ranking_rank_reward-marathon_event-relay-005-chapter-02-gold",
+              "text": "Gold"
+            },
+            "id": "la-emblem-marathon_score_ranking_rank_reward-marathon_event-relay-005-chapter-02-gold"
+          },
+          {
+            "data": {
+              "id": "la-emblem-marathon_score_ranking_rank_reward-marathon_event-relay-005-chapter-02-platinum",
+              "text": "Platinum"
+            },
+            "id": "la-emblem-marathon_score_ranking_rank_reward-marathon_event-relay-005-chapter-02-platinum"
+          },
+          {
+            "data": {
+              "id": "la-emblem-marathon_score_ranking_rank_reward-marathon_event-relay-005-chapter-02-silver",
+              "text": "Silver"
+            },
+            "id": "la-emblem-marathon_score_ranking_rank_reward-marathon_event-relay-005-chapter-02-silver"
+          },
+          {
+            "data": {
+              "id": "la-emblem-marathon_score_ranking_rank_reward-marathon_event-relay-005-chapter-03-bronze",
+              "text": "Bronze"
+            },
+            "id": "la-emblem-marathon_score_ranking_rank_reward-marathon_event-relay-005-chapter-03-bronze"
+          },
+          {
+            "data": {
+              "id": "la-emblem-marathon_score_ranking_rank_reward-marathon_event-relay-005-chapter-03-diamond",
+              "text": "Diamond"
+            },
+            "id": "la-emblem-marathon_score_ranking_rank_reward-marathon_event-relay-005-chapter-03-diamond"
+          },
+          {
+            "data": {
+              "id": "la-emblem-marathon_score_ranking_rank_reward-marathon_event-relay-005-chapter-03-dream",
+              "text": "Dream"
+            },
+            "id": "la-emblem-marathon_score_ranking_rank_reward-marathon_event-relay-005-chapter-03-dream"
+          },
+          {
+            "data": {
+              "id": "la-emblem-marathon_score_ranking_rank_reward-marathon_event-relay-005-chapter-03-gold",
+              "text": "Gold"
+            },
+            "id": "la-emblem-marathon_score_ranking_rank_reward-marathon_event-relay-005-chapter-03-gold"
+          },
+          {
+            "data": {
+              "id": "la-emblem-marathon_score_ranking_rank_reward-marathon_event-relay-005-chapter-03-platinum",
+              "text": "Platinum"
+            },
+            "id": "la-emblem-marathon_score_ranking_rank_reward-marathon_event-relay-005-chapter-03-platinum"
+          },
+          {
+            "data": {
+              "id": "la-emblem-marathon_score_ranking_rank_reward-marathon_event-relay-005-chapter-03-silver",
+              "text": "Silver"
+            },
+            "id": "la-emblem-marathon_score_ranking_rank_reward-marathon_event-relay-005-chapter-03-silver"
+          },
+          {
+            "data": {
+              "id": "la-emblem-marathon_score_ranking_rank_reward-marathon_event-relay-005-chapter-04-bronze",
+              "text": "Bronze"
+            },
+            "id": "la-emblem-marathon_score_ranking_rank_reward-marathon_event-relay-005-chapter-04-bronze"
+          },
+          {
+            "data": {
+              "id": "la-emblem-marathon_score_ranking_rank_reward-marathon_event-relay-005-chapter-04-diamond",
+              "text": "Diamond"
+            },
+            "id": "la-emblem-marathon_score_ranking_rank_reward-marathon_event-relay-005-chapter-04-diamond"
+          },
+          {
+            "data": {
+              "id": "la-emblem-marathon_score_ranking_rank_reward-marathon_event-relay-005-chapter-04-dream",
+              "text": "Dream"
+            },
+            "id": "la-emblem-marathon_score_ranking_rank_reward-marathon_event-relay-005-chapter-04-dream"
+          },
+          {
+            "data": {
+              "id": "la-emblem-marathon_score_ranking_rank_reward-marathon_event-relay-005-chapter-04-gold",
+              "text": "Gold"
+            },
+            "id": "la-emblem-marathon_score_ranking_rank_reward-marathon_event-relay-005-chapter-04-gold"
+          },
+          {
+            "data": {
+              "id": "la-emblem-marathon_score_ranking_rank_reward-marathon_event-relay-005-chapter-04-platinum",
+              "text": "Platinum"
+            },
+            "id": "la-emblem-marathon_score_ranking_rank_reward-marathon_event-relay-005-chapter-04-platinum"
+          },
+          {
+            "data": {
+              "id": "la-emblem-marathon_score_ranking_rank_reward-marathon_event-relay-005-chapter-04-silver",
+              "text": "Silver"
+            },
+            "id": "la-emblem-marathon_score_ranking_rank_reward-marathon_event-relay-005-chapter-04-silver"
+          },
+          {
+            "data": {
+              "id": "la-emblem-music_highest_score_ranking_rank_reward-marathon_event-relay-005-chapter-01-m0415-bronze",
+              "text": "Bronze"
+            },
+            "id": "la-emblem-music_highest_score_ranking_rank_reward-marathon_event-relay-005-chapter-01-m0415-bronze"
+          },
+          {
+            "data": {
+              "id": "la-emblem-music_highest_score_ranking_rank_reward-marathon_event-relay-005-chapter-01-m0415-diamond",
+              "text": "Diamond"
+            },
+            "id": "la-emblem-music_highest_score_ranking_rank_reward-marathon_event-relay-005-chapter-01-m0415-diamond"
+          },
+          {
+            "data": {
+              "id": "la-emblem-music_highest_score_ranking_rank_reward-marathon_event-relay-005-chapter-01-m0415-dream",
+              "text": "Dream"
+            },
+            "id": "la-emblem-music_highest_score_ranking_rank_reward-marathon_event-relay-005-chapter-01-m0415-dream"
+          },
+          {
+            "data": {
+              "id": "la-emblem-music_highest_score_ranking_rank_reward-marathon_event-relay-005-chapter-01-m0415-gold",
+              "text": "Gold"
+            },
+            "id": "la-emblem-music_highest_score_ranking_rank_reward-marathon_event-relay-005-chapter-01-m0415-gold"
+          },
+          {
+            "data": {
+              "id": "la-emblem-music_highest_score_ranking_rank_reward-marathon_event-relay-005-chapter-01-m0415-platinum",
+              "text": "Platinum"
+            },
+            "id": "la-emblem-music_highest_score_ranking_rank_reward-marathon_event-relay-005-chapter-01-m0415-platinum"
+          },
+          {
+            "data": {
+              "id": "la-emblem-music_highest_score_ranking_rank_reward-marathon_event-relay-005-chapter-01-m0415-silver",
+              "text": "Silver"
+            },
+            "id": "la-emblem-music_highest_score_ranking_rank_reward-marathon_event-relay-005-chapter-01-m0415-silver"
+          },
+          {
+            "data": {
+              "id": "la-emblem-music_highest_score_ranking_rank_reward-marathon_event-relay-005-chapter-02-m0418-bronze",
+              "text": "Bronze"
+            },
+            "id": "la-emblem-music_highest_score_ranking_rank_reward-marathon_event-relay-005-chapter-02-m0418-bronze"
+          },
+          {
+            "data": {
+              "id": "la-emblem-music_highest_score_ranking_rank_reward-marathon_event-relay-005-chapter-02-m0418-diamond",
+              "text": "Diamond"
+            },
+            "id": "la-emblem-music_highest_score_ranking_rank_reward-marathon_event-relay-005-chapter-02-m0418-diamond"
+          },
+          {
+            "data": {
+              "id": "la-emblem-music_highest_score_ranking_rank_reward-marathon_event-relay-005-chapter-02-m0418-dream",
+              "text": "Dream"
+            },
+            "id": "la-emblem-music_highest_score_ranking_rank_reward-marathon_event-relay-005-chapter-02-m0418-dream"
+          },
+          {
+            "data": {
+              "id": "la-emblem-music_highest_score_ranking_rank_reward-marathon_event-relay-005-chapter-02-m0418-gold",
+              "text": "Gold"
+            },
+            "id": "la-emblem-music_highest_score_ranking_rank_reward-marathon_event-relay-005-chapter-02-m0418-gold"
+          },
+          {
+            "data": {
+              "id": "la-emblem-music_highest_score_ranking_rank_reward-marathon_event-relay-005-chapter-02-m0418-platinum",
+              "text": "Platinum"
+            },
+            "id": "la-emblem-music_highest_score_ranking_rank_reward-marathon_event-relay-005-chapter-02-m0418-platinum"
+          },
+          {
+            "data": {
+              "id": "la-emblem-music_highest_score_ranking_rank_reward-marathon_event-relay-005-chapter-02-m0418-silver",
+              "text": "Silver"
+            },
+            "id": "la-emblem-music_highest_score_ranking_rank_reward-marathon_event-relay-005-chapter-02-m0418-silver"
+          },
+          {
+            "data": {
+              "id": "la-emblem-music_highest_score_ranking_rank_reward-marathon_event-relay-005-chapter-03-m0416-bronze",
+              "text": "Bronze"
+            },
+            "id": "la-emblem-music_highest_score_ranking_rank_reward-marathon_event-relay-005-chapter-03-m0416-bronze"
+          },
+          {
+            "data": {
+              "id": "la-emblem-music_highest_score_ranking_rank_reward-marathon_event-relay-005-chapter-03-m0416-diamond",
+              "text": "Diamond"
+            },
+            "id": "la-emblem-music_highest_score_ranking_rank_reward-marathon_event-relay-005-chapter-03-m0416-diamond"
+          },
+          {
+            "data": {
+              "id": "la-emblem-music_highest_score_ranking_rank_reward-marathon_event-relay-005-chapter-03-m0416-dream",
+              "text": "Dream"
+            },
+            "id": "la-emblem-music_highest_score_ranking_rank_reward-marathon_event-relay-005-chapter-03-m0416-dream"
+          },
+          {
+            "data": {
+              "id": "la-emblem-music_highest_score_ranking_rank_reward-marathon_event-relay-005-chapter-03-m0416-gold",
+              "text": "Gold"
+            },
+            "id": "la-emblem-music_highest_score_ranking_rank_reward-marathon_event-relay-005-chapter-03-m0416-gold"
+          },
+          {
+            "data": {
+              "id": "la-emblem-music_highest_score_ranking_rank_reward-marathon_event-relay-005-chapter-03-m0416-platinum",
+              "text": "Platinum"
+            },
+            "id": "la-emblem-music_highest_score_ranking_rank_reward-marathon_event-relay-005-chapter-03-m0416-platinum"
+          },
+          {
+            "data": {
+              "id": "la-emblem-music_highest_score_ranking_rank_reward-marathon_event-relay-005-chapter-03-m0416-silver",
+              "text": "Silver"
+            },
+            "id": "la-emblem-music_highest_score_ranking_rank_reward-marathon_event-relay-005-chapter-03-m0416-silver"
+          },
+          {
+            "data": {
+              "id": "la-emblem-music_highest_score_ranking_rank_reward-marathon_event-relay-005-chapter-04-m0417-bronze",
+              "text": "Bronze"
+            },
+            "id": "la-emblem-music_highest_score_ranking_rank_reward-marathon_event-relay-005-chapter-04-m0417-bronze"
+          },
+          {
+            "data": {
+              "id": "la-emblem-music_highest_score_ranking_rank_reward-marathon_event-relay-005-chapter-04-m0417-diamond",
+              "text": "Diamond"
+            },
+            "id": "la-emblem-music_highest_score_ranking_rank_reward-marathon_event-relay-005-chapter-04-m0417-diamond"
+          },
+          {
+            "data": {
+              "id": "la-emblem-music_highest_score_ranking_rank_reward-marathon_event-relay-005-chapter-04-m0417-dream",
+              "text": "Dream"
+            },
+            "id": "la-emblem-music_highest_score_ranking_rank_reward-marathon_event-relay-005-chapter-04-m0417-dream"
+          },
+          {
+            "data": {
+              "id": "la-emblem-music_highest_score_ranking_rank_reward-marathon_event-relay-005-chapter-04-m0417-gold",
+              "text": "Gold"
+            },
+            "id": "la-emblem-music_highest_score_ranking_rank_reward-marathon_event-relay-005-chapter-04-m0417-gold"
+          },
+          {
+            "data": {
+              "id": "la-emblem-music_highest_score_ranking_rank_reward-marathon_event-relay-005-chapter-04-m0417-platinum",
+              "text": "Platinum"
+            },
+            "id": "la-emblem-music_highest_score_ranking_rank_reward-marathon_event-relay-005-chapter-04-m0417-platinum"
+          },
+          {
+            "data": {
+              "id": "la-emblem-music_highest_score_ranking_rank_reward-marathon_event-relay-005-chapter-04-m0417-silver",
+              "text": "Silver"
+            },
+            "id": "la-emblem-music_highest_score_ranking_rank_reward-marathon_event-relay-005-chapter-04-m0417-silver"
+          }
+        ],
+        "path": "master/data/LangEmblem_Ind.jsonl",
+        "removed": []
+      },
+      {
+        "added": [
+          {
+            "data": {
+              "id": "la-event_story_chapter-marathon_event-relay-005-chapter-01",
+              "text": "Pesta Natal Shuba Gemerlap\u2606"
+            },
+            "id": "la-event_story_chapter-marathon_event-relay-005-chapter-01"
+          },
+          {
+            "data": {
+              "id": "la-event_story_chapter-marathon_event-relay-005-chapter-02",
+              "text": "Malam Dansa Tikus Lincah"
+            },
+            "id": "la-event_story_chapter-marathon_event-relay-005-chapter-02"
+          },
+          {
+            "data": {
+              "id": "la-event_story_chapter-marathon_event-relay-005-chapter-03",
+              "text": "Langkah Ragu Rubah Fennec di Kota"
+            },
+            "id": "la-event_story_chapter-marathon_event-relay-005-chapter-03"
+          },
+          {
+            "data": {
+              "id": "la-event_story_chapter-marathon_event-relay-005-chapter-04",
+              "text": "Si Gadis Positif & Jalan Gemerlap"
+            },
+            "id": "la-event_story_chapter-marathon_event-relay-005-chapter-04"
+          }
+        ],
+        "path": "master/data/LangEventStoryChapter_Ind.jsonl",
+        "removed": []
+      },
+      {
+        "added": [
+          {
+            "data": {
+              "id": "la-event_story_chapter-marathon_event-relay-005-chapter-01-01",
+              "text": "Maju, Kita Bertiga!"
+            },
+            "id": "la-event_story_chapter-marathon_event-relay-005-chapter-01-01"
+          },
+          {
+            "data": {
+              "id": "la-event_story_chapter-marathon_event-relay-005-chapter-01-02",
+              "text": "Tiga Kali Lipat Senyuman!"
+            },
+            "id": "la-event_story_chapter-marathon_event-relay-005-chapter-01-02"
+          },
+          {
+            "data": {
+              "id": "la-event_story_chapter-marathon_event-relay-005-chapter-02-01",
+              "text": "Dentang Pesta Makin Dekat!"
+            },
+            "id": "la-event_story_chapter-marathon_event-relay-005-chapter-02-01"
+          },
+          {
+            "data": {
+              "id": "la-event_story_chapter-marathon_event-relay-005-chapter-02-02",
+              "text": "Apik Bersama Duo Kesayangan!"
+            },
+            "id": "la-event_story_chapter-marathon_event-relay-005-chapter-02-02"
+          },
+          {
+            "data": {
+              "id": "la-event_story_chapter-marathon_event-relay-005-chapter-03-01",
+              "text": "Lho, Kok Melayang?"
+            },
+            "id": "la-event_story_chapter-marathon_event-relay-005-chapter-03-01"
+          },
+          {
+            "data": {
+              "id": "la-event_story_chapter-marathon_event-relay-005-chapter-03-02",
+              "text": "Sudah Kuduga!"
+            },
+            "id": "la-event_story_chapter-marathon_event-relay-005-chapter-03-02"
+          },
+          {
+            "data": {
+              "id": "la-event_story_chapter-marathon_event-relay-005-chapter-04-01",
+              "text": "Perjalanan Belum Usai"
+            },
+            "id": "la-event_story_chapter-marathon_event-relay-005-chapter-04-01"
+          },
+          {
+            "data": {
+              "id": "la-event_story_chapter-marathon_event-relay-005-chapter-04-02",
+              "text": "Selalu Bersama Selamanya"
+            },
+            "id": "la-event_story_chapter-marathon_event-relay-005-chapter-04-02"
+          }
+        ],
+        "path": "master/data/LangEventStory_Ind.jsonl",
+        "removed": []
+      },
+      {
+        "added": [
+          {
+            "data": {
+              "id": "la-gacha_point-pickup-261216",
+              "text": "Gacha Pt Malam Liburan Gemerlap"
+            },
+            "id": "la-gacha_point-pickup-261216"
+          }
+        ],
+        "path": "master/data/LangGachaPoint_Ind.jsonl",
+        "removed": []
+      },
+      {
+        "added": [
+          {
+            "data": {
+              "id": "la-generated-live_active_skill-card-00012-5-uniq-0126-00.1-description",
+              "text": "Selama 10 dtk, Skor Naik 110% setiap 31 dtk dengan Peluang Tinggi saat Minimal 2 member [attribute=happy]Happy Type[/attribute] "
+            },
+            "id": "la-generated-live_active_skill-card-00012-5-uniq-0126-00.1-description"
+          },
+          {
+            "data": {
+              "id": "la-generated-live_active_skill-card-00012-5-uniq-0126-00.2-description",
+              "text": "Selama 10 dtk, Skor Naik [highlight]130[/highlight]% setiap 31 dtk dengan Peluang Tinggi saat Minimal 2 member [attribute=happy]Happy Type[/attribute] "
+            },
+            "id": "la-generated-live_active_skill-card-00012-5-uniq-0126-00.2-description"
+          },
+          {
+            "data": {
+              "id": "la-generated-live_active_skill-card-00034-5-uniq-0127-00.1-description",
+              "text": "Selama 6 dtk, Skor Naik 90% setiap 17 dtk dengan Peluang Sedang Lebih dari 2 member Gen 5 Efek Score Support meningkat 10% "
+            },
+            "id": "la-generated-live_active_skill-card-00034-5-uniq-0127-00.1-description"
+          },
+          {
+            "data": {
+              "id": "la-generated-live_active_skill-card-00034-5-uniq-0127-00.2-description",
+              "text": "Selama 6 dtk, Skor Naik [highlight]105[/highlight]% setiap 17 dtk dengan Peluang Sedang Lebih dari 2 member Gen 5 Efek Score Support meningkat [highlight]15[/highlight]% "
+            },
+            "id": "la-generated-live_active_skill-card-00034-5-uniq-0127-00.2-description"
+          },
+          {
+            "data": {
+              "id": "la-generated-live_active_skill-card-04012-5-uniq-0129-00.1-description",
+              "text": "Selama 9 dtk, Skor Naik 50% setiap 27 dtk dengan Peluang Tinggi Minimal 40 kombo, Skor Naik 105% "
+            },
+            "id": "la-generated-live_active_skill-card-04012-5-uniq-0129-00.1-description"
+          },
+          {
+            "data": {
+              "id": "la-generated-live_active_skill-card-04012-5-uniq-0129-00.2-description",
+              "text": "Selama 9 dtk, Skor Naik [highlight]60[/highlight]% setiap 27 dtk dengan Peluang Tinggi Minimal 40 kombo, Skor Naik [highlight]125[/highlight]% "
+            },
+            "id": "la-generated-live_active_skill-card-04012-5-uniq-0129-00.2-description"
+          },
+          {
+            "data": {
+              "id": "la-generated-live_active_skill-card-06003-5-uniq-0128-00.1-description",
+              "text": "Selama 8 dtk, Skor Naik 100% setiap 23 dtk dengan Peluang Tinggi saat Minimal 2 member [attribute=pure]Pure Type[/attribute] "
+            },
+            "id": "la-generated-live_active_skill-card-06003-5-uniq-0128-00.1-description"
+          },
+          {
+            "data": {
+              "id": "la-generated-live_active_skill-card-06003-5-uniq-0128-00.2-description",
+              "text": "Selama 8 dtk, Skor Naik [highlight]120[/highlight]% setiap 23 dtk dengan Peluang Tinggi saat Minimal 2 member [attribute=pure]Pure Type[/attribute] "
+            },
+            "id": "la-generated-live_active_skill-card-06003-5-uniq-0128-00.2-description"
+          }
+        ],
+        "path": "master/data/LangGeneratedLiveActiveSkillLevel_Ind.jsonl",
+        "removed": []
+      },
+      {
+        "added": [
+          {
+            "data": {
+              "id": "la-generated-live_leader_skill-card-00012-5-uniq-0126-00-description",
+              "text": "Saat Minimal 3 member [attribute=happy]Happy Type[/attribute], Teknik Naik 135% untuk Setiap Member. "
+            },
+            "id": "la-generated-live_leader_skill-card-00012-5-uniq-0126-00-description"
+          },
+          {
+            "data": {
+              "id": "la-generated-live_leader_skill-card-00034-5-uniq-0127-00-description",
+              "text": "Saat Lebih dari 2 member Gen 5, Performa Naik 135% untuk Setiap Member. "
+            },
+            "id": "la-generated-live_leader_skill-card-00034-5-uniq-0127-00-description"
+          },
+          {
+            "data": {
+              "id": "la-generated-live_leader_skill-card-04012-5-uniq-0129-00-description",
+              "text": "Saat Minimal 3 member [attribute=cute]Cute Type[/attribute], Teknik Naik 85% untuk Setiap Member. Saat Minimal 3 member [attribute=cute]Cute Type[/attribute], Efek Score Support meningkat 25% untuk Setiap Member."
+            },
+            "id": "la-generated-live_leader_skill-card-04012-5-uniq-0129-00-description"
+          },
+          {
+            "data": {
+              "id": "la-generated-live_leader_skill-card-06003-5-uniq-0128-00-description",
+              "text": "Saat Minimal 2 member [attribute=pure]Pure Type[/attribute], Efek Score Support meningkat 65% untuk Setiap Member. "
+            },
+            "id": "la-generated-live_leader_skill-card-06003-5-uniq-0128-00-description"
+          }
+        ],
+        "path": "master/data/LangGeneratedLiveLeaderSkill_Ind.jsonl",
+        "removed": []
+      },
+      {
+        "added": [
+          {
+            "data": {
+              "id": "la-generated-live_leader_skill_effect-live_active_skill_effect_up_permil_up-650-live_skill_effect_target-all.1-description",
+              "text": "Efek Score Support meningkat 65% untuk Setiap Member."
+            },
+            "id": "la-generated-live_leader_skill_effect-live_active_skill_effect_up_permil_up-650-live_skill_effect_target-all.1-description"
+          },
+          {
+            "data": {
+              "id": "la-generated-live_passive_skill_effect-live_active_skill_activation_probability_up_permil_up-140-live_skill_effect_target-attribute-attribute_2-2.1-description",
+              "text": "Peluang Aktivasi Skill Naik 14% untuk 2 Member [attribute=pure]Pure Type[/attribute]."
+            },
+            "id": "la-generated-live_passive_skill_effect-live_active_skill_activation_probability_up_permil_up-140-live_skill_effect_target-attribute-attribute_2-2.1-description"
+          },
+          {
+            "data": {
+              "id": "la-generated-live_passive_skill_effect-live_active_skill_activation_probability_up_permil_up-190-live_skill_effect_target-attribute-attribute_2-2.1-description",
+              "text": "Peluang Aktivasi Skill Naik 19% untuk 2 Member [attribute=pure]Pure Type[/attribute]."
+            },
+            "id": "la-generated-live_passive_skill_effect-live_active_skill_activation_probability_up_permil_up-190-live_skill_effect_target-attribute-attribute_2-2.1-description"
+          },
+          {
+            "data": {
+              "id": "la-generated-live_passive_skill_effect-live_active_skill_effect_up_permil_up-180-live_skill_effect_target-self.1-description",
+              "text": "Efek Score Support meningkat 18% untuk Diri sendiri."
+            },
+            "id": "la-generated-live_passive_skill_effect-live_active_skill_effect_up_permil_up-180-live_skill_effect_target-self.1-description"
+          },
+          {
+            "data": {
+              "id": "la-generated-live_passive_skill_effect-live_active_skill_effect_up_permil_up-240-live_skill_effect_target-self.1-description",
+              "text": "Efek Score Support meningkat 24% untuk Diri sendiri."
+            },
+            "id": "la-generated-live_passive_skill_effect-live_active_skill_effect_up_permil_up-240-live_skill_effect_target-self.1-description"
+          },
+          {
+            "data": {
+              "id": "la-generated-live_passive_skill_effect-performance_up_permil_up-380-live_skill_effect_target-character_grouping-grp-gen_5-2.1-description",
+              "text": "Performa Naik 38% untuk 2 orang Gen 5."
+            },
+            "id": "la-generated-live_passive_skill_effect-performance_up_permil_up-380-live_skill_effect_target-character_grouping-grp-gen_5-2.1-description"
+          },
+          {
+            "data": {
+              "id": "la-generated-live_passive_skill_effect-performance_up_permil_up-500-live_skill_effect_target-character_grouping-grp-gen_5-2.1-description",
+              "text": "Performa Naik 50% untuk 2 orang Gen 5."
+            },
+            "id": "la-generated-live_passive_skill_effect-performance_up_permil_up-500-live_skill_effect_target-character_grouping-grp-gen_5-2.1-description"
+          },
+          {
+            "data": {
+              "id": "la-generated-live_passive_skill_effect-sense_up_permil_up-130-live_skill_effect_target-attribute-attribute_2-2.1-description",
+              "text": "Sense Naik 13% untuk 2 Member [attribute=pure]Pure Type[/attribute]."
+            },
+            "id": "la-generated-live_passive_skill_effect-sense_up_permil_up-130-live_skill_effect_target-attribute-attribute_2-2.1-description"
+          },
+          {
+            "data": {
+              "id": "la-generated-live_passive_skill_effect-sense_up_permil_up-170-live_skill_effect_target-attribute-attribute_2-2.1-description",
+              "text": "Sense Naik 17% untuk 2 Member [attribute=pure]Pure Type[/attribute]."
+            },
+            "id": "la-generated-live_passive_skill_effect-sense_up_permil_up-170-live_skill_effect_target-attribute-attribute_2-2.1-description"
+          },
+          {
+            "data": {
+              "id": "la-generated-live_passive_skill_effect-technique_up_permil_up-340-live_skill_effect_target-attribute-attribute_1-2.1-description",
+              "text": "Teknik Naik 34% untuk 2 Member [attribute=cute]Cute Type[/attribute]."
+            },
+            "id": "la-generated-live_passive_skill_effect-technique_up_permil_up-340-live_skill_effect_target-attribute-attribute_1-2.1-description"
+          },
+          {
+            "data": {
+              "id": "la-generated-live_passive_skill_effect-technique_up_permil_up-450-live_skill_effect_target-attribute-attribute_1-2.1-description",
+              "text": "Teknik Naik 45% untuk 2 Member [attribute=cute]Cute Type[/attribute]."
+            },
+            "id": "la-generated-live_passive_skill_effect-technique_up_permil_up-450-live_skill_effect_target-attribute-attribute_1-2.1-description"
+          }
+        ],
+        "path": "master/data/LangGeneratedLivePassiveSkillEffect_Ind.jsonl",
+        "removed": []
+      },
+      {
+        "added": [
+          {
+            "data": {
+              "id": "la-generated-live_passive_skill-card-00012-5-uniq-0126-00.1-description",
+              "text": "Saat Minimal 3 member [attribute=happy]Happy Type[/attribute], Efek Score Support meningkat 18% untuk Diri sendiri. "
+            },
+            "id": "la-generated-live_passive_skill-card-00012-5-uniq-0126-00.1-description"
+          },
+          {
+            "data": {
+              "id": "la-generated-live_passive_skill-card-00012-5-uniq-0126-00.2-description",
+              "text": "Saat Minimal 3 member [attribute=happy]Happy Type[/attribute], Efek Score Support meningkat [highlight]24[/highlight]% untuk Diri sendiri. "
+            },
+            "id": "la-generated-live_passive_skill-card-00012-5-uniq-0126-00.2-description"
+          },
+          {
+            "data": {
+              "id": "la-generated-live_passive_skill-card-00034-5-uniq-0127-00.1-description",
+              "text": "Saat Jika Leader adalah Gen 5, Performa Naik 38% untuk 2 orang Gen 5. "
+            },
+            "id": "la-generated-live_passive_skill-card-00034-5-uniq-0127-00.1-description"
+          },
+          {
+            "data": {
+              "id": "la-generated-live_passive_skill-card-00034-5-uniq-0127-00.2-description",
+              "text": "Saat Jika Leader adalah Gen 5, Performa Naik [highlight]50[/highlight]% untuk 2 orang Gen 5. "
+            },
+            "id": "la-generated-live_passive_skill-card-00034-5-uniq-0127-00.2-description"
+          },
+          {
+            "data": {
+              "id": "la-generated-live_passive_skill-card-04012-5-uniq-0129-00.1-description",
+              "text": "Saat Minimal 3 member [attribute=cute]Cute Type[/attribute], Teknik Naik 34% untuk 2 Member [attribute=cute]Cute Type[/attribute]. "
+            },
+            "id": "la-generated-live_passive_skill-card-04012-5-uniq-0129-00.1-description"
+          },
+          {
+            "data": {
+              "id": "la-generated-live_passive_skill-card-04012-5-uniq-0129-00.2-description",
+              "text": "Saat Minimal 3 member [attribute=cute]Cute Type[/attribute], Teknik Naik [highlight]45[/highlight]% untuk 2 Member [attribute=cute]Cute Type[/attribute]. "
+            },
+            "id": "la-generated-live_passive_skill-card-04012-5-uniq-0129-00.2-description"
+          },
+          {
+            "data": {
+              "id": "la-generated-live_passive_skill-card-06003-5-uniq-0128-00.1-description",
+              "text": "Saat Minimal 3 member [attribute=pure]Pure Type[/attribute], Peluang Aktivasi Skill Naik 14% untuk 2 Member [attribute=pure]Pure Type[/attribute]. Saat Minimal 3 member [attribute=pure]Pure Type[/attribute], Sense Naik 13% untuk 2 Member [attribute=pure]Pure Type[/attribute]."
+            },
+            "id": "la-generated-live_passive_skill-card-06003-5-uniq-0128-00.1-description"
+          },
+          {
+            "data": {
+              "id": "la-generated-live_passive_skill-card-06003-5-uniq-0128-00.2-description",
+              "text": "Saat Minimal 3 member [attribute=pure]Pure Type[/attribute], Peluang Aktivasi Skill Naik [highlight]19[/highlight]% untuk 2 Member [attribute=pure]Pure Type[/attribute]. Saat Minimal 3 member [attribute=pure]Pure Type[/attribute], Sense Naik [highlight]17[/highlight]% untuk 2 Member [attribute=pure]Pure Type[/attribute]."
+            },
+            "id": "la-generated-live_passive_skill-card-06003-5-uniq-0128-00.2-description"
+          }
+        ],
+        "path": "master/data/LangGeneratedLivePassiveSkillLevel_Ind.jsonl",
+        "removed": []
+      },
+      {
+        "added": [
+          {
+            "data": {
+              "id": "la-generated-live_special_skill-card-00012-5-uniq-0126-00.1-description",
+              "text": "Selama 11 dtk, Efek Score Support meningkat 110% Peluang Aktivasi Skill Naik 35%"
+            },
+            "id": "la-generated-live_special_skill-card-00012-5-uniq-0126-00.1-description"
+          },
+          {
+            "data": {
+              "id": "la-generated-live_special_skill-card-00012-5-uniq-0126-00.2-description",
+              "text": "Selama 11 dtk, Efek Score Support meningkat [highlight]130[/highlight]% Peluang Aktivasi Skill Naik [highlight]45[/highlight]%"
+            },
+            "id": "la-generated-live_special_skill-card-00012-5-uniq-0126-00.2-description"
+          },
+          {
+            "data": {
+              "id": "la-generated-live_special_skill-card-00034-5-uniq-0127-00.1-description",
+              "text": "Selama 14 dtk, Efek Score Support meningkat 95% "
+            },
+            "id": "la-generated-live_special_skill-card-00034-5-uniq-0127-00.1-description"
+          },
+          {
+            "data": {
+              "id": "la-generated-live_special_skill-card-00034-5-uniq-0127-00.2-description",
+              "text": "Selama 14 dtk, Efek Score Support meningkat [highlight]115[/highlight]% "
+            },
+            "id": "la-generated-live_special_skill-card-00034-5-uniq-0127-00.2-description"
+          },
+          {
+            "data": {
+              "id": "la-generated-live_special_skill-card-04012-5-uniq-0129-00.1-description",
+              "text": "Selama 12 dtk, Efek Score Support meningkat 60% saat Minimal 3 member [attribute=cute]Cute Type[/attribute] Efek Score Support meningkat 120%"
+            },
+            "id": "la-generated-live_special_skill-card-04012-5-uniq-0129-00.1-description"
+          },
+          {
+            "data": {
+              "id": "la-generated-live_special_skill-card-04012-5-uniq-0129-00.2-description",
+              "text": "Selama 12 dtk, Efek Score Support meningkat [highlight]70[/highlight]% saat Minimal 3 member [attribute=cute]Cute Type[/attribute] Efek Score Support meningkat [highlight]145[/highlight]%"
+            },
+            "id": "la-generated-live_special_skill-card-04012-5-uniq-0129-00.2-description"
+          },
+          {
+            "data": {
+              "id": "la-generated-live_special_skill-card-06003-5-uniq-0128-00.1-description",
+              "text": "Selama 10 dtk, Efek Score Support meningkat 70% saat Minimal 100 kombo, Efek Score Support meningkat 145%"
+            },
+            "id": "la-generated-live_special_skill-card-06003-5-uniq-0128-00.1-description"
+          },
+          {
+            "data": {
+              "id": "la-generated-live_special_skill-card-06003-5-uniq-0128-00.2-description",
+              "text": "Selama 10 dtk, Efek Score Support meningkat [highlight]85[/highlight]% saat Minimal 100 kombo, Efek Score Support meningkat [highlight]175[/highlight]%"
+            },
+            "id": "la-generated-live_special_skill-card-06003-5-uniq-0128-00.2-description"
+          }
+        ],
+        "path": "master/data/LangGeneratedLiveSpecialSkillLevel_Ind.jsonl",
+        "removed": []
+      },
+      {
+        "added": [
+          {
+            "data": {
+              "id": "la-generated-skill_tree_connect_effect-skill_tree_effect_up-skill_tree_connect_effect_extent-leader_area-004-rare_5.1-description",
+              "text": "Efek Holomem Board di area naik 200%."
+            },
+            "id": "la-generated-skill_tree_connect_effect-skill_tree_effect_up-skill_tree_connect_effect_extent-leader_area-004-rare_5.1-description"
+          },
+          {
+            "data": {
+              "id": "la-generated-skill_tree_connect_effect-skill_tree_effect_up-skill_tree_connect_effect_extent-leader_area-004-rare_5.2-description",
+              "text": "Efek Holomem Board di area naik [highlight]250[/highlight]%."
+            },
+            "id": "la-generated-skill_tree_connect_effect-skill_tree_effect_up-skill_tree_connect_effect_extent-leader_area-004-rare_5.2-description"
+          }
+        ],
+        "path": "master/data/LangGeneratedSkillTreeConnectEffect_Ind.jsonl",
+        "removed": []
+      },
+      {
+        "added": [
+          {
+            "data": {
+              "id": "la-item-event_badge-marathon_event-relay-005-all-description",
+              "text": "Lencana untuk penukaran item di tempat Penukaran Event (Umum).\nAkan dikonversi ke Hologold setelah periode selesai."
+            },
+            "id": "la-item-event_badge-marathon_event-relay-005-all-description"
+          },
+          {
+            "data": {
+              "id": "la-item-event_badge-marathon_event-relay-005-all-name",
+              "text": "Lencana Event (Umum)"
+            },
+            "id": "la-item-event_badge-marathon_event-relay-005-all-name"
+          },
+          {
+            "data": {
+              "id": "la-item-event_badge-marathon_event-relay-005-chapter-01-description",
+              "text": "Lencana untuk penukaran item di tempat Penukaran Event (Subaru).\nAkan dikonversi ke Hologold setelah periode selesai."
+            },
+            "id": "la-item-event_badge-marathon_event-relay-005-chapter-01-description"
+          },
+          {
+            "data": {
+              "id": "la-item-event_badge-marathon_event-relay-005-chapter-01-name",
+              "text": "Lencana Event (Subaru)"
+            },
+            "id": "la-item-event_badge-marathon_event-relay-005-chapter-01-name"
+          },
+          {
+            "data": {
+              "id": "la-item-event_badge-marathon_event-relay-005-chapter-02-description",
+              "text": "Lencana untuk penukaran item di tempat Penukaran Event (Baelz).\nAkan dikonversi ke Hologold setelah periode selesai."
+            },
+            "id": "la-item-event_badge-marathon_event-relay-005-chapter-02-description"
+          },
+          {
+            "data": {
+              "id": "la-item-event_badge-marathon_event-relay-005-chapter-02-name",
+              "text": "Lencana Event (Baelz)"
+            },
+            "id": "la-item-event_badge-marathon_event-relay-005-chapter-02-name"
+          },
+          {
+            "data": {
+              "id": "la-item-event_badge-marathon_event-relay-005-chapter-03-description",
+              "text": "Lencana untuk penukaran item di tempat Penukaran Event (Polka).\nAkan dikonversi ke Hologold setelah periode selesai."
+            },
+            "id": "la-item-event_badge-marathon_event-relay-005-chapter-03-description"
+          },
+          {
+            "data": {
+              "id": "la-item-event_badge-marathon_event-relay-005-chapter-03-name",
+              "text": "Lencana Event (Polka)"
+            },
+            "id": "la-item-event_badge-marathon_event-relay-005-chapter-03-name"
+          },
+          {
+            "data": {
+              "id": "la-item-event_badge-marathon_event-relay-005-chapter-04-description",
+              "text": "Lencana untuk penukaran item di tempat Penukaran Event (Ririka).\nAkan dikonversi ke Hologold setelah periode selesai."
+            },
+            "id": "la-item-event_badge-marathon_event-relay-005-chapter-04-description"
+          },
+          {
+            "data": {
+              "id": "la-item-event_badge-marathon_event-relay-005-chapter-04-name",
+              "text": "Lencana Event (Ririka)"
+            },
+            "id": "la-item-event_badge-marathon_event-relay-005-chapter-04-name"
+          }
+        ],
+        "path": "master/data/LangItem_Ind.jsonl",
+        "removed": []
+      },
+      {
+        "added": [
+          {
+            "data": {
+              "id": "la-name_cv-live_dial_chr-00012_00012-5-uniq-0126-00_myself",
+              "text": "\u3010Berputarlah Ducky Merry-Go-Round\u2606 Subaru\u3011Skill SP"
+            },
+            "id": "la-name_cv-live_dial_chr-00012_00012-5-uniq-0126-00_myself"
+          },
+          {
+            "data": {
+              "id": "la-name_cv-live_dial_chr-00034_00034-5-uniq-0127-00_myself",
+              "text": "\u3010Berhias Cahaya Bintang Gemerlap Polka\u3011Skill SP"
+            },
+            "id": "la-name_cv-live_dial_chr-00034_00034-5-uniq-0127-00_myself"
+          },
+          {
+            "data": {
+              "id": "la-name_cv-live_dial_chr-04012_04012-5-uniq-0129-00_myself",
+              "text": "\u3010Pesta Kemilau Tropis Baelz\u3011Skill SP"
+            },
+            "id": "la-name_cv-live_dial_chr-04012_04012-5-uniq-0129-00_myself"
+          },
+          {
+            "data": {
+              "id": "la-name_cv-live_dial_chr-06003_06003-5-uniq-0128-00_myself",
+              "text": "\u3010Dazzling Private Meeting Ririka\u3011Skill SP"
+            },
+            "id": "la-name_cv-live_dial_chr-06003_06003-5-uniq-0128-00_myself"
+          },
+          {
+            "data": {
+              "id": "la-name_live_dial_voice_card_00012-5-uniq-0126-00_00004-to-00012",
+              "text": "\u3010Berputarlah Ducky Merry-Go-Round\u2606 Subaru\u3011Aki&Subaru"
+            },
+            "id": "la-name_live_dial_voice_card_00012-5-uniq-0126-00_00004-to-00012"
+          },
+          {
+            "data": {
+              "id": "la-name_live_dial_voice_card_00012-5-uniq-0126-00_00012-to-00004",
+              "text": "\u3010Berputarlah Ducky Merry-Go-Round\u2606 Subaru\u3011Subaru&Aki"
+            },
+            "id": "la-name_live_dial_voice_card_00012-5-uniq-0126-00_00012-to-00004"
+          },
+          {
+            "data": {
+              "id": "la-name_live_dial_voice_card_00012-5-uniq-0126-00_00012-to-00016",
+              "text": "\u3010Berputarlah Ducky Merry-Go-Round\u2606 Subaru\u3011Subaru&Okayu"
+            },
+            "id": "la-name_live_dial_voice_card_00012-5-uniq-0126-00_00012-to-00016"
+          },
+          {
+            "data": {
+              "id": "la-name_live_dial_voice_card_00012-5-uniq-0126-00_00012-to-00031",
+              "text": "\u3010Berputarlah Ducky Merry-Go-Round\u2606 Subaru\u3011Subaru&Nene"
+            },
+            "id": "la-name_live_dial_voice_card_00012-5-uniq-0126-00_00012-to-00031"
+          },
+          {
+            "data": {
+              "id": "la-name_live_dial_voice_card_00012-5-uniq-0126-00_00012-to-00035",
+              "text": "\u3010Berputarlah Ducky Merry-Go-Round\u2606 Subaru\u3011Subaru&La+"
+            },
+            "id": "la-name_live_dial_voice_card_00012-5-uniq-0126-00_00012-to-00035"
+          },
+          {
+            "data": {
+              "id": "la-name_live_dial_voice_card_00012-5-uniq-0126-00_00016-to-00012",
+              "text": "\u3010Berputarlah Ducky Merry-Go-Round\u2606 Subaru\u3011Okayu&Subaru"
+            },
+            "id": "la-name_live_dial_voice_card_00012-5-uniq-0126-00_00016-to-00012"
+          },
+          {
+            "data": {
+              "id": "la-name_live_dial_voice_card_00012-5-uniq-0126-00_00031-to-00012",
+              "text": "\u3010Berputarlah Ducky Merry-Go-Round\u2606 Subaru\u3011Nene&Subaru"
+            },
+            "id": "la-name_live_dial_voice_card_00012-5-uniq-0126-00_00031-to-00012"
+          },
+          {
+            "data": {
+              "id": "la-name_live_dial_voice_card_00012-5-uniq-0126-00_00035-to-00012",
+              "text": "\u3010Berputarlah Ducky Merry-Go-Round\u2606 Subaru\u3011La+&Subaru"
+            },
+            "id": "la-name_live_dial_voice_card_00012-5-uniq-0126-00_00035-to-00012"
+          },
+          {
+            "data": {
+              "id": "la-name_live_dial_voice_card_00034-5-uniq-0127-00_00001-to-00034",
+              "text": "\u3010Berhias Cahaya Bintang Gemerlap Polka\u3011Sora&Polka"
+            },
+            "id": "la-name_live_dial_voice_card_00034-5-uniq-0127-00_00001-to-00034"
+          },
+          {
+            "data": {
+              "id": "la-name_live_dial_voice_card_00034-5-uniq-0127-00_00006-to-00034",
+              "text": "\u3010Berhias Cahaya Bintang Gemerlap Polka\u3011Fubuki&Polka"
+            },
+            "id": "la-name_live_dial_voice_card_00034-5-uniq-0127-00_00006-to-00034"
+          },
+          {
+            "data": {
+              "id": "la-name_live_dial_voice_card_00034-5-uniq-0127-00_00018-to-00034",
+              "text": "\u3010Berhias Cahaya Bintang Gemerlap Polka\u3011Suisei&Polka"
+            },
+            "id": "la-name_live_dial_voice_card_00034-5-uniq-0127-00_00018-to-00034"
+          },
+          {
+            "data": {
+              "id": "la-name_live_dial_voice_card_00034-5-uniq-0127-00_00032-to-00034",
+              "text": "\u3010Berhias Cahaya Bintang Gemerlap Polka\u3011Botan&Polka"
+            },
+            "id": "la-name_live_dial_voice_card_00034-5-uniq-0127-00_00032-to-00034"
+          },
+          {
+            "data": {
+              "id": "la-name_live_dial_voice_card_00034-5-uniq-0127-00_00034-to-00001",
+              "text": "\u3010Berhias Cahaya Bintang Gemerlap Polka\u3011Polka&Sora"
+            },
+            "id": "la-name_live_dial_voice_card_00034-5-uniq-0127-00_00034-to-00001"
+          },
+          {
+            "data": {
+              "id": "la-name_live_dial_voice_card_00034-5-uniq-0127-00_00034-to-00006",
+              "text": "\u3010Berhias Cahaya Bintang Gemerlap Polka\u3011Polka&Fubuki"
+            },
+            "id": "la-name_live_dial_voice_card_00034-5-uniq-0127-00_00034-to-00006"
+          },
+          {
+            "data": {
+              "id": "la-name_live_dial_voice_card_00034-5-uniq-0127-00_00034-to-00018",
+              "text": "\u3010Berhias Cahaya Bintang Gemerlap Polka\u3011Polka&Suisei"
+            },
+            "id": "la-name_live_dial_voice_card_00034-5-uniq-0127-00_00034-to-00018"
+          },
+          {
+            "data": {
+              "id": "la-name_live_dial_voice_card_00034-5-uniq-0127-00_00034-to-00032",
+              "text": "\u3010Berhias Cahaya Bintang Gemerlap Polka\u3011Polka&Botan"
+            },
+            "id": "la-name_live_dial_voice_card_00034-5-uniq-0127-00_00034-to-00032"
+          },
+          {
+            "data": {
+              "id": "la-name_live_dial_voice_card_04012-5-uniq-0129-00_00027-to-04012",
+              "text": "\u3010Pesta Kemilau Tropis Baelz\u3011Towa&Baelz"
+            },
+            "id": "la-name_live_dial_voice_card_04012-5-uniq-0129-00_00027-to-04012"
+          },
+          {
+            "data": {
+              "id": "la-name_live_dial_voice_card_04012-5-uniq-0129-00_03004-to-04012",
+              "text": "\u3010Pesta Kemilau Tropis Baelz\u3011Ollie&Baelz"
+            },
+            "id": "la-name_live_dial_voice_card_04012-5-uniq-0129-00_03004-to-04012"
+          },
+          {
+            "data": {
+              "id": "la-name_live_dial_voice_card_04012-5-uniq-0129-00_04007-to-04012",
+              "text": "\u3010Pesta Kemilau Tropis Baelz\u3011IRyS&Baelz"
+            },
+            "id": "la-name_live_dial_voice_card_04012-5-uniq-0129-00_04007-to-04012"
+          },
+          {
+            "data": {
+              "id": "la-name_live_dial_voice_card_04012-5-uniq-0129-00_04010-to-04012",
+              "text": "\u3010Pesta Kemilau Tropis Baelz\u3011Kronii&Baelz"
+            },
+            "id": "la-name_live_dial_voice_card_04012-5-uniq-0129-00_04010-to-04012"
+          },
+          {
+            "data": {
+              "id": "la-name_live_dial_voice_card_04012-5-uniq-0129-00_04012-to-00027",
+              "text": "\u3010Pesta Kemilau Tropis Baelz\u3011Baelz&Towa"
+            },
+            "id": "la-name_live_dial_voice_card_04012-5-uniq-0129-00_04012-to-00027"
+          },
+          {
+            "data": {
+              "id": "la-name_live_dial_voice_card_04012-5-uniq-0129-00_04012-to-03004",
+              "text": "\u3010Pesta Kemilau Tropis Baelz\u3011Baelz&Ollie"
+            },
+            "id": "la-name_live_dial_voice_card_04012-5-uniq-0129-00_04012-to-03004"
+          },
+          {
+            "data": {
+              "id": "la-name_live_dial_voice_card_04012-5-uniq-0129-00_04012-to-04007",
+              "text": "\u3010Pesta Kemilau Tropis Baelz\u3011Baelz&IRyS"
+            },
+            "id": "la-name_live_dial_voice_card_04012-5-uniq-0129-00_04012-to-04007"
+          },
+          {
+            "data": {
+              "id": "la-name_live_dial_voice_card_04012-5-uniq-0129-00_04012-to-04010",
+              "text": "\u3010Pesta Kemilau Tropis Baelz\u3011Baelz&Kronii"
+            },
+            "id": "la-name_live_dial_voice_card_04012-5-uniq-0129-00_04012-to-04010"
+          },
+          {
+            "data": {
+              "id": "la-name_live_dial_voice_card_06003-5-uniq-0128-00_00005-to-06003",
+              "text": "\u3010Dazzling Private Meeting Ririka\u3011Haato&Ririka"
+            },
+            "id": "la-name_live_dial_voice_card_06003-5-uniq-0128-00_00005-to-06003"
+          },
+          {
+            "data": {
+              "id": "la-name_live_dial_voice_card_06003-5-uniq-0128-00_00037-to-06003",
+              "text": "\u3010Dazzling Private Meeting Ririka\u3011Koyori&Ririka"
+            },
+            "id": "la-name_live_dial_voice_card_06003-5-uniq-0128-00_00037-to-06003"
+          },
+          {
+            "data": {
+              "id": "la-name_live_dial_voice_card_06003-5-uniq-0128-00_03007-to-06003",
+              "text": "\u3010Dazzling Private Meeting Ririka\u3011Zeta&Ririka"
+            },
+            "id": "la-name_live_dial_voice_card_06003-5-uniq-0128-00_03007-to-06003"
+          },
+          {
+            "data": {
+              "id": "la-name_live_dial_voice_card_06003-5-uniq-0128-00_06003-to-00005",
+              "text": "\u3010Dazzling Private Meeting Ririka\u3011Ririka&Haato"
+            },
+            "id": "la-name_live_dial_voice_card_06003-5-uniq-0128-00_06003-to-00005"
+          },
+          {
+            "data": {
+              "id": "la-name_live_dial_voice_card_06003-5-uniq-0128-00_06003-to-00037",
+              "text": "\u3010Dazzling Private Meeting Ririka\u3011Ririka&Koyori"
+            },
+            "id": "la-name_live_dial_voice_card_06003-5-uniq-0128-00_06003-to-00037"
+          },
+          {
+            "data": {
+              "id": "la-name_live_dial_voice_card_06003-5-uniq-0128-00_06003-to-03007",
+              "text": "\u3010Dazzling Private Meeting Ririka\u3011Ririka&Zeta"
+            },
+            "id": "la-name_live_dial_voice_card_06003-5-uniq-0128-00_06003-to-03007"
+          },
+          {
+            "data": {
+              "id": "la-name_live_dial_voice_card_06003-5-uniq-0128-00_06003-to-06004",
+              "text": "\u3010Dazzling Private Meeting Ririka\u3011Ririka&Raden"
+            },
+            "id": "la-name_live_dial_voice_card_06003-5-uniq-0128-00_06003-to-06004"
+          },
+          {
+            "data": {
+              "id": "la-name_live_dial_voice_card_06003-5-uniq-0128-00_06004-to-06003",
+              "text": "\u3010Dazzling Private Meeting Ririka\u3011Raden&Ririka"
+            },
+            "id": "la-name_live_dial_voice_card_06003-5-uniq-0128-00_06004-to-06003"
+          }
+        ],
+        "path": "master/data/LangLiveDialogueVoice_Ind.jsonl",
+        "removed": []
+      },
+      {
+        "added": [
+          {
+            "data": {
+              "id": "la-mission_grp-marathon_event-relay-005",
+              "text": "Misi Event"
+            },
+            "id": "la-mission_grp-marathon_event-relay-005"
+          },
+          {
+            "data": {
+              "id": "la-mission_grp-marathon_event-relay-005-chapter-01",
+              "text": "Misi Event (Subaru)"
+            },
+            "id": "la-mission_grp-marathon_event-relay-005-chapter-01"
+          },
+          {
+            "data": {
+              "id": "la-mission_grp-marathon_event-relay-005-chapter-02",
+              "text": "Misi Event (Baelz)"
+            },
+            "id": "la-mission_grp-marathon_event-relay-005-chapter-02"
+          },
+          {
+            "data": {
+              "id": "la-mission_grp-marathon_event-relay-005-chapter-03",
+              "text": "Misi Event (Polka)"
+            },
+            "id": "la-mission_grp-marathon_event-relay-005-chapter-03"
+          },
+          {
+            "data": {
+              "id": "la-mission_grp-marathon_event-relay-005-chapter-04",
+              "text": "Misi Event (Ririka)"
+            },
+            "id": "la-mission_grp-marathon_event-relay-005-chapter-04"
+          }
+        ],
+        "path": "master/data/LangMissionGroup_Ind.jsonl",
+        "removed": []
+      },
+      {
+        "added": [
+          {
+            "data": {
+              "id": "la-music_mv-m0415-mv-01-description"
+            },
+            "id": "la-music_mv-m0415-mv-01-description"
+          },
+          {
+            "data": {
+              "id": "la-music_mv-m0416-mv-01-description"
+            },
+            "id": "la-music_mv-m0416-mv-01-description"
+          },
+          {
+            "data": {
+              "id": "la-music_mv-m0417-mv-01-description"
+            },
+            "id": "la-music_mv-m0417-mv-01-description"
+          },
+          {
+            "data": {
+              "id": "la-music_mv-m0418-mv-01-description"
+            },
+            "id": "la-music_mv-m0418-mv-01-description"
+          }
+        ],
+        "path": "master/data/LangMusicMv_Ind.jsonl",
+        "removed": []
+      },
+      {
+        "added": [
+          {
+            "data": {
+              "id": "la-music_arranger-m0415",
+              "text": "Yusuke Koshiro"
+            },
+            "id": "la-music_arranger-m0415"
+          },
+          {
+            "data": {
+              "id": "la-music_arranger-m0416",
+              "text": "Ren Mizunoya"
+            },
+            "id": "la-music_arranger-m0416"
+          },
+          {
+            "data": {
+              "id": "la-music_arranger-m0417",
+              "text": "Takayuki Yoshimura"
+            },
+            "id": "la-music_arranger-m0417"
+          },
+          {
+            "data": {
+              "id": "la-music_arranger-m0418",
+              "text": "Yuya Denda\uff08EverNest\uff09"
+            },
+            "id": "la-music_arranger-m0418"
+          },
+          {
+            "data": {
+              "id": "la-music_arranger_ruby-m0415",
+              "text": "YusukeKoshiro"
+            },
+            "id": "la-music_arranger_ruby-m0415"
+          },
+          {
+            "data": {
+              "id": "la-music_arranger_ruby-m0416",
+              "text": "RenMizunoya"
+            },
+            "id": "la-music_arranger_ruby-m0416"
+          },
+          {
+            "data": {
+              "id": "la-music_arranger_ruby-m0417",
+              "text": "TakayukiYoshimura"
+            },
+            "id": "la-music_arranger_ruby-m0417"
+          },
+          {
+            "data": {
+              "id": "la-music_arranger_ruby-m0418",
+              "text": "YuyaDenda\uff08EverNest\uff09"
+            },
+            "id": "la-music_arranger_ruby-m0418"
+          },
+          {
+            "data": {
+              "id": "la-music_composer-m0415",
+              "text": "Yusuke Koshiro"
+            },
+            "id": "la-music_composer-m0415"
+          },
+          {
+            "data": {
+              "id": "la-music_composer-m0416",
+              "text": "Yuki Honda\uff08EverNest\uff09"
+            },
+            "id": "la-music_composer-m0416"
+          },
+          {
+            "data": {
+              "id": "la-music_composer-m0417",
+              "text": "Ryuki Baba, Takayuki Yoshimura"
+            },
+            "id": "la-music_composer-m0417"
+          },
+          {
+            "data": {
+              "id": "la-music_composer-m0418",
+              "text": "Yuki Honda\uff08EverNest\uff09"
+            },
+            "id": "la-music_composer-m0418"
+          },
+          {
+            "data": {
+              "id": "la-music_composer_ruby-m0415",
+              "text": "YusukeKoshiro"
+            },
+            "id": "la-music_composer_ruby-m0415"
+          },
+          {
+            "data": {
+              "id": "la-music_composer_ruby-m0416",
+              "text": "YukiHonda\uff08EverNest\uff09"
+            },
+            "id": "la-music_composer_ruby-m0416"
+          },
+          {
+            "data": {
+              "id": "la-music_composer_ruby-m0417",
+              "text": "RyukiBabaTakayukiYoshimura"
+            },
+            "id": "la-music_composer_ruby-m0417"
+          },
+          {
+            "data": {
+              "id": "la-music_composer_ruby-m0418",
+              "text": "YukiHonda\uff08EverNest\uff09"
+            },
+            "id": "la-music_composer_ruby-m0418"
+          },
+          {
+            "data": {
+              "id": "la-music_lyricist-m0415",
+              "text": "Rei Kiseki"
+            },
+            "id": "la-music_lyricist-m0415"
+          },
+          {
+            "data": {
+              "id": "la-music_lyricist-m0416",
+              "text": "Yuki Honda\uff08EverNest\uff09"
+            },
+            "id": "la-music_lyricist-m0416"
+          },
+          {
+            "data": {
+              "id": "la-music_lyricist-m0417",
+              "text": "Ryuki Baba"
+            },
+            "id": "la-music_lyricist-m0417"
+          },
+          {
+            "data": {
+              "id": "la-music_lyricist-m0418",
+              "text": "Hakos Baelz"
+            },
+            "id": "la-music_lyricist-m0418"
+          },
+          {
+            "data": {
+              "id": "la-music_lyricist_ruby-m0415",
+              "text": "ReiKiseki"
+            },
+            "id": "la-music_lyricist_ruby-m0415"
+          },
+          {
+            "data": {
+              "id": "la-music_lyricist_ruby-m0416",
+              "text": "YukiHonda\uff08EverNest\uff09"
+            },
+            "id": "la-music_lyricist_ruby-m0416"
+          },
+          {
+            "data": {
+              "id": "la-music_lyricist_ruby-m0417",
+              "text": "RyukiBaba"
+            },
+            "id": "la-music_lyricist_ruby-m0417"
+          },
+          {
+            "data": {
+              "id": "la-music_lyricist_ruby-m0418",
+              "text": "HakosBaelz"
+            },
+            "id": "la-music_lyricist_ruby-m0418"
+          },
+          {
+            "data": {
+              "id": "la-music_title-m0415",
+              "text": "Bloomin'"
+            },
+            "id": "la-music_title-m0415"
+          },
+          {
+            "data": {
+              "id": "la-music_title-m0416",
+              "text": "Winter Magic"
+            },
+            "id": "la-music_title-m0416"
+          },
+          {
+            "data": {
+              "id": "la-music_title-m0417",
+              "text": "Bloom Again"
+            },
+            "id": "la-music_title-m0417"
+          },
+          {
+            "data": {
+              "id": "la-music_title-m0418",
+              "text": "NEVERLAND"
+            },
+            "id": "la-music_title-m0418"
+          },
+          {
+            "data": {
+              "id": "la-music_title_ruby-m0415",
+              "text": "Bloomin'"
+            },
+            "id": "la-music_title_ruby-m0415"
+          },
+          {
+            "data": {
+              "id": "la-music_title_ruby-m0416",
+              "text": "WinterMagic"
+            },
+            "id": "la-music_title_ruby-m0416"
+          },
+          {
+            "data": {
+              "id": "la-music_title_ruby-m0417",
+              "text": "BloomAgain"
+            },
+            "id": "la-music_title_ruby-m0417"
+          },
+          {
+            "data": {
+              "id": "la-music_title_ruby-m0418",
+              "text": "NEVERLAND"
+            },
+            "id": "la-music_title_ruby-m0418"
+          },
+          {
+            "data": {
+              "id": "la-singer_name-m0415",
+              "text": "Oozora Subaru"
+            },
+            "id": "la-singer_name-m0415"
+          },
+          {
+            "data": {
+              "id": "la-singer_name-m0416",
+              "text": "Omaru Polka"
+            },
+            "id": "la-singer_name-m0416"
+          },
+          {
+            "data": {
+              "id": "la-singer_name-m0417",
+              "text": "Ichijou Ririka"
+            },
+            "id": "la-singer_name-m0417"
+          },
+          {
+            "data": {
+              "id": "la-singer_name-m0418",
+              "text": "Hakos Baelz"
+            },
+            "id": "la-singer_name-m0418"
+          },
+          {
+            "data": {
+              "id": "la-singer_name_ruby-m0415",
+              "text": "OozoraSubaru"
+            },
+            "id": "la-singer_name_ruby-m0415"
+          },
+          {
+            "data": {
+              "id": "la-singer_name_ruby-m0416",
+              "text": "OmaruPolka"
+            },
+            "id": "la-singer_name_ruby-m0416"
+          },
+          {
+            "data": {
+              "id": "la-singer_name_ruby-m0417",
+              "text": "IchijouRirika"
+            },
+            "id": "la-singer_name_ruby-m0417"
+          },
+          {
+            "data": {
+              "id": "la-singer_name_ruby-m0418",
+              "text": "HakosBaelz"
+            },
+            "id": "la-singer_name_ruby-m0418"
+          }
+        ],
+        "path": "master/data/LangMusic_Ind.jsonl",
+        "removed": []
+      },
+      {
+        "added": [
+          {
+            "data": {
+              "id": "la-poster-marathon_event-relay-005-chapter-01",
+              "text": "Embun Nafas di Langit Musim Dingin(Subaru)"
+            },
+            "id": "la-poster-marathon_event-relay-005-chapter-01"
+          },
+          {
+            "data": {
+              "id": "la-poster-marathon_event-relay-005-chapter-02",
+              "text": "Embun Nafas di Langit Musim Dingin(Baelz)"
+            },
+            "id": "la-poster-marathon_event-relay-005-chapter-02"
+          },
+          {
+            "data": {
+              "id": "la-poster-marathon_event-relay-005-chapter-03",
+              "text": "Embun Nafas di Langit Musim Dingin(Polka)"
+            },
+            "id": "la-poster-marathon_event-relay-005-chapter-03"
+          },
+          {
+            "data": {
+              "id": "la-poster-marathon_event-relay-005-chapter-04",
+              "text": "Embun Nafas di Langit Musim Dingin(Ririka)"
+            },
+            "id": "la-poster-marathon_event-relay-005-chapter-04"
+          }
+        ],
+        "path": "master/data/LangPoster_Ind.jsonl",
+        "removed": []
+      },
+      {
+        "added": [
+          {
+            "data": {
+              "id": "la-resource_obtainment_route-item-event_badge-marathon_event-relay-005-all",
+              "text": "Event"
+            },
+            "id": "la-resource_obtainment_route-item-event_badge-marathon_event-relay-005-all"
+          },
+          {
+            "data": {
+              "id": "la-resource_obtainment_route-item-event_badge-marathon_event-relay-005-chapter-01",
+              "text": "Event"
+            },
+            "id": "la-resource_obtainment_route-item-event_badge-marathon_event-relay-005-chapter-01"
+          },
+          {
+            "data": {
+              "id": "la-resource_obtainment_route-item-event_badge-marathon_event-relay-005-chapter-02",
+              "text": "Event"
+            },
+            "id": "la-resource_obtainment_route-item-event_badge-marathon_event-relay-005-chapter-02"
+          },
+          {
+            "data": {
+              "id": "la-resource_obtainment_route-item-event_badge-marathon_event-relay-005-chapter-03",
+              "text": "Event"
+            },
+            "id": "la-resource_obtainment_route-item-event_badge-marathon_event-relay-005-chapter-03"
+          },
+          {
+            "data": {
+              "id": "la-resource_obtainment_route-item-event_badge-marathon_event-relay-005-chapter-04",
+              "text": "Event"
+            },
+            "id": "la-resource_obtainment_route-item-event_badge-marathon_event-relay-005-chapter-04"
+          }
+        ],
+        "path": "master/data/LangResourceObtainmentRoute_Ind.jsonl",
+        "removed": []
+      },
+      {
+        "added": [
+          {
+            "data": {
+              "id": "la-sdcos-00012-uniq-0126-00",
+              "text": "Bebek Bulu Empuk"
+            },
+            "id": "la-sdcos-00012-uniq-0126-00"
+          },
+          {
+            "data": {
+              "id": "la-sdcos-00034-uniq-0127-00",
+              "text": "Santai dan Nyaman"
+            },
+            "id": "la-sdcos-00034-uniq-0127-00"
+          },
+          {
+            "data": {
+              "id": "la-sdcos-04012-uniq-0129-00",
+              "text": "Pohon Pinus Ceria"
+            },
+            "id": "la-sdcos-04012-uniq-0129-00"
+          },
+          {
+            "data": {
+              "id": "la-sdcos-06003-uniq-0128-00",
+              "text": "Cendekiawan Elegan"
+            },
+            "id": "la-sdcos-06003-uniq-0128-00"
+          }
+        ],
+        "path": "master/data/LangSdCostume_Ind.jsonl",
+        "removed": []
+      },
+      {
+        "path": "master/export-manifest.json"
+      },
+      {
+        "path": "master/manifest.redacted.json"
+      }
+    ],
+    "removed": []
+  },
+  "previousVersion": "f3183ebf3941",
+  "schemaVersion": 2
+}
