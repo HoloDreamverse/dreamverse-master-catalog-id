@@ -1,0 +1,126 @@
+{
+  "currentVersion": "8e0305397f9a",
+  "files": {
+    "added": [],
+    "changed": [
+      {
+        "added": [
+          {
+            "data": {
+              "id": "la-music_mv-m0553-mv-01-description"
+            },
+            "id": "la-music_mv-m0553-mv-01-description"
+          }
+        ],
+        "path": "master/data/LangMusicMv_Ind.jsonl",
+        "removed": []
+      },
+      {
+        "added": [
+          {
+            "data": {
+              "id": "la-music_arranger-m0553",
+              "text": "THREEE"
+            },
+            "id": "la-music_arranger-m0553"
+          },
+          {
+            "data": {
+              "id": "la-music_arranger_ruby-m0553",
+              "text": "THREEE"
+            },
+            "id": "la-music_arranger_ruby-m0553"
+          },
+          {
+            "data": {
+              "id": "la-music_composer-m0553",
+              "text": "THREEE"
+            },
+            "id": "la-music_composer-m0553"
+          },
+          {
+            "data": {
+              "id": "la-music_composer_ruby-m0553",
+              "text": "THREEE"
+            },
+            "id": "la-music_composer_ruby-m0553"
+          },
+          {
+            "data": {
+              "id": "la-music_lyricist-m0553",
+              "text": "THREEE"
+            },
+            "id": "la-music_lyricist-m0553"
+          },
+          {
+            "data": {
+              "id": "la-music_lyricist_ruby-m0553",
+              "text": "THREEE"
+            },
+            "id": "la-music_lyricist_ruby-m0553"
+          },
+          {
+            "data": {
+              "id": "la-music_title-m0553",
+              "text": "Heart\uff06Peace"
+            },
+            "id": "la-music_title-m0553"
+          },
+          {
+            "data": {
+              "id": "la-music_title_ruby-m0553",
+              "text": "Heart\uff06Peace"
+            },
+            "id": "la-music_title_ruby-m0553"
+          },
+          {
+            "data": {
+              "id": "la-singer_name-m0553",
+              "text": "Takane Lui"
+            },
+            "id": "la-singer_name-m0553"
+          },
+          {
+            "data": {
+              "id": "la-singer_name_ruby-m0553",
+              "text": "TakaneLui"
+            },
+            "id": "la-singer_name_ruby-m0553"
+          }
+        ],
+        "path": "master/data/LangMusic_Ind.jsonl",
+        "removed": []
+      },
+      {
+        "added": [
+          {
+            "data": {
+              "id": "la-tips-hint-marathon_mission-description-5",
+              "text": "Manfaatkan <color=#ff3bc8>Bonus Event</color> untuk mendapatkan lebih banyak Lencana Event!\n\nDi dalam Bonus Event, terdapat juga <color=#ff3bc8>Bonus Perolehan</color> yang meningkatkan jumlah perolehan Lencana Event dari Live!\n\nAda 3 jenis Bonus Perolehan!\n\n\u25bcBonus Member\n\u30fbJumlah perolehan meningkat jika memainkan Live dengan memasukkan Member target ke dalam tim.\n\n\u25bcBonus Holomem\n\u30fbJumlah perolehan meningkat jika memainkan Live dengan memasukkan holomem target ke dalam tim.\n\n\u25bcBonus Mekar\n\u30fbJumlah perolehan saat memainkan Live meningkat sesuai dengan status Mekar dari Member yang di dalam tim.\n\nSelain itu, di dalam Bonus Event juga terdapat bonus yang meningkatkan jumlah perolehan Lencana Event dari Mini-game!\n\n\u25bcBonus Mini-game\n\u30fbJumlah perolehan meningkat jika memainkan Mini-game target.\n\n\u25bcBonus Member\n\u30fbJumlah perolehan meningkat hanya dengan memiliki Member target.\n\n*Untuk detailnya, silakan cek di [Event] \u2192 [Bonus Event]."
+            },
+            "id": "la-tips-hint-marathon_mission-description-5"
+          }
+        ],
+        "path": "master/data/LangTipsDetail_Ind.jsonl",
+        "removed": [
+          {
+            "data": {
+              "id": "la-tips-hint-marathon_mission-description-5",
+              "text": "Manfaatkan <color=#ff3bc8>Bonus Event</color> untuk meraih Lencana Event sebanyak-banyaknya!\n\nSaat Bonus Event, <color=#ff3bc8>jumlah Lencana Event yang didapat dari Live akan bertambah!</color>\n\nAda 3 jenis Bonus Perolehan!\n\n\u25bcBonus Member\n\u30fbMainkan Live dengan member target dalam tim.\n\n\u25bcBonus holomem\n\u30fbMainkan Live dengan holomem target dalam tim.\n\n\u25bcBonus Mekar\n\u30fbMakin tinggi tingkat Mekar member dalam tim, makin bertambah hadiah saat Live.\n\nSelain itu, ada juga Bonus Event untuk meningkatkan jumlah perolehan Lencana Event dari Mini-game!\n\n\u25bcBonus Mini-game\n\u30fbMainkan Mini-game yang ditentukan untuk meningkatkan jumlah bonus.\n\n\u25bcBonus Member\n\u30fbMemiliki member tertentu akan meningkatkan jumlah bonus.\n\n*Untuk detailnya silakan periksa [Event]\u2192[Bonus Event]."
+            },
+            "id": "la-tips-hint-marathon_mission-description-5"
+          }
+        ]
+      },
+      {
+        "path": "master/export-manifest.json"
+      },
+      {
+        "path": "master/manifest.redacted.json"
+      }
+    ],
+    "removed": []
+  },
+  "previousVersion": "c5d099e9ef3e",
+  "schemaVersion": 2
+}

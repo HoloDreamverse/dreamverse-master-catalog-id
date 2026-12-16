@@ -334,12 +334,12 @@
       "sha256": "577b86a60b920e1c4b344e0a54859d4d7c00bc9277dd113b27546ac9046a273b"
     },
     "master/data/LangMusicMv_Ind.jsonl": {
-      "bytes": 19454,
-      "sha256": "f94683d957839658f6aa4dc9120ea5b243c465de656750dbc8c125900379467a"
+      "bytes": 19551,
+      "sha256": "c92472cfdbecfed0de85961a4cde7da35499b50dc310ac1c8be1ff20c920a151"
     },
     "master/data/LangMusic_Ind.jsonl": {
-      "bytes": 258832,
-      "sha256": "4082ec44e9216e0672194e60f6efe8c987b4d5425c48eefc3a0e42b42669a1fc"
+      "bytes": 259769,
+      "sha256": "f2a6cc0ce34ea79c77e38e02aa84a43fece45d64d61b08a296f7f4006d646abc"
     },
     "master/data/LangParkAccessory_Ind.jsonl": {
       "bytes": 22714,
@@ -482,8 +482,8 @@
       "sha256": "6380561f03b75b881086428edcf735261ad75d446e9fa43c22796261a2726499"
     },
     "master/data/LangTipsDetail_Ind.jsonl": {
-      "bytes": 118481,
-      "sha256": "59b2d1af277033671a8daa6abdca54ac113ed3e32b3741ddf8d41b316a454e54"
+      "bytes": 118657,
+      "sha256": "68899c00849cef9e8ca9e6b4d47937bf729909c75f582fccb35dc7f88208b8e7"
     },
     "master/data/LangTips_Ind.jsonl": {
       "bytes": 24082,
@@ -508,11 +508,11 @@
   },
   "generatedBy": "dreamverse-master-updater",
   "lang": "ind",
-  "masterVersion": "c5d099e9ef3e2d213b4bce52dd1f9d7deeb148055fb4ee60f1da6606687b0589",
+  "masterVersion": "8e0305397f9ad3acf888aa1507b623efd9c64204d126e9fe6e8f8f7697f6e7d1",
   "notices": {
     "notices/notices_ind.json": {
-      "bytes": 17241,
-      "sha256": "9d08a919c656569c38369992a72a4a29f9c9943886b17fbee76ce8da5ad270ef"
+      "bytes": 18214,
+      "sha256": "c46269b3c19b82b919513bdd0d6bb8409baa8f9326afb4377619a57af486c9a0"
     }
   },
   "region": "jp",
