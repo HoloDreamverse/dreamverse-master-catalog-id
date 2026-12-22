@@ -11,6 +11,17 @@
    "display_type_name": "normal",
    "notices": [
     {
+     "id": "notice-news-info-stream-152",
+     "title": "Program spesial resmi holodori telah diumumkan!",
+     "type": 4,
+     "type_name": "information",
+     "detail_url": "https://static.game-hololive-dreams.com/html/notice/e8bbe70576d189428b232f2c63b5015e310feecdbd55ea5f6f54f049d7aa6c74/index.html",
+     "banner_asset_id": "img_banner_full_info-stream-152",
+     "start_time": 1797937200000,
+     "start_time_utc": "2026-12-22T11:00:00Z",
+     "external_url": ""
+    },
+    {
      "id": "notice-news-shop-membership-261222-pre",
      "title": "[Pengumuman] Emote akan ditambahkan di membership!",
      "type": 4,
