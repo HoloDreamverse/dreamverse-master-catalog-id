@@ -511,8 +511,8 @@
   "masterVersion": "8e0305397f9ad3acf888aa1507b623efd9c64204d126e9fe6e8f8f7697f6e7d1",
   "notices": {
     "notices/notices_ind.json": {
-      "bytes": 17704,
-      "sha256": "1417f1b4523a9b7c51f21554b94121f6b1eb7c88b24cfecf9f6f01352546791b"
+      "bytes": 18208,
+      "sha256": "06e6408ff5ec1e360262500dc84dc8193732d33a0c20b93ccac82ddca8f4106f"
     }
   },
   "region": "jp",
