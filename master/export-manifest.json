@@ -1,6 +1,6 @@
 {
   "region": "jp",
-  "masterVersion": "5e878cc3395e61b5778342c1a9bbf5c740e1159a64b245b0e921ac08577675e1",
+  "masterVersion": "9577810ac9131efe50030d579448e5ace34a99868db5fb075d6dffa41361c250",
   "lang": "ind",
   "langOnly": true,
   "packCount": 126,
@@ -1329,10 +1329,10 @@
     },
     {
       "type": "LangTipsDetail_Ind",
-      "fileName": "82fed25437619b788a7f42cf3e3d57c08d41a62b042f1278413c064e75661e90",
-      "rawPath": "82fed25437619b788a7f42cf3e3d57c08d41a62b042f1278413c064e75661e90",
+      "fileName": "96a2447e421667cf095f241c8e4a69bea1fc56493e3084f242308ba1dfc191fa",
+      "rawPath": "96a2447e421667cf095f241c8e4a69bea1fc56493e3084f242308ba1dfc191fa",
       "fileSize": 151552,
-      "rawSha256": "cebd4f26fb2dc1d0bf02ac34ad4f5ef5428c1391281171e11fffc41ea26074ab",
+      "rawSha256": "be60298b31c8ad79222e2d1eab5498c76772750f8c4582a428836b5b0a455ede",
       "rowCount": 349,
       "schemaFound": true,
       "output": "data/LangTipsDetail_Ind.jsonl",

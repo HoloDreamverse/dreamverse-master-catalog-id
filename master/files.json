@@ -483,7 +483,7 @@
     },
     "master/data/LangTipsDetail_Ind.jsonl": {
       "bytes": 118657,
-      "sha256": "68899c00849cef9e8ca9e6b4d47937bf729909c75f582fccb35dc7f88208b8e7"
+      "sha256": "5661f58f785a50ed9306768eea1ee5b1907456824319d3a147670d7db3ca0f61"
     },
     "master/data/LangTips_Ind.jsonl": {
       "bytes": 24082,
@@ -508,11 +508,11 @@
   },
   "generatedBy": "dreamverse-master-updater",
   "lang": "ind",
-  "masterVersion": "5e878cc3395e61b5778342c1a9bbf5c740e1159a64b245b0e921ac08577675e1",
+  "masterVersion": "9577810ac9131efe50030d579448e5ace34a99868db5fb075d6dffa41361c250",
   "notices": {
     "notices/notices_ind.json": {
-      "bytes": 19161,
-      "sha256": "549140d0e04d0ea9871c1c23b1e2871a0da54c0bfe3a81fab583f2ce94259820"
+      "bytes": 19703,
+      "sha256": "52d79f292d14799c6a8ae04026bf48058c351e9a6e43eaa4311e6309ba4de568"
     }
   },
   "region": "jp",
