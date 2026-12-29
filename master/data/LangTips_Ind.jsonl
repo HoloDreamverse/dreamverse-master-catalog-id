@@ -55,27 +55,34 @@
 {"id":"la-tips-hint-card_detail_live_skill-title","data":{"id":"la-tips-hint-card_detail_live_skill-title","text":"Skill"}}
 {"id":"la-tips-hint-card_detail_skill_tree_connect_effect-title","data":{"id":"la-tips-hint-card_detail_skill_tree_connect_effect-title","text":"Bonus Connect"}}
 {"id":"la-tips-hint-character_level_exp-title","data":{"id":"la-tips-hint-character_level_exp-title","text":"Holomem Rank"}}
+{"id":"la-tips-hint-live-option-detail-connection-status-color-title","data":{"id":"la-tips-hint-live-option-detail-connection-status-color-title","text":"Color"}}
+{"id":"la-tips-hint-live-option-detail-connection-status-display-title","data":{"id":"la-tips-hint-live-option-detail-connection-status-display-title","text":"Tampilkan"}}
+{"id":"la-tips-hint-live-option-detail-connection-status-position-title","data":{"id":"la-tips-hint-live-option-detail-connection-status-position-title","text":"Penempatan"}}
 {"id":"la-tips-hint-live_card_leveling-title","data":{"id":"la-tips-hint-live_card_leveling-title","text":"Ayo tingkatkan level Member!"}}
 {"id":"la-tips-hint-live_deck_evaluation_value_not_reached-title","data":{"id":"la-tips-hint-live_deck_evaluation_value_not_reached-title","text":"Naikkan Skor Unit!"}}
 {"id":"la-tips-hint-live_leader_skill_not_activated-title","data":{"id":"la-tips-hint-live_leader_skill_not_activated-title","text":"Aktifkan skill Outfit!"}}
 {"id":"la-tips-hint-live_live_deck_evaluation-title","data":{"id":"la-tips-hint-live_live_deck_evaluation-title","text":"Skor Unit"}}
 {"id":"la-tips-hint-live_multi_live_cooperation_auto_play_allow-title","data":{"id":"la-tips-hint-live_multi_live_cooperation_auto_play_allow-title","text":"Aktivasi Auto-Play"}}
+{"id":"la-tips-hint-live_option_auto_retry-title","data":{"id":"la-tips-hint-live_option_auto_retry-title","text":"Coba Lagi Otomatis"}}
 {"id":"la-tips-hint-live_option_brightness_setting-title","data":{"id":"la-tips-hint-live_option_brightness_setting-title","text":"Pengaturan Cahaya"}}
 {"id":"la-tips-hint-live_option_detail_active_skill_display-title","data":{"id":"la-tips-hint-live_option_detail_active_skill_display-title","text":"Tampilan Aktivasi Skill"}}
 {"id":"la-tips-hint-live_option_detail_background_display_illustration_setting-title","data":{"id":"la-tips-hint-live_option_detail_background_display_illustration_setting-title","text":"Pengaturan Gambar yang Ditampilkan"}}
 {"id":"la-tips-hint-live_option_detail_background_mode_setting-title","data":{"id":"la-tips-hint-live_option_detail_background_mode_setting-title","text":"Pengaturan Mode Latar Belakang"}}
 {"id":"la-tips-hint-live_option_detail_combo_continuation_display-title","data":{"id":"la-tips-hint-live_option_detail_combo_continuation_display-title","text":"Tampilan Combo beruntun"}}
-{"id":"la-tips-hint-live_option_detail_fast_slow_display-title","data":{"id":"la-tips-hint-live_option_detail_fast_slow_display-title","text":"SLOW / FAST"}}
+{"id":"la-tips-hint-live_option_detail_fast_slow_display-title","data":{"id":"la-tips-hint-live_option_detail_fast_slow_display-title","text":"Tampilan FAST/SLOW"}}
 {"id":"la-tips-hint-live_option_detail_fever_effect_setting-title","data":{"id":"la-tips-hint-live_option_detail_fever_effect_setting-title","text":"Efek FEVER"}}
 {"id":"la-tips-hint-live_option_detail_fps_sync-title","data":{"id":"la-tips-hint-live_option_detail_fps_sync-title","text":"Sinkronisasi FPS"}}
 {"id":"la-tips-hint-live_option_detail_key_beam-title","data":{"id":"la-tips-hint-live_option_detail_key_beam-title","text":"Cahaya Tombol"}}
 {"id":"la-tips-hint-live_option_detail_leader_skill_display-title","data":{"id":"la-tips-hint-live_option_detail_leader_skill_display-title","text":"Tampilan Skill Leader."}}
 {"id":"la-tips-hint-live_option_detail_measure_line_display-title","data":{"id":"la-tips-hint-live_option_detail_measure_line_display-title","text":"Tampilan Garis Bar"}}
+{"id":"la-tips-hint-live_option_detail_pause_button-title","data":{"id":"la-tips-hint-live_option_detail_pause_button-title","text":"Tombol Jeda"}}
+{"id":"la-tips-hint-live_option_detail_perfect_plus_display-title","data":{"id":"la-tips-hint-live_option_detail_perfect_plus_display-title","text":"Tampilan PERFECT+"}}
 {"id":"la-tips-hint-live_option_detail_rhythm_support-title","data":{"id":"la-tips-hint-live_option_detail_rhythm_support-title","text":"Bantuan Ritme"}}
 {"id":"la-tips-hint-live_option_detail_screen_fps_setting-title","data":{"id":"la-tips-hint-live_option_detail_screen_fps_setting-title","text":"Kehalusan"}}
 {"id":"la-tips-hint-live_option_detail_screen_lock-title","data":{"id":"la-tips-hint-live_option_detail_screen_lock-title","text":"Kunci Layar"}}
 {"id":"la-tips-hint-live_option_detail_simultaneous_press_line-title","data":{"id":"la-tips-hint-live_option_detail_simultaneous_press_line-title","text":"Garis menekan bersamaan"}}
 {"id":"la-tips-hint-live_option_detail_skill_effect_above_judgement_text-title","data":{"id":"la-tips-hint-live_option_detail_skill_effect_above_judgement_text-title","text":"Efek Skill pada Teks Penilaian"}}
+{"id":"la-tips-hint-live_option_detail_skip_retry_performance-title","data":{"id":"la-tips-hint-live_option_detail_skip_retry_performance-title","text":"Lewati animasi ketika coba lagi"}}
 {"id":"la-tips-hint-live_option_detail_slideshow_switch_time-title","data":{"id":"la-tips-hint-live_option_detail_slideshow_switch_time-title","text":"Waktu Peralihan Tayangan Slide"}}
 {"id":"la-tips-hint-live_option_detail_special_skill_background_display-title","data":{"id":"la-tips-hint-live_option_detail_special_skill_background_display-title","text":"Tampilan Latar Belakang Skill SP"}}
 {"id":"la-tips-hint-live_option_detail_special_skill_effect_display-title","data":{"id":"la-tips-hint-live_option_detail_special_skill_effect_display-title","text":"Tampilan Efek Skill SP"}}
@@ -83,6 +90,8 @@
 {"id":"la-tips-hint-live_option_detail_special_skill_timing_display-title","data":{"id":"la-tips-hint-live_option_detail_special_skill_timing_display-title","text":"Tampilan SP Skill Timing"}}
 {"id":"la-tips-hint-live_option_detail_tap_effect-title","data":{"id":"la-tips-hint-live_option_detail_tap_effect-title","text":"Efek Ketukan"}}
 {"id":"la-tips-hint-live_option_detail_tap_vibration-title","data":{"id":"la-tips-hint-live_option_detail_tap_vibration-title","text":"Getaran saat mengetuk"}}
+{"id":"la-tips-hint-live_option_detail_technical_achievement_rate_display-title","data":{"id":"la-tips-hint-live_option_detail_technical_achievement_rate_display-title","text":"Tampilan Tingkat Pencapaian Technical"}}
+{"id":"la-tips-hint-live_option_detail_timing_judgement_live_option_auto_retry-title","data":{"id":"la-tips-hint-live_option_detail_timing_judgement_live_option_auto_retry-title","text":"Tampilan Detail FAST/SLOW"}}
 {"id":"la-tips-hint-live_option_judgement_display_setting-title","data":{"id":"la-tips-hint-live_option_judgement_display_setting-title","text":"Tampilan Penilaian"}}
 {"id":"la-tips-hint-live_option_judgement_display_type-title","data":{"id":"la-tips-hint-live_option_judgement_display_type-title","text":"Tipe Tampilan Penilaian"}}
 {"id":"la-tips-hint-live_option_judgement_position-title","data":{"id":"la-tips-hint-live_option_judgement_position-title","text":"Posisi Penilaian"}}
@@ -118,6 +127,14 @@
 {"id":"la-tips-hint-live_option_timing_adjustment-title","data":{"id":"la-tips-hint-live_option_timing_adjustment-title","text":"Pengaturan Tempo"}}
 {"id":"la-tips-hint-live_reward_up_stamina-title","data":{"id":"la-tips-hint-live_reward_up_stamina-title","text":"Live Boost"}}
 {"id":"la-tips-hint-live_skill_tree_released-title","data":{"id":"la-tips-hint-live_skill_tree_released-title","text":"Ayo buka papan Holomem!"}}
+{"id":"la-tips-hint-live_versus_mode_select-title","data":{"id":"la-tips-hint-live_versus_mode_select-title","text":"Pilih Mode"}}
+{"id":"la-tips-hint-live_versus_option_player_list-title","data":{"id":"la-tips-hint-live_versus_option_player_list-title","text":"Daftar Pemain"}}
+{"id":"la-tips-hint-live_versus_option_ranking_header-title","data":{"id":"la-tips-hint-live_versus_option_ranking_header-title","text":"Header"}}
+{"id":"la-tips-hint-live_versus_option_ranking_lane-title","data":{"id":"la-tips-hint-live_versus_option_ranking_lane-title","text":"Jalur"}}
+{"id":"la-tips-hint-live_versus_option_score_difference-title","data":{"id":"la-tips-hint-live_versus_option_score_difference-title","text":"Selisih Skor dengan pemain lain"}}
+{"id":"la-tips-hint-live_versus_option_score_lane-title","data":{"id":"la-tips-hint-live_versus_option_score_lane-title","text":"Tampilan Skor (Jalur)"}}
+{"id":"la-tips-hint-live_versus_room_setting-title","data":{"id":"la-tips-hint-live_versus_room_setting-title","text":"Pengaturan Variety Battle Room"}}
+{"id":"la-tips-hint-live_versus_user_setting-title","data":{"id":"la-tips-hint-live_versus_user_setting-title","text":"Pengaturan User"}}
 {"id":"la-tips-hint-marathon_mission-title","data":{"id":"la-tips-hint-marathon_mission-title","text":"Event Tantangan Skor"}}
 {"id":"la-tips-hint-marathon_nomal","data":{"id":"la-tips-hint-marathon_nomal","text":"Event Point Rally"}}
 {"id":"la-tips-hint-marathon_relay-title","data":{"id":"la-tips-hint-marathon_relay-title","text":"Event Spotlight"}}
@@ -129,6 +146,7 @@
 {"id":"la-tips-instant_tips-skill_tree-upgrade-1","data":{"id":"la-tips-instant_tips-skill_tree-upgrade-1","text":"Tambah node tipe Leader"}}
 {"id":"la-tips-jump-rope-title","data":{"id":"la-tips-jump-rope-title","text":"Hoppin' Rope"}}
 {"id":"la-tips-live-title","data":{"id":"la-tips-live-title","text":"Unit"}}
+{"id":"la-tips-live_practice-title","data":{"id":"la-tips-live_practice-title","text":"Mode Latihan"}}
 {"id":"la-tips-live_tower-title","data":{"id":"la-tips-live_tower-title","text":"Challenge Live"}}
 {"id":"la-tips-lottery-area02-scratch-title","data":{"id":"la-tips-lottery-area02-scratch-title","text":"Lottery Chamachamax"}}
 {"id":"la-tips-mission-pass-title","data":{"id":"la-tips-mission-pass-title","text":"Mission Pass"}}

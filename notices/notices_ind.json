@@ -2,7 +2,7 @@
  "format": "hololive-dreams-notices",
  "region": "jp",
  "lang": "ind",
- "app_version": "1.3.1",
+ "app_version": "1.3.100",
  "categories": [
   {
    "id": "notice_category-news",
@@ -11,36 +11,168 @@
    "display_type_name": "normal",
    "notices": [
     {
-     "id": "notice-news-gacha-pickup-261226-pre",
-     "title": "[PENGUMUMAN] Gacha Panggung Sang Idol Dimulai!",
+     "id": "notice-news-gacha-pickup-261226",
+     "title": "Gacha Panggung Sang Idol Dimulai!",
      "type": 1,
      "type_name": "gacha",
-     "detail_url": "https://static.game-hololive-dreams.com/html/notice/732de27f8053f816454b07c9bbfffd3fba4ef54bd489dc5fb5b384a50d0babcc/index.html",
+     "detail_url": "https://static.game-hololive-dreams.com/html/notice/0f6795451e69a6d1b8b1a58e1cc36977fe1192a7588f234a42a60718bc74ff68/index.html",
      "banner_asset_id": "img_banner_full_gacha-pickup-261226",
-     "start_time": 1798030800000,
-     "start_time_utc": "2026-12-23T13:00:00Z",
+     "start_time": 1798250400000,
+     "start_time_utc": "2026-12-26T02:00:00Z",
      "external_url": ""
     },
     {
-     "id": "notice-marathon_event-normal-012-pre",
-     "title": "[PENGUMUMAN] Event Tantangan Skor \"Gema Semangat, Penuh Warna-Warni\" Dimulai!",
+     "id": "notice-marathon_event-normal-012",
+     "title": "Event Tantangan Skor \"Gema Semangat, Penuh Warna-Warni\" Dimulai!",
      "type": 2,
      "type_name": "event",
-     "detail_url": "https://static.game-hololive-dreams.com/html/notice/e42bfad54c5d7d2523db29b5cc004f54e2a0dc16f6794cce70239c3651fdc5af/index.html",
+     "detail_url": "https://static.game-hololive-dreams.com/html/notice/4b9928d7bbff0cd6b16b910b5cb1512bb02ab32b478799bd8ad9ce6aa83a8317/index.html",
      "banner_asset_id": "img_banner_full_marathon_event-normal-012",
-     "start_time": 1798030800000,
-     "start_time_utc": "2026-12-23T13:00:00Z",
+     "start_time": 1798254000000,
+     "start_time_utc": "2026-12-26T03:00:00Z",
      "external_url": ""
     },
     {
-     "id": "notice-news-info-live-update-261223-pre",
-     "title": "[PENGUMUMAN] Pembaruan besar Game Ritme!",
+     "id": "notice-news-gacha-daily-free10-261226",
+     "title": "Perayaan Penayangan Iklan! 10 Hari Berturut-turut! Gacha 10x Gratis",
+     "type": 1,
+     "type_name": "gacha",
+     "detail_url": "https://static.game-hololive-dreams.com/html/notice/d9f4cdd912667ba2f87042f7df61a6f1c1499c22e03e8738743c638c316194ac/index.html",
+     "banner_asset_id": "img_banner_full_gacha-daily-free10-261226",
+     "start_time": 1798250400000,
+     "start_time_utc": "2026-12-26T02:00:00Z",
+     "external_url": ""
+    },
+    {
+     "id": "notice-news-shop-stone-cm_start-261226",
+     "title": "Tersedia paket edisi terbatas untuk merayakan penayangan iklan di TV",
+     "type": 4,
+     "type_name": "information",
+     "detail_url": "https://static.game-hololive-dreams.com/html/notice/0f0a4271d9d5427c0caaf2491a3bf0baea5097264f4e5384cbaeb63766bee434/index.html",
+     "banner_asset_id": "img_banner_full_shop-stone-cm-start-261226",
+     "start_time": 1798250400000,
+     "start_time_utc": "2026-12-26T02:00:00Z",
+     "external_url": ""
+    },
+    {
+     "id": "notice-news-gacha-fixed-261226",
+     "title": "Perayaan Penayangan Iklan! Gacha Jaminan ★5 1 Member Dimulai!",
+     "type": 1,
+     "type_name": "gacha",
+     "detail_url": "https://static.game-hololive-dreams.com/html/notice/494f04774c36436a5ae904a60144567484d03d0c244cfdd4cae3654f97450eb4/index.html",
+     "banner_asset_id": "img_banner_full_gacha-fixed-261226",
+     "start_time": 1798250400000,
+     "start_time_utc": "2026-12-26T02:00:00Z",
+     "external_url": ""
+    },
+    {
+     "id": "notice-news-gacha-member-select-261226",
+     "title": "Perayaan Penayangan Iklan! Bisa Dipilih! Gacha Member ★5 Dimulai!",
+     "type": 1,
+     "type_name": "gacha",
+     "detail_url": "https://static.game-hololive-dreams.com/html/notice/157573e09c67260c917501dd8a30644219a4b5d69246d2b1421c7521aff4f976/index.html",
+     "banner_asset_id": "img_banner_full_gacha-member-261226",
+     "start_time": 1798250400000,
+     "start_time_utc": "2026-12-26T02:00:00Z",
+     "external_url": ""
+    },
+    {
+     "id": "notice-news-info-anniv-261225",
+     "title": "Campaign Perayaan Menjelang Half-Anniversary Hadir!",
+     "type": 4,
+     "type_name": "information",
+     "detail_url": "https://static.game-hololive-dreams.com/html/notice/7c9ca22cad1d5269cd0ef3599f13244eeee4dbe2a84fbfa8252ec46895d05566/index.html",
+     "banner_asset_id": "img_banner_full_info-anniv-261225",
+     "start_time": 1798164000000,
+     "start_time_utc": "2026-12-25T02:00:00Z",
+     "external_url": ""
+    },
+    {
+     "id": "notice-news-info-live-update-261225",
+     "title": "Pembaruan besar Game Ritme!",
      "type": 3,
      "type_name": "update",
-     "detail_url": "https://static.game-hololive-dreams.com/html/notice/dc6cae1d1a1892f3ab8195bb4b113005cf96034334c98a9c371c8d0fb046480c/index.html",
+     "detail_url": "https://static.game-hololive-dreams.com/html/notice/a8c9bd5fb4de8fae4ffe77a8f7ecdb3f9031a67fc64fdebe7daee79e54741795/index.html",
      "banner_asset_id": "img_banner_full_info-live-update-261225",
-     "start_time": 1798030800000,
-     "start_time_utc": "2026-12-23T13:00:00Z",
+     "start_time": 1798164000000,
+     "start_time_utc": "2026-12-25T02:00:00Z",
+     "external_url": ""
+    },
+    {
+     "id": "notice-news-exchange-anniv_half_comingup-261225",
+     "title": "Tempat Penukaran Perayaan Menjelang Half-Anniversary Hadir dibuka di \"NePoLaBo Mart\"!",
+     "type": 4,
+     "type_name": "information",
+     "detail_url": "https://static.game-hololive-dreams.com/html/notice/244b4fd2623753f1efb1da2fd68eee4af7f9b1c9428684f4f25dbe367a7a9469/index.html",
+     "banner_asset_id": "img_banner_full_exchange-anniv-half-comingup-261225",
+     "start_time": 1798146000000,
+     "start_time_utc": "2026-12-24T21:00:00Z",
+     "external_url": ""
+    },
+    {
+     "id": "notice-news-info-area_clear_cp-261225",
+     "title": "Campaign Area Baru Segera Dibuka! Dukungan Penyelesaian Area",
+     "type": 6,
+     "type_name": "campaign",
+     "detail_url": "https://static.game-hololive-dreams.com/html/notice/797bbd6b3496f424d0fff4160d807c8fa9539c77774c5e97b381752d65f67185/index.html",
+     "banner_asset_id": "img_banner_full_content-area-clear-cp-261225",
+     "start_time": 1798164000000,
+     "start_time_utc": "2026-12-25T02:00:00Z",
+     "external_url": ""
+    },
+    {
+     "id": "notice-news-login_bonus-event-261225",
+     "title": "Bonus Login Half Anniversary Sebentar Lagi! Dimulai!",
+     "type": 6,
+     "type_name": "campaign",
+     "detail_url": "https://static.game-hololive-dreams.com/html/notice/f63a7b4486ad3f4aa3ecaa31db8998bc511946fda9cd699a68f901b491382985/index.html",
+     "banner_asset_id": "img_banner_full_login-bonus-event-261225",
+     "start_time": 1798146000000,
+     "start_time_utc": "2026-12-24T21:00:00Z",
+     "external_url": ""
+    },
+    {
+     "id": "notice-news-mission-anniv_half_comingup-261225",
+     "title": "Misi Perayaan Menjelang Half-Anniversary Hadir, Dimulai!",
+     "type": 4,
+     "type_name": "information",
+     "detail_url": "https://static.game-hololive-dreams.com/html/notice/7a1485f4c442d2188efba0562bfd75b239a74b93b195fabb2b249b33b9327db0/index.html",
+     "banner_asset_id": "img_banner_full_event-mission-anniv-half-comingup-261225",
+     "start_time": 1798164000000,
+     "start_time_utc": "2026-12-25T02:00:00Z",
+     "external_url": ""
+    },
+    {
+     "id": "notice-news-info-update-261225",
+     "title": "Pemberitahuan Pembaruan Versi 1.3.100",
+     "type": 3,
+     "type_name": "update",
+     "detail_url": "https://static.game-hololive-dreams.com/html/notice/f8316df230740b95f669a397091e09bd02f6392ee29dce5398a393d2e79385e5/index.html",
+     "banner_asset_id": "img_banner_full_update-info",
+     "start_time": 1798146000000,
+     "start_time_utc": "2026-12-24T21:00:00Z",
+     "external_url": ""
+    },
+    {
+     "id": "notice-news-info-mv-release",
+     "title": "Pengumuman mengenai tambahan video musik untuk beberapa lagu.",
+     "type": 4,
+     "type_name": "information",
+     "detail_url": "https://static.game-hololive-dreams.com/html/notice/f3d84161fe2a337c0b8a526b6d2303cc955bff49f9b33a01fc1af5ab967bcc1f/index.html",
+     "banner_asset_id": "",
+     "start_time": 1785200400000,
+     "start_time_utc": "2026-07-28T01:00:00Z",
+     "external_url": ""
+    },
+    {
+     "id": "notice-news-info-year_end_support-261225",
+     "title": "Tentang Layanan Pertanyaan Selama Akhir dan Awal Tahun",
+     "type": 4,
+     "type_name": "information",
+     "detail_url": "https://static.game-hololive-dreams.com/html/notice/e771e40f1ec6445c5799e621a0c8a5fbbd57165251c9ce05eb797d73b068ae05/index.html",
+     "banner_asset_id": "",
+     "start_time": 1798146000000,
+     "start_time_utc": "2026-12-24T21:00:00Z",
      "external_url": ""
     },
     {
@@ -74,17 +206,6 @@
      "banner_asset_id": "img_banner_full_shop-membership-270101",
      "start_time": 1797904800000,
      "start_time_utc": "2026-12-22T02:00:00Z",
-     "external_url": ""
-    },
-    {
-     "id": "notice-news-gacha-pickup-261216",
-     "title": "Gacha Malam Liburan Gemerlap Dimulai!",
-     "type": 1,
-     "type_name": "gacha",
-     "detail_url": "https://static.game-hololive-dreams.com/html/notice/5a0ba44b5840bb37bab8271664e6d92e9e77417894cf581539c5016ea1576235/index.html",
-     "banner_asset_id": "img_banner_full_gacha-pickup-261216",
-     "start_time": 1797386400000,
-     "start_time_utc": "2026-12-16T02:00:00Z",
      "external_url": ""
     },
     {
@@ -165,17 +286,6 @@
      "external_url": ""
     },
     {
-     "id": "notice-news-info-mv-release",
-     "title": "Pengumuman mengenai tambahan video musik untuk beberapa lagu.",
-     "type": 4,
-     "type_name": "information",
-     "detail_url": "https://static.game-hololive-dreams.com/html/notice/1558fef5b24324b888a3833ca57937df2d5a8579da97f919872b3c1493c0c348/index.html",
-     "banner_asset_id": "",
-     "start_time": 1785200400000,
-     "start_time_utc": "2026-07-28T01:00:00Z",
-     "external_url": ""
-    },
-    {
      "id": "notice-news-info-update-261028",
      "title": "Pemberitahuan Pembaruan untuk versi 1.2.100",
      "type": 3,
@@ -229,116 +339,6 @@
      "start_time": 1788919200000,
      "start_time_utc": "2026-09-09T02:00:00Z",
      "external_url": ""
-    },
-    {
-     "id": "notice-news-info-update-chase",
-     "title": "Mini-game Baru \"Shadowbound Chase\" telah dimulai!",
-     "type": 3,
-     "type_name": "update",
-     "detail_url": "https://static.game-hololive-dreams.com/html/notice/4af01f4e3b090d122df9806e55ad713ea5bff0609eaec34472c6c8360fd0fe88/index.html",
-     "banner_asset_id": "img_banner_full_minigame-chase-260828",
-     "start_time": 1787882400000,
-     "start_time_utc": "2026-08-28T02:00:00Z",
-     "external_url": ""
-    },
-    {
-     "id": "notice-news-info-update-260828",
-     "title": "Pengumuman Pembaruan Ver.1.1.0",
-     "type": 3,
-     "type_name": "update",
-     "detail_url": "https://static.game-hololive-dreams.com/html/notice/5defec80bcc88cdfc2d86feae9be43e9b75d5739a3292d1ee69f9cae88578c33/index.html",
-     "banner_asset_id": "img_banner_full_update-info",
-     "start_time": 1787882400000,
-     "start_time_utc": "2026-08-28T02:00:00Z",
-     "external_url": ""
-    },
-    {
-     "id": "notice-news-info-creative-chart-01",
-     "title": "Mengenai fitur unggah Buat Notasi",
-     "type": 4,
-     "type_name": "information",
-     "detail_url": "https://static.game-hololive-dreams.com/html/notice/2c54768baf5f2e83a37d0e52d67f53af9e4c98929c049b7e7943698f08b8e3bd/index.html",
-     "banner_asset_id": "",
-     "start_time": 1785999600000,
-     "start_time_utc": "2026-08-06T07:00:00Z",
-     "external_url": ""
-    },
-    {
-     "id": "notice-news-info-update-260805",
-     "title": "Info Pembaruan Versi 1.0.101",
-     "type": 3,
-     "type_name": "update",
-     "detail_url": "https://static.game-hololive-dreams.com/html/notice/5d6fd077f9213827a7204005741bff6e57bdfb81c4f22c5ec80070de1d5bc56b/index.html",
-     "banner_asset_id": "img_banner_full_update-info",
-     "start_time": 1785927600000,
-     "start_time_utc": "2026-08-05T11:00:00Z",
-     "external_url": ""
-    },
-    {
-     "id": "notice-news-info-update-260730",
-     "title": "Info Pembaruan Versi 1.0.100",
-     "type": 3,
-     "type_name": "update",
-     "detail_url": "https://static.game-hololive-dreams.com/html/notice/3bc5c8630b9b0dda96017fe57b6ccd6e22f554d872d59219549227b4159e06a4/index.html",
-     "banner_asset_id": "img_banner_full_update-info",
-     "start_time": 1785382200000,
-     "start_time_utc": "2026-07-30T03:30:00Z",
-     "external_url": ""
-    },
-    {
-     "id": "notice-news-info_campaign-release",
-     "title": "Layanan Resmi \"hololive Dreams\" dimulai",
-     "type": 4,
-     "type_name": "information",
-     "detail_url": "https://static.game-hololive-dreams.com/html/notice/6695cea064cd93e9035b3afab78c23fab24ad85eaf51bc4be086e1aacaea4988/index.html",
-     "banner_asset_id": "img_banner_full_info-campaign-release",
-     "start_time": 1784685600000,
-     "start_time_utc": "2026-07-22T02:00:00Z",
-     "external_url": ""
-    },
-    {
-     "id": "notice-news-mission_beginner-release",
-     "title": "Misi Pemula dibuka",
-     "type": 4,
-     "type_name": "information",
-     "detail_url": "https://static.game-hololive-dreams.com/html/notice/f2de748a4222d3ff039a3a664642c4066f77ef896d0b044e93ffb7a4d15b9a10/index.html",
-     "banner_asset_id": "img_banner_full_event-mission-beginner-mission",
-     "start_time": 1784685600000,
-     "start_time_utc": "2026-07-22T02:00:00Z",
-     "external_url": ""
-    },
-    {
-     "id": "notice-news-gacha-fixed-beginner-001",
-     "title": "Terbatas 48 Jam! Jaminan 1 member ★5! Start Dash Gacha dibuka!",
-     "type": 1,
-     "type_name": "gacha",
-     "detail_url": "https://static.game-hololive-dreams.com/html/notice/d9c768b2a58d00b3b83cbafa71cd7e017ded59e48a40320e8c02268bf3b5229f/index.html",
-     "banner_asset_id": "img_banner_full_gacha-fixed-beginner-001",
-     "start_time": 1784685600000,
-     "start_time_utc": "2026-07-22T02:00:00Z",
-     "external_url": ""
-    },
-    {
-     "id": "notice-news-gacha-beginner-select-001",
-     "title": "Terbatas selama 7 Hari! Bisa Dipilih! Gacha Dukungan Pemula Tersedia.",
-     "type": 1,
-     "type_name": "gacha",
-     "detail_url": "https://static.game-hololive-dreams.com/html/notice/1877e703ac8cfb81c88c61444911802e9525f7bd6cc5561054c4a975a96d955a/index.html",
-     "banner_asset_id": "img_banner_full_gacha-beginner-select-001",
-     "start_time": 1784685600000,
-     "start_time_utc": "2026-07-22T02:00:00Z",
-     "external_url": ""
-    },
-    {
-     "id": "notice-news-shop_startdash-release",
-     "title": "Paket terbatas spesial peluncuran game!",
-     "type": 4,
-     "type_name": "information",
-     "detail_url": "https://static.game-hololive-dreams.com/html/notice/83d5e62db1f79a8b096feb850ef3756efaf9b8bebfbb0b6f836e035a13b9d90f/index.html",
-     "banner_asset_id": "img_banner_full_shop-startdash-release",
-     "start_time": 1784685600000,
-     "start_time_utc": "2026-07-22T02:00:00Z",
-     "external_url": ""
     }
    ]
   },
@@ -349,33 +349,22 @@
    "display_type_name": "normal",
    "notices": [
     {
-     "id": "notice-mal-list-fixed",
-     "title": "Kendala yang Telah Diperbaiki",
+     "id": "notice-mal-list-confirmed",
+     "title": "Kesalahan yang dikonfirmasi saat ini",
      "type": 100,
      "type_name": "bug",
-     "detail_url": "https://static.game-hololive-dreams.com/html/notice/f10f639795f88792b0381f0e2dfe506fc01113065560fece550c80224fd4f996/index.html",
+     "detail_url": "https://static.game-hololive-dreams.com/html/notice/c64f012756249dd846caa344a87a07fdd774830490d966da7b5f51709f837c8f/index.html",
      "banner_asset_id": "",
      "start_time": 1787875200000,
      "start_time_utc": "2026-08-28T00:00:00Z",
      "external_url": ""
     },
     {
-     "id": "notice-mal-v1-3-0-post-update-issues",
-     "title": "Apology and Planned Response Regarding Issues Following the Ver.1.3.0 Update",
+     "id": "notice-mal-list-fixed",
+     "title": "Kendala yang Telah Diperbaiki",
      "type": 100,
      "type_name": "bug",
-     "detail_url": "https://static.game-hololive-dreams.com/html/notice/0a5fdaa74239a35571536f5a86a5ada6d5b904b42b4c4c4d243f1f006bdef247/index.html",
-     "banner_asset_id": "",
-     "start_time": 1795779000000,
-     "start_time_utc": "2026-11-27T11:30:00Z",
-     "external_url": ""
-    },
-    {
-     "id": "notice-mal-list-confirmed",
-     "title": "Kesalahan yang dikonfirmasi saat ini",
-     "type": 100,
-     "type_name": "bug",
-     "detail_url": "https://static.game-hololive-dreams.com/html/notice/1cdc405335aa776f5b6263e97a7927fb62a3393c35ad7df33523d384e03ea98a/index.html",
+     "detail_url": "https://static.game-hololive-dreams.com/html/notice/a0d7d10f1a63a52963770d9ec024ee20a79516a365835e3fca293184d34a368a/index.html",
      "banner_asset_id": "",
      "start_time": 1787875200000,
      "start_time_utc": "2026-08-28T00:00:00Z",
