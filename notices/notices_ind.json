@@ -220,17 +220,6 @@
      "external_url": ""
     },
     {
-     "id": "notice-marathon_event-relay-005",
-     "title": "Event Spotlight \"Embun Nafas di Langit Musim Dingin\" Dimulai!",
-     "type": 2,
-     "type_name": "event",
-     "detail_url": "https://static.game-hololive-dreams.com/html/notice/c1079ca170c2544607c4248d0ecef3182972fa91d029fdfb38f0ed3702700239/index.html",
-     "banner_asset_id": "img_banner_full_marathon_event-relay-005",
-     "start_time": 1797418800000,
-     "start_time_utc": "2026-12-16T11:00:00Z",
-     "external_url": ""
-    },
-    {
      "id": "notice-news-minigame-shogi-261125",
      "title": "Mini-game Baru \"Puka Puka Fight\" Hadir!",
      "type": 3,
@@ -338,6 +327,17 @@
      "banner_asset_id": "img_banner_full_update-info",
      "start_time": 1788919200000,
      "start_time_utc": "2026-09-09T02:00:00Z",
+     "external_url": ""
+    },
+    {
+     "id": "notice-news-info-update-chase",
+     "title": "Mini-game Baru \"Shadowbound Chase\" telah dimulai!",
+     "type": 3,
+     "type_name": "update",
+     "detail_url": "https://static.game-hololive-dreams.com/html/notice/4af01f4e3b090d122df9806e55ad713ea5bff0609eaec34472c6c8360fd0fe88/index.html",
+     "banner_asset_id": "img_banner_full_minigame-chase-260828",
+     "start_time": 1787882400000,
+     "start_time_utc": "2026-08-28T02:00:00Z",
      "external_url": ""
     }
    ]
